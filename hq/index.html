@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pocket Paradox HQ</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap">
+<style>
+/* VOICE: a calm mission-control card for one small channel; plain words.
+   IDEA: the channel's own episode card: night sky, gold answer, countdown ring.
+   PICTURE: the first Short itself, in a phone frame, playing.
+   COLOUR/TYPE: the channel brand: deep night #0e1226, gold #ffcd3c, cyan #5ac8ff; Inter.
+   LAYOUT: phone left, status + next steps right; stacks on phones. */
+:root{color-scheme:light dark;--bg:light-dark(#f4f3ee,#0e1226);--panel:light-dark(#ffffff,#171c38);--ink:light-dark(#151830,#f5f4ee);--mut:light-dark(#585c78,#a3a6c2);--gold:light-dark(#9a6b00,#ffcd3c);--cyan:light-dark(#0a6f9e,#5ac8ff);--line:light-dark(#dddcd3,#2a3058)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 8px;font-weight:900;text-wrap:balance}
+h2{font-size:22px;margin:0 0 12px;font-weight:800}
+.lede{color:var(--mut);max-width:62ch;margin:0}
+.top{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:28px}
+.phone{background:#000;border-radius:36px;padding:10px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.phone video{display:block;width:100%;aspect-ratio:9/16;border-radius:28px;background:#0e1226}
+.vt{font-weight:800;margin:14px 0 2px}.vm{color:var(--mut);font-size:14px;margin:0}
+.status{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.pill{border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px;background:var(--panel)}
+.pill b{color:var(--gold)}
+ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:s}
+ol.steps li{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 18px 16px 64px;position:relative;counter-increment:s}
+ol.steps li::before{content:counter(s);position:absolute;left:18px;top:14px;width:32px;height:32px;border-radius:50%;border:3px solid var(--gold);color:var(--gold);font-weight:900;display:grid;place-items:center;font-size:15px}
+ol.steps li.done::before{content:"✓";background:var(--gold);color:var(--bg)}
+ol.steps b{display:block;margin-bottom:2px}
+.steps p{margin:4px 0 0;color:var(--mut);font-size:15px}
+a{color:var(--cyan)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card p{margin:6px 0 0;color:var(--mut);font-size:15px}
+.files{display:flex;flex-wrap:wrap;gap:8px}.files a{border:1px solid var(--line);border-radius:10px;padding:8px 12px;text-decoration:none;font-size:14px;background:var(--panel)}
+.small{font-size:13px;color:var(--mut)}
+@media(max-width:700px){.top{grid-template-columns:minmax(0,1fr)}.phone{max-width:320px;margin:0 auto}}
+</style>
+</head>
+<body>
+<div class="band">
+  <h1>Pocket Paradox: episode #001 is ready, waiting for YouTube</h1>
+  <p class="lede">An independent faceless Shorts channel: one original puzzle a day. Viewers guess before a 3-second countdown, then get the surprising answer. Separate from Shortform Studio and all other projects.</p>
+
+  <div class="top">
+    <div>
+      <div class="phone"><video src="video.mp4" controls playsinline preload="metadata" poster="preview.jpg"></video></div>
+      <p class="vt">Add 1 Meter of Rope Around Earth. How High Does It Lift?</p>
+      <p class="vm">43 s · 1080×1920 · burned-in captions + .srt · free, locally made voice, visuals and music</p>
+    </div>
+    <div>
+      <div class="status">
+        <span class="pill">Video: <b>made</b></span>
+        <span class="pill">YouTube: <b>not connected</b></span>
+        <span class="pill">Daily job: <b>off until connected</b></span>
+        <span class="pill">Posts at: <b>5:00 PM New York time</b></span>
+      </div>
+      <h2>What you need to click (about 10 minutes, all free)</h2>
+      <ol class="steps">
+        <li class="done"><b>Channel concept, look, voice and first Short</b><p>Done. Files are backed up at the bottom of this page.</p></li>
+        <li><b>Create the YouTube channel</b><p>On youtube.com, click your profile picture → <i>Settings</i> → <i>Add or manage your channel(s)</i> → <i>Create a channel</i>. Name it <b>Pocket Paradox</b>. (A separate "brand" channel keeps it apart from anything else on your Google account.)</p></li>
+        <li><b>Connect it to Buffer (free)</b><p>Sign up at <a href="https://buffer.com">buffer.com</a> on the Free plan. Click <i>Connect channel</i> → <i>YouTube</i>, sign in with Google and pick <b>Pocket Paradox</b>. Buffer publishes through YouTube's approved upload process, so videos can go public.</p></li>
+        <li><b>Add the Buffer connector in Claude</b><p>In Claude: <i>Settings → Connectors → Browse connectors</i>, find <b>Buffer</b>, click <i>Connect</i> and approve.</p></li>
+        <li><b>Give the channel a home on GitHub (free)</b><p>On github.com click <i>New repository</i>, name it <b>pocket-paradox</b>, choose <b>Public</b> (Buffer needs to download each video from a public link), add no files, click <i>Create</i>. Then connect GitHub to Claude when asked (Settings → Connectors → GitHub, or the "Connect GitHub" button in this chat).</p></li>
+        <li><b>Tell Claude "connected"</b><p>Claude pushes the files, schedules episode #001 and switches on the daily job.</p></li>
+      </ol>
+    </div>
+  </div>
+</div>
+
+<div class="band">
+  <h2>How it runs once connected</h2>
+  <div class="grid2">
+    <div class="card"><b>Every day, about 1:40 PM New York time</b><p>A Claude scheduled task starts a fresh session (your chat can be closed). It reads the channel's notes and audience numbers, picks a topic, writes and fact-checks the script, renders the Short, and schedules it in Buffer.</p></div>
+    <div class="card"><b>Every day at 5:00 PM New York time</b><p>Buffer publishes that day's Short publicly on Pocket Paradox.</p></div>
+    <div class="card"><b>Every Sunday</b><p>Reviews views, likes and comments per episode and writes what to repeat or drop into the channel's insights file.</p></div>
+    <div class="card"><b>Pause any time</b><p>Turn off the "Pocket Paradox daily Short" scheduled task in Claude, or add a file named <code>PAUSED</code> to the repo. To stop posts already queued, pause the queue in Buffer.</p></div>
+  </div>
+</div>
+
+<div class="band">
+  <h2>Backup of the channel files</h2>
+  <div class="files">
+    <a href="files/CHANNEL.md">CHANNEL.md: channel bible</a>
+    <a href="files/DAILY.md">DAILY.md: daily runbook</a>
+    <a href="files/README.md">README.md</a>
+    <a href="files/make_short.py">make_short.py: video pipeline</a>
+    <a href="files/setup.sh">setup.sh</a>
+    <a href="files/script.json">Episode #001 script</a>
+    <a href="files/captions.srt">Episode #001 captions</a>
+    <a href="files/log.json">Episode log</a>
+    <a href="files/ideas.md">Idea backlog</a>
+    <a href="files/insights.md">Insights</a>
+  </div>
+  <p class="small">Narration: Piper TTS, LibriTTS voice (CC BY 4.0). Font: Inter (SIL OFL). Visuals and music generated for this channel.</p>
+</div>
+</body>
+</html>
