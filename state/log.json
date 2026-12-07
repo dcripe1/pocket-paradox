@@ -8,15 +8,32 @@
       "category": "geometry",
       "hook_type": "impossible-sounding question",
       "title": "Add 1 Meter of Rope Around Earth. How High Does It Lift?",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-06",
-      "publish_at": "2026-12-07T17:00:00-05:00",
+      "publish_at": "2026-12-07T00:20:00-05:00",
       "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0001.mp4",
       "metrics": {},
       "buffer_post_ids": {
         "youtube": "6b163e4d78e96a263b90b25e",
         "tiktok": "6b163ece1c7bb424031a0208"
-      }
+      },
+      "youtube_url": "https://www.youtube.com/watch?v=AwLXDZY_AFE"
+    },
+    {
+      "id": "0002",
+      "slug": "birthday-paradox",
+      "category": "probability",
+      "hook_type": "how-many question",
+      "title": "How Many People Until Two Share a Birthday?",
+      "status": "scheduled",
+      "created": "2026-12-07",
+      "publish_at": "2026-12-07T11:00:00-05:00",
+      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0002.mp4",
+      "buffer_post_ids": {
+        "youtube": "6b1647da12d16c2e39a3e7b5",
+        "tiktok": "6b1647dda5bed0ae3e3e9a16"
+      },
+      "metrics": {}
     }
   ],
   "buffer": {

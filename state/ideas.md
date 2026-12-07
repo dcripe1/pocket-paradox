@@ -2,7 +2,6 @@
 
 The daily run picks from here or invents something better, then deletes the line it used. Keep at least 10 ideas queued. Every idea must have a clear guess and a satisfying answer.
 
-- [probability] Birthday paradox: how many people until two probably share a birthday? (23, because there are 253 pairs)
 - [counting] Fold a sheet of paper 42 times: how thick? (past the Moon)
 - [probability] Monty Hall with 100 doors. Stating the host's rules makes switching obvious.
 - [logic] Two guards, one always lies: the one question that finds the safe door

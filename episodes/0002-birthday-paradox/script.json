@@ -1,0 +1,45 @@
+{
+  "id": "0002",
+  "slug": "birthday-paradox",
+  "category": "probability",
+  "hook_type": "how-many question",
+  "title": "How Many People Until Two Share a Birthday?",
+  "tiktok_caption": "How many people until two probably share a birthday? Guess before the countdown 👇 #math #probability #paradox #brainteaser #mathtok",
+  "description": "How many people do you need in a room before two of them probably share a birthday? Most people guess around 183. The answer is just 23.\n\nThe trick: you're comparing every pair, not just yourself. 23 people make 23×22÷2 = 253 pairs, so the chance of at least one match is 50.7%. With 70 people it's 99.9%.\n\nNew puzzle every day. Guess before the countdown ends.\n\n#Shorts #math #probability #paradox #birthdayparadox\n\nNarration voice: Piper TTS, LibriTTS model (CC BY 4.0). Visuals and music made for this channel.",
+  "tags": ["birthday paradox", "probability", "math puzzle", "paradox", "brain teaser", "shorts"],
+  "scenes": [
+    {
+      "say": "How many people do you need in a room before two of them probably share a birthday?",
+      "visual": {"type": "title", "kicker": "Puzzle", "text": "How many people until two *share a birthday?*"}
+    },
+    {
+      "say": "Half the year, one hundred eighty three? Seventy? Or just twenty three?",
+      "visual": {"type": "options", "question": "For a 50% chance you need...", "options": ["183 people", "70 people", "23 people"]}
+    },
+    {
+      "say": "Lock in your guess.",
+      "visual": {"type": "countdown", "seconds": 3}
+    },
+    {
+      "say": "Just twenty three. That's better than a fifty percent chance.",
+      "reveal": true,
+      "visual": {"type": "big", "above": "You only need", "value": "23", "below": "for a *50.7%* chance of a match."}
+    },
+    {
+      "say": "The trick: it's not about matching your birthday. Every person gets compared with every other person.",
+      "visual": {"type": "grid", "n": 23, "cols": 6, "highlight": 2, "y": 420, "caption": "Everyone vs *everyone*"}
+    },
+    {
+      "say": "Twenty three people make two hundred fifty three different pairs. That's a lot of chances for a match.",
+      "visual": {"type": "equation", "lines": ["23 × 22 ÷ 2", "= 253 pairs"]}
+    },
+    {
+      "say": "And with seventy people, a shared birthday is ninety nine point nine percent certain.",
+      "visual": {"type": "big", "above": "With 70 people", "value": "99.9%", "size": 220, "below": "a match is *almost certain.*"}
+    },
+    {
+      "say": "Did you guess it? Follow for a new paradox every day.",
+      "visual": {"type": "text", "text": "Count *pairs,* not people.", "size": 84, "sub": "New paradox every day"}
+    }
+  ]
+}
