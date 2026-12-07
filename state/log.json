@@ -12,13 +12,19 @@
       "created": "2026-12-06",
       "publish_at": "2026-12-07T17:00:00-05:00",
       "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0001.mp4",
-      "buffer_post_id": "6b163e4d78e96a263b90b25e",
-      "metrics": {}
+      "metrics": {},
+      "buffer_post_ids": {
+        "youtube": "6b163e4d78e96a263b90b25e",
+        "tiktok": "6b163ece1c7bb424031a0208"
+      }
     }
   ],
   "buffer": {
     "organization_id": "6b157a18e16413a1c11a402c",
-    "channel_id": "6b157a505ead0a865d335859",
-    "account_timezone": "America/Chicago"
+    "account_timezone": "America/Chicago",
+    "channels": {
+      "youtube": "6b157a505ead0a865d335859",
+      "tiktok": "6b163ea55ead0a865d3ed267"
+    }
   }
 }

@@ -15,7 +15,7 @@ If the file `PAUSED` exists in the repo root, **stop immediately** and do nothin
 - `state/ideas.md`: backlog.
 
 ## 2. Update audience data (Buffer connector)
-For every logged episode published in the last 30 days, fetch its latest metrics from Buffer (post metrics: views/impressions, likes, comments, shares) and write them into `state/log.json` under `metrics` with a `metrics_updated` date. If a scheduled post shows as failed in Buffer, note it in the log and mention it in the final summary.
+For every logged episode published in the last 30 days, fetch its latest metrics from Buffer for both YouTube and TikTok (store them separately) (post metrics: views/impressions, likes, comments, shares) and write them into `state/log.json` under `metrics` with a `metrics_updated` date. If a scheduled post shows as failed in Buffer, note it in the log and mention it in the final summary.
 
 **Sundays:** append a short review to the top of `state/insights.md` (rules in CHANNEL.md → "Learning from the audience").
 
@@ -47,10 +47,13 @@ Confirm it returns HTTP 200 and the same sha256 as the local file. Never commit 
 Buffer: organization "My organization" (id `6b157a18e16413a1c11a402c`), YouTube channel **Pocket Paradox** (channel id `6b157a505ead0a865d335859`). Use only this channel; confirm with `list_channels` that the id is still named Pocket Paradox, YouTube.
 Find the publish slot: the next day at **17:00 America/New_York** (Buffer account timezone is America/Chicago, so that is 16:00 Central; build `dueAt` with the right offset) that has no Pocket Paradox post yet (`list_posts` with status scheduled/sent). Normally this is tomorrow, giving a one-day safety margin.
 `create_post`: schedulingType `automatic`, mode `customScheduled`, `dueAt`, text = script `description`, assets = [{video: {url, metadata: {title}}}], metadata.youtube = {type: "short", title, categoryId: "27", privacy: "public", madeForKids: false, notifySubscribers: true}. See episode 0001's entry in `state/log.json` for a working example.
-Free plan: max 10 scheduled posts and 2 per channel per 24 h. Never schedule more than one per day.
+**Also post the same video to TikTok** (channel **pocketparadoxx**, id `6b163ea55ead0a865d3ed267`, service tiktok) at the same `dueAt`:
+`create_post`: schedulingType `automatic`, mode `customScheduled`, text = script `tiktok_caption` (one punchy line that restates the hook + "Guess before the countdown 👇" + 4–5 hashtags such as #math #puzzle #paradox #brainteaser #mathtok; no #Shorts), same video asset, metadata.tiktok = {title, isAiGenerated: true}. Always keep isAiGenerated true (synthetic narration).
+If one platform fails, still schedule the other and report the failure.
+Free plan: max 10 scheduled posts across the account and 2 per channel per 24 h. Never schedule more than one per channel per day.
 
 ## 8. Save and report
-Mark episodes whose Buffer post is now `sent` as `published` (store the YouTube link if Buffer returns it). Append the new episode to `state/log.json` (status `scheduled`, `publish_at`, Buffer post id, video URL), remove the used idea from `ideas.md`, commit to `main` with message `ep NNNN: <title>`, push.
+Mark episodes whose Buffer posts are now `sent` as `published` (store the YouTube link if Buffer returns it). Append the new episode to `state/log.json` (status `scheduled`, `publish_at`, Buffer post ids for YouTube and TikTok, video URL), remove the used idea from `ideas.md`, commit to `main` with message `ep NNNN: <title>`, push.
 Finish with a 3-line summary: title, publish time, anything that needs the owner's attention.
 
 ## If something breaks

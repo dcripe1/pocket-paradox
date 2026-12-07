@@ -34,6 +34,10 @@ Bad: "You WON'T BELIEVE this math 🤯🤯"
 Description: 1–2 sentence teaser, the short math, "New puzzle every day. Guess before the countdown ends.", hashtags (#Shorts plus 3–4 topical ones), and the credit line:
 `Narration voice: Piper TTS, LibriTTS model (CC BY 4.0). Visuals and music made for this channel.`
 
+TikTok caption (`tiktok_caption` in script.json): one line restating the hook, then "Guess before the countdown 👇" and 4–5 hashtags (no #Shorts). TikTok posts are always labelled AI-generated.
+
+Platforms: YouTube Shorts (Pocket Paradox, @PocketParadoxv) and TikTok (@pocketparadoxx), same video, same time.
+
 ## Look and sound
 - Deep navy/purple gradient with faint stars, gold (#FFCD3C) for answers, cyan (#5AC8FF) for diagrams, Inter font.
 - Header: "POCKET PARADOX" + episode number. Gold progress bar across the top.

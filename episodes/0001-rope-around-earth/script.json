@@ -5,47 +5,122 @@
   "hook_type": "impossible-sounding question",
   "title": "Add 1 Meter of Rope Around Earth. How High Does It Lift?",
   "description": "A rope hugs the Earth's equator. Add just one meter and lift it evenly all the way around. Most people guess a hair's width. The real answer is about 16 cm, and Earth's size doesn't matter at all.\n\nThe math: circumference C = 2πr, so +1 m of length raises the radius by 1/(2π) ≈ 0.159 m. That holds for a planet or a basketball.\n\nNew puzzle every day. Guess before the countdown ends.\n\n#Shorts #math #puzzle #paradox #geometry\n\nNarration voice: Piper TTS, LibriTTS model (CC BY 4.0). Visuals and music made for this channel.",
-  "tags": ["math puzzle", "paradox", "rope around the earth", "geometry", "brain teaser", "shorts"],
+  "tiktok_caption": "Add just 1 meter of rope around the Earth. How high does it lift? Guess before the countdown 👇 #math #puzzle #paradox #brainteaser #mathtok",
+  "tags": [
+    "math puzzle",
+    "paradox",
+    "rope around the earth",
+    "geometry",
+    "brain teaser",
+    "shorts"
+  ],
   "scenes": [
     {
       "say": "Tie a rope tight around the Earth. Now add just one meter.",
-      "visual": {"type": "circle", "label": "EARTH", "tight": true, "caption": "Rope around Earth *+ 1 meter*", "cy": 860}
+      "visual": {
+        "type": "circle",
+        "label": "EARTH",
+        "tight": true,
+        "caption": "Rope around Earth *+ 1 meter*",
+        "cy": 860
+      }
     },
     {
       "say": "Lift it evenly, all the way around. How high does it float?",
-      "visual": {"type": "circle", "label": "EARTH", "ring": true, "gap": 60, "gap_label": "?", "cy": 860, "caption": "How high does it float?"}
+      "visual": {
+        "type": "circle",
+        "label": "EARTH",
+        "ring": true,
+        "gap": 60,
+        "gap_label": "?",
+        "cy": 860,
+        "caption": "How high does it float?"
+      }
     },
     {
       "say": "A hair? A sheet of paper? Or tall enough for a cat to walk under?",
-      "visual": {"type": "options", "question": "The gap is about...", "options": ["A hair's width", "A sheet of paper", "Cat-sized"]}
+      "visual": {
+        "type": "options",
+        "question": "The gap is about...",
+        "options": [
+          "A hair's width",
+          "A sheet of paper",
+          "Cat-sized"
+        ]
+      }
     },
     {
       "say": "Lock in your guess.",
-      "visual": {"type": "countdown", "seconds": 3}
+      "visual": {
+        "type": "countdown",
+        "seconds": 3
+      }
     },
     {
       "say": "About sixteen centimeters. A cat walks right under it.",
       "reveal": true,
-      "visual": {"type": "big", "above": "The gap is about", "value": "16 cm", "below": "A cat walks *right under* it."}
+      "visual": {
+        "type": "big",
+        "above": "The gap is about",
+        "value": "16 cm",
+        "below": "A cat walks *right under* it."
+      }
     },
     {
       "say": "Here's why. A circle's length is two pi times its radius.",
-      "visual": {"type": "equation", "lines": ["length = 2π × radius"], "note": "Grow the length, the radius grows too."}
+      "visual": {
+        "type": "equation",
+        "lines": [
+          "length = 2π × radius"
+        ],
+        "note": "Grow the length, the radius grows too."
+      }
     },
     {
       "say": "Add one meter to the length, and the radius grows by one meter divided by two pi. That's sixteen centimeters.",
-      "visual": {"type": "equation", "lines": ["+1 m of length", "÷ 2π", "= +16 cm higher"]}
+      "visual": {
+        "type": "equation",
+        "lines": [
+          "+1 m of length",
+          "÷ 2π",
+          "= +16 cm higher"
+        ]
+      }
     },
     {
       "say": "And notice: Earth's size never showed up. Wrap a basketball instead, and it's the same sixteen centimeters.",
-      "visual": {"type": "compare", "items": [
-        {"label": "EARTH", "r": 190, "gap": 45, "value": "+16 cm"},
-        {"label": "BASKETBALL", "r": 80, "gap": 45, "value": "+16 cm", "color": [255, 150, 70]}
-      ], "caption": "Size *never* mattered."}
+      "visual": {
+        "type": "compare",
+        "items": [
+          {
+            "label": "EARTH",
+            "r": 190,
+            "gap": 45,
+            "value": "+16 cm"
+          },
+          {
+            "label": "BASKETBALL",
+            "r": 80,
+            "gap": 45,
+            "value": "+16 cm",
+            "color": [
+              255,
+              150,
+              70
+            ]
+          }
+        ],
+        "caption": "Size *never* mattered."
+      }
     },
     {
       "say": "Did you guess it? Follow for a new paradox every day.",
-      "visual": {"type": "text", "text": "Same *16 cm.* Any size.", "size": 84, "sub": "New paradox every day"}
+      "visual": {
+        "type": "text",
+        "text": "Same *16 cm.* Any size.",
+        "size": 84,
+        "sub": "New paradox every day"
+      }
     }
   ]
 }
