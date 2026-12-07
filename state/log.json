@@ -8,12 +8,17 @@
       "category": "geometry",
       "hook_type": "impossible-sounding question",
       "title": "Add 1 Meter of Rope Around Earth. How High Does It Lift?",
-      "status": "rendered",
+      "status": "scheduled",
       "created": "2026-12-06",
-      "publish_at": null,
-      "video_url": null,
-      "buffer_post_id": null,
+      "publish_at": "2026-12-07T17:00:00-05:00",
+      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0001.mp4",
+      "buffer_post_id": "6b163e4d78e96a263b90b25e",
       "metrics": {}
     }
-  ]
+  ],
+  "buffer": {
+    "organization_id": "6b157a18e16413a1c11a402c",
+    "channel_id": "6b157a505ead0a865d335859",
+    "account_timezone": "America/Chicago"
+  }
 }

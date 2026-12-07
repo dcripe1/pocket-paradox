@@ -33,19 +33,24 @@ python3 -W ignore pipeline/make_short.py episodes/NNNN-slug/script.json   # ~3-4
 Then make a contact sheet (ffmpeg `select` + `tile`) and look at it. Fix overlapping text, cut-off words, empty scenes or wrong numbers, then re-render. Duration must be 25–58 s; the 3-2-1 countdown must be present.
 
 ## 6. Host the file (public URL for Buffer)
-Upload `video.mp4` as an asset on a GitHub release tagged `ep-NNNN` in this repo, named `pocket-paradox-NNNN.mp4`. Confirm the download URL returns HTTP 200 without auth.
-Fallback if releases can't be created: commit the MP4 to the `media` branch at `media/pocket-paradox-NNNN.mp4` and use `https://raw.githubusercontent.com/<owner>/pocket-paradox/media/media/pocket-paradox-NNNN.mp4`.
-Never commit MP4s to `main`.
+GitHub releases are NOT available to these sessions (HTTP 403), so videos live on the `media` branch:
+```bash
+git clone --depth 1 --branch media https://github.com/dcripe1/pocket-paradox /tmp/pp-media
+cp episodes/NNNN-slug/video.mp4 /tmp/pp-media/media/pocket-paradox-NNNN.mp4
+# housekeeping: delete media files of episodes whose log status is "published" (Buffer already uploaded them)
+cd /tmp/pp-media && git add -A && git commit -m "media: episode NNNN" && git push origin media
+```
+URL: `https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-NNNN.mp4`
+Confirm it returns HTTP 200 and the same sha256 as the local file. Never commit MP4s to `main`.
 
 ## 7. Schedule on YouTube via Buffer
-Using the Buffer connector, create a post on the **Pocket Paradox** YouTube channel only (verify the channel name; never post to any other channel):
-- type: YouTube **Short**, video = the public URL, title = script `title`, description = script `description`
-- category: Education; made for kids: no
-- scheduled for **today 17:00 America/New_York** (if that time has passed, the next day at 17:00)
-- Buffer free plan: max 2 posts per channel per 24 h; never schedule more than one per day.
+Buffer: organization "My organization" (id `6b157a18e16413a1c11a402c`), YouTube channel **Pocket Paradox** (channel id `6b157a505ead0a865d335859`). Use only this channel; confirm with `list_channels` that the id is still named Pocket Paradox, YouTube.
+Find the publish slot: the next day at **17:00 America/New_York** (Buffer account timezone is America/Chicago, so that is 16:00 Central; build `dueAt` with the right offset) that has no Pocket Paradox post yet (`list_posts` with status scheduled/sent). Normally this is tomorrow, giving a one-day safety margin.
+`create_post`: schedulingType `automatic`, mode `customScheduled`, `dueAt`, text = script `description`, assets = [{video: {url, metadata: {title}}}], metadata.youtube = {type: "short", title, categoryId: "27", privacy: "public", madeForKids: false, notifySubscribers: true}. See episode 0001's entry in `state/log.json` for a working example.
+Free plan: max 10 scheduled posts and 2 per channel per 24 h. Never schedule more than one per day.
 
 ## 8. Save and report
-Append the episode to `state/log.json` (status `scheduled`, `publish_at`, Buffer post id, video URL), remove the used idea from `ideas.md`, commit to `main` with message `ep NNNN: <title>`, push.
+Mark episodes whose Buffer post is now `sent` as `published` (store the YouTube link if Buffer returns it). Append the new episode to `state/log.json` (status `scheduled`, `publish_at`, Buffer post id, video URL), remove the used idea from `ideas.md`, commit to `main` with message `ep NNNN: <title>`, push.
 Finish with a 3-line summary: title, publish time, anything that needs the owner's attention.
 
 ## If something breaks
