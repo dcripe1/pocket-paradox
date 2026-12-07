@@ -1,6 +1,6 @@
-# Daily run: what the scheduled job does every day
+# Daily run: what the scheduled job does on each run
 
-The scheduled task starts a fresh Claude session once a day and tells it to follow this file exactly. Everything the channel knows lives in this repository.
+The scheduled task starts a fresh Claude session **twice a day** (1:37 AM and 1:37 PM New York time). Each run makes ONE episode for the next free posting slot. It and tells it to follow this file exactly. Everything the channel knows lives in this repository.
 
 ## 0. Setup (about 2 minutes)
 ```bash
@@ -26,6 +26,14 @@ Pick the idea most likely to perform, based on insights.md once there's enough d
 Create `episodes/NNNN-slug/script.json` (next id, zero-padded). Copy the structure of `episodes/0001-rope-around-earth/script.json`. Available visual types (see `pipeline/make_short.py`): `title, text, big, equation, options, circle, compare, grid, bars, tokens, countdown`. Use `*word*` for gold emphasis in text. Mark the answer scene `"reveal": true`.
 **Check every number with Python before rendering.**
 
+## 4b. Improve the show (every run)
+Read `state/improvements.md`. Make exactly **one** improvement this run, chosen in this order:
+1. A problem you spot in the latest contact sheets or that the audience data points to (e.g. low watch-through means a weaker hook; few comments means a weaker guess prompt).
+2. Otherwise the top unchecked item in the backlog.
+Kinds of improvement: a sharper writing rule in CHANNEL.md, a new or better visual type, smoother animation, better caption timing or style, better sound design, tighter pacing. Keep the brand constants (name, narrator voice, countdown, colour palette) unless the Sunday review decided to change them.
+Guardrails: make the change small enough to finish and test in this run. Render today's episode with it and check the contact sheet. If the render fails or looks worse, revert the change (`git checkout -- pipeline/`) and render without it. Never ship a broken video to keep an improvement.
+Log it: tick or add the item in `state/improvements.md` with the date, episode number and one line on what changed. Commit pipeline changes in the same push.
+
 ## 5. Render and check
 ```bash
 python3 -W ignore pipeline/make_short.py episodes/NNNN-slug/script.json   # ~3-4 min
@@ -45,12 +53,12 @@ Confirm it returns HTTP 200 and the same sha256 as the local file. Never commit 
 
 ## 7. Schedule on YouTube via Buffer
 Buffer: organization "My organization" (id `6b157a18e16413a1c11a402c`), YouTube channel **Pocket Paradox** (channel id `6b157a505ead0a865d335859`). Use only this channel; confirm with `list_channels` that the id is still named Pocket Paradox, YouTube.
-Find the publish slot: the next day at **17:00 America/New_York** (Buffer account timezone is America/Chicago, so that is 16:00 Central; build `dueAt` with the right offset) that has no Pocket Paradox post yet (`list_posts` with status scheduled/sent). Normally this is tomorrow, giving a one-day safety margin.
+Posting slots: **11:00 and 17:00 America/New_York** every day (10:00 and 16:00 Central; Buffer's account timezone is America/Chicago, so build `dueAt` with the right offset). Use the earliest slot at least 8 hours from now that has no Pocket Paradox post yet on that channel (`list_posts` with status scheduled/sent). Never put two episodes in the same slot.
 `create_post`: schedulingType `automatic`, mode `customScheduled`, `dueAt`, text = script `description`, assets = [{video: {url, metadata: {title}}}], metadata.youtube = {type: "short", title, categoryId: "27", privacy: "public", madeForKids: false, notifySubscribers: true}. See episode 0001's entry in `state/log.json` for a working example.
 **Also post the same video to TikTok** (channel **pocketparadoxx**, id `6b163ea55ead0a865d3ed267`, service tiktok) at the same `dueAt`:
 `create_post`: schedulingType `automatic`, mode `customScheduled`, text = script `tiktok_caption` (one punchy line that restates the hook + "Guess before the countdown 👇" + 4–5 hashtags such as #math #puzzle #paradox #brainteaser #mathtok; no #Shorts), same video asset, metadata.tiktok = {title, isAiGenerated: true}. Always keep isAiGenerated true (synthetic narration).
 If one platform fails, still schedule the other and report the failure.
-Free plan: max 10 scheduled posts across the account and 2 per channel per 24 h. Never schedule more than one per channel per day.
+Free plan: max 10 scheduled posts across the account and 2 per channel per 24 h. Two slots a day uses the free plan's full allowance (2 posts per channel per 24 h): never add a third. If Buffer rejects a post for a limit, log it and report it; don't retry at another time the same day.
 
 ## 8. Save and report
 Mark episodes whose Buffer posts are now `sent` as `published` (store the YouTube link if Buffer returns it). Append the new episode to `state/log.json` (status `scheduled`, `publish_at`, Buffer post ids for YouTube and TikTok, video URL), remove the used idea from `ideas.md`, commit to `main` with message `ep NNNN: <title>`, push.
