@@ -1,6 +1,6 @@
 # Daily run: what the scheduled job does on each run
 
-The scheduled task "Pocket Paradox Shorts (runs in setup chat)" wakes the original setup chat **twice a day** (1:37 AM and 1:37 PM New York time). Each run makes ONE episode for the next free posting slot, following this file exactly. Everything the channel knows lives in this repository.
+The scheduled task "Pocket Paradox Shorts (runs in setup chat)" wakes the original setup chat **twice a day** (1:37 AM and 1:37 PM New York time). Each run makes ONE episode for the next free posting slot, following this file exactly. A third task, "Pocket Paradox end-of-day review" (11:37 PM New York time), only runs the review steps (2, 2b) and makes no episode. Everything the channel knows lives in this repository.
 
 ## 0. Setup (about 2 minutes)
 ```bash
@@ -19,13 +19,19 @@ For every logged episode published in the last 30 days, fetch its latest metrics
 
 **Sundays:** append a short review to the top of `state/insights.md` (rules in CHANNEL.md → "Learning from the audience").
 
-## 2b. Post-launch check (every run)
-For each episode published 12–48 h ago, record its views, likes, comments and shares per platform, and compare with the channel median so far. Write one line per episode in `state/reviews.md`: above/below median, and the most likely reason (hook, topic, length, footage). Episodes in the top 25% get their hook and topic type added to `state/insights.md` under "Working".
+## 2b. Review calendar (every review ends in at least one concrete improvement)
+Channel launch date: **2026-12-07**. Work out the channel's age in days each run. Every review is logged in `state/reviews.md` (date, type, findings, improvement made). Every review must change something: a rule in CHANNEL.md, the idea ranking, the improvement backlog, or the pipeline.
 
-## 2c. Scheduled deep reviews
-- **Wednesday and Sunday (first run of the day):** review the last 3–4 days. Rank episodes by views per platform and engagement rate ((likes+comments+shares)/views). Compare topic lanes, hook styles, length and footage use. Update the "Do more / Do less / Test next" lists at the top of `state/insights.md`, and re-rank `state/ideas.md` and `state/improvements.md` to match.
-- **Sunday also: trend scan.** Use web search to find what's trending this week (holidays, events, viral topics, Shorts and TikTok formats) and add 5+ fresh ideas tied to it.
-- **First run of each month: strategy review.** Look at the whole month: growth per platform, best and worst 3 episodes, whether to change posting times, length or the topic mix. Write a short monthly report at the top of `state/insights.md`, and include its headline in the run summary for the owner.
+| When | Review | Improvement it must produce |
+|---|---|---|
+| **Start of day** (the 1:37 AM ET run) | Plan the day: check today's date and trends, look at yesterday's numbers, choose today's two topics so they test different things (e.g. lane A vs lane B). | Write today's plan and the one thing being tested at the top of `state/reviews.md`. |
+| **Before posting** (every episode) | Script review (step 4c) and QA scores (step 5). | Fix anything scoring under 4/5 before it ships. |
+| **After posting** (every run, for episodes 12–48 h old) | Views, likes, comments, shares vs channel median, per platform. Likely reason it over- or under-performed. | Top-25% episodes: add hook and topic type to "Working". Bottom-25%: add the likely cause to "Do less". |
+| **End of day** (separate 11:37 PM ET review run, no new episode) | Today's two episodes vs each other and vs the channel. Did today's test give an answer? | Update "Do more / Do less / Test next" and re-rank `state/ideas.md` for tomorrow. Make one pipeline or style improvement if a clear one shows up. |
+| **End of week** (Sunday's end-of-day review) | Whole week: rank episodes, compare topic lanes, hooks, length and footage use. Trend scan with web search for next week. | Add 5+ trend-based ideas, re-rank the improvement backlog, change one channel rule based on the data. |
+| **End of week 2** (age 14 days) | First real trend line: which lane and hook style win on each platform? Is YouTube or TikTok responding better? | Decide the topic mix for the next 2 weeks (e.g. 60/40), and adjust posting times if one slot clearly wins. |
+| **End of week 3** (age 21 days) | Check that the week-2 decisions worked. Look for format fatigue (falling retention or comments). | Refresh one format element (hook style, countdown look, ending, length) and A/B test it for a week. |
+| **End of month** (last day of each month, end-of-day review) | Monthly report: growth per platform, best and worst 3 episodes, what changed and whether it helped. | Set next month's 3 priorities at the top of `state/insights.md`, and give the owner a short headline of the report in the run summary. |
 
 ## 3. Choose today's episode
 Pick the idea most likely to perform, based on insights.md once there's enough data; before then, rotate categories. Don't repeat a topic already in the log. You may invent new ideas. Keep the backlog at 10 or more ideas.
