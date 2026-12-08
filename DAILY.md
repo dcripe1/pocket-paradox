@@ -19,6 +19,14 @@ For every logged episode published in the last 30 days, fetch its latest metrics
 
 **Sundays:** append a short review to the top of `state/insights.md` (rules in CHANNEL.md → "Learning from the audience").
 
+## 2b. Post-launch check (every run)
+For each episode published 12–48 h ago, record its views, likes, comments and shares per platform, and compare with the channel median so far. Write one line per episode in `state/reviews.md`: above/below median, and the most likely reason (hook, topic, length, footage). Episodes in the top 25% get their hook and topic type added to `state/insights.md` under "Working".
+
+## 2c. Scheduled deep reviews
+- **Wednesday and Sunday (first run of the day):** review the last 3–4 days. Rank episodes by views per platform and engagement rate ((likes+comments+shares)/views). Compare topic lanes, hook styles, length and footage use. Update the "Do more / Do less / Test next" lists at the top of `state/insights.md`, and re-rank `state/ideas.md` and `state/improvements.md` to match.
+- **Sunday also: trend scan.** Use web search to find what's trending this week (holidays, events, viral topics, Shorts and TikTok formats) and add 5+ fresh ideas tied to it.
+- **First run of each month: strategy review.** Look at the whole month: growth per platform, best and worst 3 episodes, whether to change posting times, length or the topic mix. Write a short monthly report at the top of `state/insights.md`, and include its headline in the run summary for the owner.
+
 ## 3. Choose today's episode
 Pick the idea most likely to perform, based on insights.md once there's enough data; before then, rotate categories. Don't repeat a topic already in the log. You may invent new ideas. Keep the backlog at 10 or more ideas.
 
@@ -34,11 +42,19 @@ Kinds of improvement: a sharper writing rule in CHANNEL.md, a new or better visu
 Guardrails: make the change small enough to finish and test in this run. Render today's episode with it and check the contact sheet. If the render fails or looks worse, revert the change (`git checkout -- pipeline/`) and render without it. Never ship a broken video to keep an improvement.
 Log it: tick or add the item in `state/improvements.md` with the date, episode number and one line on what changed. Commit pipeline changes in the same push.
 
+## 4c. Script review (before rendering)
+- Write **3 different hooks** for the idea, then pick the one a stranger is least likely to scroll past. Save the losers in `state/hook_bank.md` for future A/B tests.
+- Read the script as a bored 16-year-old would: cut any sentence that's a lesson, a definition or a repeat. Target 28–45 s.
+- Check the title answers exactly what the video shows, and that the twist line is something people would send to a friend.
+- Re-run every number in Python. If anything can't be verified, change the topic.
+
 ## 5. Render and check
 ```bash
 python3 -W ignore pipeline/make_short.py episodes/NNNN-slug/script.json   # ~3-4 min
 ```
 Then make a contact sheet (ffmpeg `select` + `tile`) and look at it. Fix overlapping text, cut-off words, empty scenes or wrong numbers, then re-render. Duration must be 25–58 s; the 3-2-1 countdown must be present.
+Then score the video in `state/reviews.md` (1–5 each): hook in the first 2 s, visual variety (footage / motion every 2–3 s), caption readability, pacing, payoff strength, title honesty, trend fit. Below 4 on any item: fix it and re-render once. Log the scores and what you fixed.
+
 
 ## 6. Host the file (public URL for Buffer)
 GitHub releases are NOT available to these sessions (HTTP 403), so videos live on the `media` branch:
