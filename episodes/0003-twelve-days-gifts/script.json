@@ -1,0 +1,56 @@
+{
+  "id": "0003",
+  "slug": "twelve-days-gifts",
+  "category": "seasonal",
+  "hook_type": "how-many question",
+  "title": "How Many Gifts Are in the 12 Days of Christmas?",
+  "hook": "12 Days of Christmas: how many gifts?",
+  "tiktok_caption": "If your true love sent EVERY gift from the 12 Days of Christmas, how many would you get? Guess before the countdown 👇 What did you say? #christmas #12daysofchristmas #christmasmusic #brainteaser #funfacts",
+  "description": "If your true love sent every gift in The Twelve Days of Christmas, how many gifts would you get? Most people say 78. The real total is 364, almost one for every day of the year.\n\nWhy: each day repeats every gift before it. Day 1 is 1 gift, day 2 is 1+2 = 3, day 3 is 6... day 12 alone is 78. Add all twelve days: 1+3+6+10+15+21+28+36+45+55+66+78 = 364. You'd end up with 12 partridges, 12 pear trees, and 42 geese and 42 swans.\n\nWhat did you guess? Tell us in the comments.\n\n#Shorts #christmas #12daysofchristmas #funfacts #brainteaser\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+  "tags": ["12 days of christmas", "christmas", "christmas math", "fun facts", "brain teaser", "shorts"],
+  "scenes": [
+    {
+      "say": "Your true love sends every gift from the Twelve Days of Christmas. How many gifts is that?",
+      "visual": {"type": "title", "kicker": "Christmas math", "text": "Every gift in the song. *How many?*"},
+      "footage": "christmas gifts"
+    },
+    {
+      "say": "Seventy eight? One forty four? Or three sixty four?",
+      "visual": {"type": "options", "question": "Total gifts...", "options": ["78 gifts", "144 gifts", "364 gifts"]}
+    },
+    {
+      "say": "Lock it in.",
+      "visual": {"type": "countdown", "seconds": 3},
+      "pause_after": 0.05
+    },
+    {
+      "say": "Three hundred sixty four. Almost one gift for every day of the year.",
+      "reveal": true,
+      "visual": {"type": "big", "above": "Total gifts", "value": "364", "below": "Almost *one a day* for a whole year."},
+      "footage": "christmas tree lights"
+    },
+    {
+      "say": "The trick? Every day repeats all the gifts before it.",
+      "visual": {"type": "text", "text": "Every day *repeats* the days before.", "size": 88},
+      "footage": "wrapping christmas presents"
+    },
+    {
+      "say": "Day one, one gift. Day two, three. Day three, six. And day twelve? Seventy eight in one day.",
+      "visual": {"type": "bars", "bars": [
+        {"label": "Day 1", "value": 1},
+        {"label": "Day 2", "value": 3},
+        {"label": "Day 3", "value": 6},
+        {"label": "Day 12", "value": 78, "gold": true}
+      ]}
+    },
+    {
+      "say": "So you'd own twelve partridges, twelve pear trees, and forty two swans.",
+      "visual": {"type": "big", "above": "You'd own", "value": "42 swans", "size": 190, "below": "plus *12 partridges* in 12 pear trees."},
+      "footage": "swans swimming lake"
+    },
+    {
+      "say": "Did you say seventy eight? Be honest in the comments.",
+      "visual": {"type": "comment", "text": "Did you say *78?*", "options": ["78", "144", "364"], "answer": 2, "sub": "Follow for more"}
+    }
+  ]
+}

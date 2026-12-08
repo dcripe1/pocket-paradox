@@ -78,4 +78,7 @@ Each daily run records the latest numbers per episode in `state/log.json` (views
 - Until there are 14 published episodes, rotate categories evenly; data is too thin to act on.
 
 ## Comment prompt (added 2026-12-07)
-Right after the reveal, one short line spoken and on screen that asks viewers to say what they guessed ("Did you say 1, 2 or 3? Be honest in the comments."). End the YouTube description and TikTok caption with a question too. Comments push Shorts; we had 0 on the first two videos.
+Right after the reveal, one short line spoken and on screen that asks viewers to say what they guessed ("Did you say 1, 2 or 3? Be honest in the comments."). End the YouTube description and TikTok caption with a question too. Comments push Shorts; we had 0 on the first two videos. Use the `comment` visual (speech bubble + A/B/C chips) as the last scene.
+
+## Pacing rule (added 2026-12-08)
+No single screen holds longer than ~4 s. Split long explanations into short scenes, and open on real footage, not a plain text card.

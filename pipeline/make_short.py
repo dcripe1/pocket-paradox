@@ -56,7 +56,7 @@ def wrap(draw, text, fnt, max_w):
     return lines
 
 
-def text_block(draw, text, cy, size=96, color=INK, max_w=920, weight="Black", spacing=1.15):
+def text_block(draw, text, cy, size=96, color=INK, max_w=920, weight="Black", spacing=1.15, accent=ACCENT):
     """Draw centered wrapped text; supports *gold* emphasis on whole words."""
     fnt = font(size, weight)
     plain = text.replace("*", "")
@@ -67,7 +67,7 @@ def text_block(draw, text, cy, size=96, color=INK, max_w=920, weight="Black", sp
     for line in lines:
         x = (W - draw.textlength(line, font=fnt)) / 2
         for i, word in enumerate(line.split()):
-            c = ACCENT if word.strip(".,!?:;").lower() in gold else color
+            c = accent if word.strip(".,!?:;").lower() in gold else color
             draw.text((x, y), word, font=fnt, fill=c)
             x += draw.textlength(word + " ", font=fnt)
         y += lh
@@ -209,14 +209,15 @@ def v_bars(p, stage):
     img, d = layer()
     bars = p["bars"]
     mx = max(b["value"] for b in bars) or 1
-    y = 620
+    step = min(260, (1250 - 90 - 600) / max(1, len(bars) - 1))
+    y = 600
     for i, b in enumerate(bars[: stage + 1]):
         wv = 820 * b["value"] / mx
         col = ACCENT if b.get("gold") else ACCENT2
         d.text((130, y - 70), b["label"], font=font(52, "Bold"), fill=INK)
         d.rounded_rectangle((130, y, 130 + max(wv, 30), y + 90), 20, fill=col)
         d.text((150 + max(wv, 30), y + 10), b.get("text", str(b["value"])), font=font(60), fill=col)
-        y += 260
+        y += step
     return img
 v_bars.stages = lambda p: len(p["bars"])
 
@@ -249,6 +250,30 @@ def v_countdown(p, stage):
     centered(d, (W / 2, 760), str(n), font(300), ACCENT)
     return img
 v_countdown.stages = lambda p: p.get("seconds", 3)
+
+
+def v_comment(p, stage):
+    """Comment prompt after the reveal: speech bubble + answer chips (A/B/C), the right one in gold."""
+    img, d = layer()
+    bx0, by0, bx1, by1 = 110, 520, W - 110, 900
+    d.rounded_rectangle((bx0, by0, bx1, by1), 60, fill=(255, 255, 255, 235))
+    d.polygon([(W / 2 - 60, by1 - 2), (W / 2 + 40, by1 - 2), (W / 2 - 90, by1 + 110)], fill=(255, 255, 255, 235))
+    text_block(d, p.get("text", "What did you guess?"), (by0 + by1) / 2 - 70, size=p.get("size", 80), color=(20, 20, 40), max_w=760, accent=(200, 40, 70))
+    opts = p.get("options", [])
+    if opts and stage >= 1:
+        n = len(opts)
+        cw = (W - 220 - 30 * (n - 1)) / n
+        for i, o in enumerate(opts):
+            x = 110 + i * (cw + 30)
+            gold = p.get("answer") == i
+            d.rounded_rectangle((x, 1110, x + cw, 1290), 34, fill=(ACCENT if gold else (255, 255, 255, 30)),
+                                outline=ACCENT if gold else (255, 255, 255, 110), width=4)
+            centered(d, (x + cw / 2, 1128), "ABCD"[i], font(58), (20, 20, 40) if gold else ACCENT2)
+            centered(d, (x + cw / 2, 1200), o, font(46, "Bold"), (20, 20, 40) if gold else INK)
+    if p.get("sub"):
+        text_block(d, p["sub"], 1420, size=56, color=ACCENT, weight="ExtraBold")
+    return img
+v_comment.stages = lambda p: 2 if p.get("options") else 1
 
 
 VISUALS = {k[2:]: v for k, v in globals().items() if k.startswith("v_")}

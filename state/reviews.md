@@ -4,16 +4,28 @@
 | Episode | QA total (/35) | Views at 24 h (YT / TT) | Main fix applied vs previous |
 |---|---|---|---|
 | 0001 | n/a (pre-QA) | 158 / n/a (Buffer TT stats stale) | baseline |
-| 0002 | n/a (pre-QA) | 4 at ~1 h / n/a | baseline |
+| 0002 | 24 (retro-scored) | 4 at ~1 h / n/a |
+| 0003 | 31 | | Footage opener, no screen held >4 s, comment-prompt bubble, bars fit above captions | baseline |
 
 
 Per-episode quality scores (before posting) and performance notes (12–48 h after posting). Newest first.
 
 | Episode | Stage | Hook | Visuals | Captions | Pacing | Payoff | Title | Trend | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| 0003 | pre-post | 4 | 4 | 5 | 4 | 4 | 5 | 5 | 31/35. Fixed bars overlapping captions (re-render) and low-contrast gold-on-white in the bubble. |
+| 0002 | retro | 3 | 2 | 4 | 3 | 4 | 5 | 3 | 24/35, scored from its contact sheet on 2026-12-08. |
 
 ### End of day · 2026-12-07 (Mon)
 - Numbers (Buffer, refreshed 17:16Z): #001 rope YT 158 views, 2 likes, 1.27% eng, 0 comments. #002 birthday YT 4 views at ~1 h (too early). TikTok stats not refreshed by Buffer yet.
 - Only 1 slot used today (4 PM missed while triggers were being fixed); 2 slots from Dec 8.
 - Read: a concrete physical setup with a "no way" answer (rope) got YouTube testing it. Zero comments on both: nothing asks viewers to commit to a guess in writing.
 - Improvement made: channel rule, every video now ends its reveal with a spoken + on-screen comment prompt that names the choices (e.g. "Did you say A, B or C? Comment it."), and descriptions/TikTok captions end with a question. Target: first comments.
+
+### Previous video critique · #002 birthday paradox (written before #003)
+- Weakest 1: first 4 s are a static text card with a 16-word question and a robotic Piper voice; nothing moves, nothing real on screen.
+- Weakest 2: the explanation holds the same dot grid and the same equation for ~6 s each; the 99.9% card sits for ~5 s.
+- Weakest 3: the ending ("Follow for a new paradox every day") gives no reason to comment; 0 comments.
+- Keep: A/B/C options, then the 3-2-1 countdown, then a giant gold number reveal. Clear and fast.
+- Fixes for #003: (1) open on real footage with a ≤8-word hook banner; (2) no screen held >4 s: split explanations into short scenes, footage on 4 of 8; (3) NEW pipeline visual `comment` (speech bubble + A/B/C chips, answer in gold) used as the last scene, every episode from now on.
+- Landed? Yes: contact sheets compared. Also found and fixed in QA: `bars` now auto-fits above the caption zone (carries over), bubble emphasis uses dark red for contrast.
+- Ops note: worker restart delayed this run ~11 h; the 10 AM slot was missed, so #003 goes out at 4 PM CT Dec 8.

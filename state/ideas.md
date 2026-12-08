@@ -2,7 +2,7 @@
 
 The daily run picks from here or invents something better, then deletes the line it used. Keep at least 10 ideas queued. Every idea must have a clear guess and a satisfying answer.
 
-- [seasonal: December] 12 Days of Christmas: how many gifts in total? (364: one for almost every day of the year)
+- [x used #003] [seasonal: December] 12 Days of Christmas: how many gifts in total? (364: one for almost every day of the year)
 - [money] $1 million today, or a penny that doubles every day for 30 days? (the penny: $5.37M on day 30, $10.7M in total)
 - [everyday] Why does the other checkout line always move faster? (with 3 lines, there's a 2-in-3 chance one of the others wins)
 - [everyday] Why do your friends have more friends than you? (friendship paradox: popular people show up in more friend lists)

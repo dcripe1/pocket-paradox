@@ -35,6 +35,23 @@
       },
       "metrics": {},
       "published_at": "2026-12-07T16:02:27Z"
+    },
+    {
+      "id": "0003",
+      "slug": "twelve-days-gifts",
+      "title": "How Many Gifts Are in the 12 Days of Christmas?",
+      "category": "seasonal",
+      "hook_type": "how-many question",
+      "status": "scheduled",
+      "scheduled_for": "2026-12-08T16:00:00-06:00",
+      "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0003.mp4",
+      "buffer": {
+        "youtube": "6b18427a59adf582947b3d85",
+        "tiktok": "6b18427dd65b41a0ca9c901a"
+      },
+      "youtube_url": null,
+      "qa_total": 31,
+      "seconds": 31.9
     }
   ],
   "buffer": {

@@ -4,3 +4,6 @@ Alternative hooks not used, kept for future tests. Format: episode, then hook.
 
 - 0001: Add 1 meter of rope around Earth. How high does it lift? (used)
 - 0002: How many people until two share a birthday? (used)
+- 0003: 12 Days of Christmas: how many gifts? (used)
+- 0003: The 12 Days of Christmas song hides a crazy number.
+- 0003: You'd end up owning 42 swans. Here's why.
