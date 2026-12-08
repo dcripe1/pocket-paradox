@@ -31,6 +31,8 @@ Priority topic lanes (rotate them, then let the data pick winners):
 Use classic paradoxes only when they can be told through an everyday situation.
 Avoid: anything unverifiable, medical or financial advice, politics, real people or brands as the subject, copying other creators' scripts.
 
+**Every video is brand new.** Never remake, repost or copy an earlier Pocket Paradox video: no repeated topic, fact, script, hook line, title or footage clip. Improving means carrying the *lessons* forward (better hooks, pacing, visuals, captions, sound) into a fresh topic. Check `state/log.json` before choosing a topic and reject anything already covered.
+
 ## Tone
 - Talk like a friend sharing something wild, not a teacher. Short, punchy sentences. Contractions. Second person ("you").
 - Hooks are a bold situation or a choice: "Would you take...", "This shouldn't be possible...", "Your brain is lying to you about...". Never start with "Today we..." or a definition.
