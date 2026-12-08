@@ -1,6 +1,6 @@
 # Daily run: what the scheduled job does on each run
 
-The scheduled task starts a fresh Claude session **twice a day** (1:37 AM and 1:37 PM New York time). Each run makes ONE episode for the next free posting slot, following this file exactly. Everything the channel knows lives in this repository.
+The scheduled task "Pocket Paradox Shorts (runs in setup chat)" wakes the original setup chat **twice a day** (1:37 AM and 1:37 PM New York time). Each run makes ONE episode for the next free posting slot, following this file exactly. Everything the channel knows lives in this repository.
 
 ## 0. Setup (about 2 minutes)
 ```bash
