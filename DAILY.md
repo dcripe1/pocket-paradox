@@ -33,6 +33,15 @@ Channel launch date: **2026-12-07**. Work out the channel's age in days each run
 | **End of week 3** (age 21 days) | Check that the week-2 decisions worked. Look for format fatigue (falling retention or comments). | Refresh one format element (hook style, countdown look, ending, length) and A/B test it for a week. |
 | **End of month** (last day of each month, end-of-day review) | Monthly report: growth per platform, best and worst 3 episodes, what changed and whether it helped. | Set next month's 3 priorities at the top of `state/insights.md`, and give the owner a short headline of the report in the run summary. |
 
+## 3a. Learn from the previous video (required, every episode)
+Before choosing today's topic, study the **most recent episode**:
+1. Re-watch it: make a contact sheet of ~10 frames from its `video.mp4` (re-download from the media branch if needed), reread its script and its QA scores in `state/reviews.md`.
+2. Check its early numbers and comments (Buffer, both platforms), if it has been live for a few hours.
+3. Write a **"Previous video critique"** entry in `state/reviews.md`: the 3 weakest moments (e.g. slow first 3 s, footage didn't match the line, caption covered the diagram, explanation too long, reveal not surprising, weak ending), and 1 thing that worked and must be kept.
+4. Turn the 3 weaknesses into **3 concrete fixes for this episode**, written down before you start the script. At least one fix should change the pipeline or a CHANNEL.md rule, so it carries over to every future video, not just this one.
+5. After rendering (step 5), confirm each fix landed by comparing the new contact sheet with the previous one. The new episode's QA total must be **higher** than the previous one's, with no category lower. If not, fix and re-render once.
+Keep a running scorecard table in `state/reviews.md` (episode, QA total, views at 24 h, main fix applied) so the trend is visible.
+
 ## 3. Choose today's episode
 Pick the idea most likely to perform, based on insights.md once there's enough data; before then, rotate categories. Don't repeat a topic already in the log. You may invent new ideas. Keep the backlog at 10 or more ideas.
 
