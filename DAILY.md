@@ -23,7 +23,7 @@ For every logged episode published in the last 30 days, fetch its latest metrics
 Pick the idea most likely to perform, based on insights.md once there's enough data; before then, rotate categories. Don't repeat a topic already in the log. You may invent new ideas. Keep the backlog at 10 or more ideas.
 
 ## 4. Write the script
-Create `episodes/NNNN-slug/script.json` (next id, zero-padded). Copy the structure of `episodes/0001-rope-around-earth/script.json`. Available visual types (see `pipeline/make_short.py`): `title, text, big, equation, options, circle, compare, grid, bars, tokens, countdown`. Use `*word*` for gold emphasis in text. Mark the answer scene `"reveal": true`.
+Create `episodes/NNNN-slug/script.json` (next id, zero-padded). Copy the structure of `episodes/0001-rope-around-earth/script.json`. Available visual types (see `pipeline/make_short.py`): `title, text, big, equation, options, circle, compare, grid, bars, tokens, countdown`. Use `*word*` for gold emphasis in text. Mark the answer scene `"reveal": true`. Set `hook` (short on-screen question) and add `"footage"` search terms to 3–5 real-world scenes (see CHANNEL.md, "Real footage").
 **Check every number with Python before rendering.**
 
 ## 4b. Improve the show (every run)

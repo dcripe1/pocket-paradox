@@ -338,6 +338,67 @@ def music_bed(n, seed):
     return out
 
 
+# ---------- stock footage (Pixabay: free for commercial use, no attribution required) ----------
+def pixabay_key():
+    k = os.environ.get("PIXABAY_KEY")
+    if not k:
+        for f in (Path.home() / ".pixabay_key", Path("/home/user/.pixabay_key")):
+            if f.exists():
+                k = f.read_text().strip()
+                break
+    return k
+
+
+def fetch_footage(query, cache_dir, min_dur=4):
+    """Download a matching clip (prefers 1080p/720p, at least min_dur seconds). Returns path or None."""
+    import urllib.request, urllib.parse
+    key = pixabay_key()
+    if not key:
+        return None
+    try:
+        url = "https://pixabay.com/api/videos/?" + urllib.parse.urlencode(
+            {"key": key, "q": query, "per_page": 20, "safesearch": "true", "order": "popular", "video_type": "film"})
+        ua = {"User-Agent": "Mozilla/5.0 (pocket-paradox renderer)"}
+        get = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers=ua), timeout=60).read()
+        hits = json.loads(get(url))["hits"]
+        hits = [h for h in hits if h.get("duration", 0) >= min_dur] or hits
+        for h in hits:
+            for q in ("medium", "large", "small"):
+                v = h["videos"].get(q) or {}
+                if v.get("url") and v.get("height", 0) >= 540:
+                    cache_dir.mkdir(parents=True, exist_ok=True)
+                    out = cache_dir / f"pixabay-{h['id']}-{q}.mp4"
+                    if not out.exists():
+                        out.write_bytes(get(v["url"]))
+                    return out
+    except Exception as e:  # never fail a render because of footage
+        print(f"footage skipped for {query!r}: {e}", file=sys.stderr)
+    return None
+
+
+class FootageReader:
+    """Streams a clip as 1080x1920 frames (cover-crop, looped), darkened for legible overlays."""
+    def __init__(self, path):
+        self.p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-stream_loop", "-1", "-ss", "1.5", "-i", str(path),
+                                   "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}",
+                                   "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+        y = np.linspace(0, 1, H)[:, None, None]
+        # darker at top/bottom (header, captions), lighter in the middle
+        self.shade = (0.30 + 0.22 * np.sin(np.pi * y)).astype(np.float32)
+
+    def frame(self):
+        buf = self.p.stdout.read(W * H * 3)
+        if len(buf) < W * H * 3:
+            return None
+        f = np.frombuffer(buf, np.uint8).reshape(H, W, 3).astype(np.float32)
+        # auto-exposure: bright clips get pulled down so white/gold text always reads
+        m = float(f[::16, ::16].mean()) + 1
+        return f * self.shade * min(1.0, 95.0 / m)
+
+    def close(self):
+        self.p.kill()
+
+
 # ---------- render ----------
 def background():
     y = np.linspace(0, 1, H)[:, None, None]
@@ -487,6 +548,15 @@ def build(script_path):
             layer_cache[key] = to_arr(fn(sc["visual"], stage))
         return layer_cache[key]
 
+    footage = {}
+    for idx, (a, b, sc) in enumerate(timeline):
+        q = sc.get("footage")
+        if q:
+            fp = fetch_footage(q, out_dir / "_footage", min_dur=min(8, b - a))
+            if fp:
+                footage[idx] = fp
+    readers = {}
+
     tmp_video = out_dir / "_video.mp4"
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                            "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium",
@@ -495,6 +565,14 @@ def build(script_path):
     for fi in range(nframes):
         t = fi / FPS
         frame = bg.copy()
+        for idx, (a, b, sc) in enumerate(timeline):
+            if a <= t < b and idx in footage:
+                if idx not in readers:
+                    readers[idx] = FootageReader(footage[idx])
+                fr = readers[idx].frame()
+                if fr is not None:
+                    edge = min(1.0, (t - a) / 0.22 if a > 0 else 1.0, (b - t) / 0.18)
+                    frame = frame * (1 - edge) + fr * edge
         for idx, (a, b, sc) in enumerate(timeline):
             if not (a <= t < b):
                 continue
@@ -545,6 +623,10 @@ def build(script_path):
         if fi == int((preview_t or 1.0) * FPS):
             Image.fromarray(frame.clip(0, 255).astype(np.uint8)).save(out_dir / "preview.jpg", quality=88)
     ff.stdin.close(); ff.wait()
+    for r in readers.values():
+        r.close()
+    import shutil
+    shutil.rmtree(out_dir / "_footage", ignore_errors=True)
 
     # 5) mux + loudness normalize for mobile (-14 LUFS)
     final = out_dir / "video.mp4"

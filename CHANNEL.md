@@ -47,6 +47,12 @@ Platforms: YouTube Shorts (Pocket Paradox, @PocketParadoxv) and TikTok (@pocketp
 - Captions highlight each word in gold as it is spoken. The reveal scene zooms in with a flash. Every scene has a slow camera push.
 - Music: synthesized soft pad (generated per episode); tick on the countdown, chime on the reveal.
 
+## Real footage (Pixabay)
+- Any scene may set `"footage": "<search terms>"`. The pipeline downloads a matching real (filmed) Pixabay clip and plays it, darkened, behind that scene. Pixabay content is free for commercial use; no credit needed.
+- Use footage on hook, setup, reveal and real-world example scenes (things you can film: Earth, crowds, coins, a birthday party, a basketball). Leave equation and diagram scenes on the plain background so the maths reads cleanly.
+- Write concrete, photographic search terms: "house cat walking", not "cat"; "earth from space", not "planet". Aim for footage on 3–5 scenes per episode.
+- The API key lives outside the repo (in `~/.pixabay_key` or the `PIXABAY_KEY` env var); never commit it. Without a key, renders fall back to the animated background automatically.
+
 ## Learning from the audience
 Each daily run records the latest numbers per episode in `state/log.json` (views, likes, comments, shares when available). Every Sunday's run writes a short review to `state/insights.md`:
 - Compare categories and hook types by views and engagement rate.
