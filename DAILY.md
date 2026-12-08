@@ -22,6 +22,8 @@ For every logged episode published in the last 30 days, fetch its latest metrics
 ## 2b. Review calendar (every review ends in at least one concrete improvement)
 Channel launch date: **2026-12-07**. Work out the channel's age in days each run. Every review is logged in `state/reviews.md` (date, type, findings, improvement made). Every review must change something: a rule in CHANNEL.md, the idea ranking, the improvement backlog, or the pipeline.
 
+> **Run schedule (saves usage): 3 runs a day.** 12:37 AM CT and 12:37 PM CT video runs (each also does the after-post check of the last slot, the before-post check of the next slot, and the start-of-day plan in the night run), plus the 11:07 PM CT end-of-day review (weekly assessment on Sundays). The separate final-check and post-check runs are paused; do their checks inside the video run. The final-check row below is optional, for manual runs only.
+
 | When | Review | Improvement it must produce |
 |---|---|---|
 | **Start of day** (the 1:37 AM ET run) | Plan the day: check today's date and trends, look at yesterday's numbers, choose today's two topics so they test different things (e.g. lane A vs lane B). | Write today's plan and the one thing being tested at the top of `state/reviews.md`. |
