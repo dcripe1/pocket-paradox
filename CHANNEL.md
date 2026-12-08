@@ -17,7 +17,7 @@ This is a standalone channel. It shares no files, branding, accounts or settings
 | Twist / kicker | 1 line | The extra surprise that makes it shareable (e.g. "Earth's size never mattered"). |
 | Outro | ≤ 4 s | "Did you guess it? Follow for a new paradox every day." |
 
-Length: 30–55 s. Script: ~90–130 words.
+Length: 28–45 s. Script: ~80–115 words. Cut every sentence that doesn't move toward the answer.
 
 ## Topics (any genre that fits the guess-then-reveal pattern)
 Probability and statistics paradoxes, geometry surprises, logic puzzles and riddles, counting and big-number shocks, physics intuition traps, everyday-life math (money, sports, games), language and perception puzzles, famous paradoxes told freshly.
@@ -32,7 +32,7 @@ Good: "Add 1 Meter of Rope Around Earth. How High Does It Lift?"
 Bad: "You WON'T BELIEVE this math 🤯🤯"
 
 Description: 1–2 sentence teaser, the short math, "New puzzle every day. Guess before the countdown ends.", hashtags (#Shorts plus 3–4 topical ones), and the credit line:
-`Narration voice: Piper TTS, LibriTTS model (CC BY 4.0). Visuals and music made for this channel.`
+`Narration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.`
 
 TikTok caption (`tiktok_caption` in script.json): one line restating the hook, then "Guess before the countdown 👇" and 4–5 hashtags (no #Shorts). TikTok posts are always labelled AI-generated.
 
@@ -42,7 +42,9 @@ Platforms: YouTube Shorts (Pocket Paradox, @PocketParadoxv) and TikTok (@pocketp
 - Deep navy/purple gradient with faint stars, gold (#FFCD3C) for answers, cyan (#5AC8FF) for diagrams, Inter font.
 - Header: "POCKET PARADOX" + episode number. Gold progress bar across the top.
 - Burned-in captions, 1–3 words at a time, white with black outline, lower third.
-- Narrator: Piper LibriTTS voice, speaker 72. Never change the voice without a deliberate decision logged in `state/insights.md`.
+- Narrator: Kokoro TTS, voice `af_heart` at speed 1.08 (since episode 3). Piper LibriTTS speaker 72 is only a fallback. Never change the voice without a deliberate decision logged in `state/insights.md`.
+- Every script sets `hook`: a short on-screen question shown for the whole first scene (for muted viewers).
+- Captions highlight each word in gold as it is spoken. The reveal scene zooms in with a flash. Every scene has a slow camera push.
 - Music: synthesized soft pad (generated per episode); tick on the countdown, chime on the reveal.
 
 ## Learning from the audience

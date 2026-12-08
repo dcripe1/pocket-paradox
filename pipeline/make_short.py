@@ -18,6 +18,10 @@ W, H, FPS, SR = 1080, 1920, 30, 44100
 VOICE = Path(os.environ.get("PP_VOICE", ROOT / "voices/en-us-libritts-high/en-us-libritts-high.onnx"))
 SPEAKER = 72          # the channel's narrator — keep fixed for brand consistency
 LENGTH_SCALE = 1.04   # slightly slower than default for clarity
+# Preferred narrator: Kokoro (Apache-2.0), far more natural than Piper. Falls back to Piper if missing.
+KOKORO_DIR = ROOT / "voices/kokoro"
+KOKORO_VOICE = os.environ.get("PP_KOKORO_VOICE", "af_heart")
+KOKORO_SPEED = 1.08
 
 # ---------- palette & fonts ----------
 BG_TOP, BG_BOT = (14, 18, 38), (32, 16, 52)
@@ -252,6 +256,13 @@ VISUALS = {k[2:]: v for k, v in globals().items() if k.startswith("v_")}
 
 # ---------- audio ----------
 def tts(text):
+    if (KOKORO_DIR / "kokoro-v1.0.onnx").exists():
+        global _KOKORO
+        if "_KOKORO" not in globals():
+            from kokoro_onnx import Kokoro
+            _KOKORO = Kokoro(str(KOKORO_DIR / "kokoro-v1.0.onnx"), str(KOKORO_DIR / "voices-v1.0.bin"))
+        audio, sr = _KOKORO.create(text, voice=KOKORO_VOICE, speed=KOKORO_SPEED, lang="en-us")
+        return [np.asarray(audio, np.float32)], sr
     from piper_tts import PiperVoice, SynthesisConfig
     global _VOICE
     if "_VOICE" not in globals():
@@ -347,16 +358,42 @@ def chrome(ep_num):
     return img
 
 
-def caption_img(text):
+def caption_img(text, active=-1):
+    """Caption chunk; the word being spoken (index `active`) is gold and slightly larger."""
     img, d = layer()
-    f = font(78, "Black")
-    lines = wrap(d, text.upper(), f, 900)
-    y = 1500 - 50 * (len(lines) - 1)
+    f, fa = font(80, "Black"), font(92, "Black")
+    words = text.upper().split()
+    lines = wrap(d, " ".join(words), f, 880)
+    y = 1490 - 52 * (len(lines) - 1)
+    wi = 0
     for ln in lines:
-        x = (W - d.textlength(ln, font=f)) / 2
-        d.text((x, y), ln, font=f, fill=(255, 255, 255), stroke_width=10, stroke_fill=(0, 0, 0))
-        y += 98
+        lw = ln.split()
+        widths = [d.textlength(w + " ", font=fa if wi + j == active else f) for j, w in enumerate(lw)]
+        x = (W - sum(widths) + d.textlength(" ", font=f)) / 2
+        for j, w in enumerate(lw):
+            on = wi + j == active
+            d.text((x, y - (8 if on else 0)), w, font=fa if on else f, fill=ACCENT if on else (255, 255, 255),
+                   stroke_width=10, stroke_fill=(0, 0, 0))
+            x += widths[j]
+        wi += len(lw)
+        y += 100
     return img
+
+
+def hook_img(text):
+    img, d = layer()
+    text_block(d, text, 360, size=66, color=ACCENT, max_w=940, weight="Black")
+    return img
+
+
+def zoom(frame, z):
+    """Center zoom of a float frame by factor z >= 1 (camera push / pop)."""
+    if z <= 1.001:
+        return frame
+    im = Image.fromarray(frame.clip(0, 255).astype(np.uint8))
+    cw, chh = W / z, H / z
+    box = ((W - cw) / 2, (H - chh) / 2, (W + cw) / 2, (H + chh) / 2)
+    return np.asarray(im.resize((W, H), Image.BILINEAR, box=box)).astype(np.float32)
 
 
 def to_arr(img):
@@ -377,9 +414,10 @@ def build(script_path):
 
     # 1) narration + timeline
     voice = []          # list of float32 arrays @SR
-    cursor = 0.35       # small lead-in
+    cursor = 0.15       # small lead-in
     timeline = []       # scenes: (start, end, scene)
-    caps = []           # (start, end, text)
+    caps = []           # (start, end, text) per chunk, for the .srt
+    wcaps = []          # (start, end, chunk_text, active_word_index) per word, for burned-in captions
     sfx = []            # (time, kind)
     for sc in ep["scenes"]:
         start = cursor
@@ -390,12 +428,16 @@ def build(script_path):
                 voice.append((cursor, a))
                 dur = len(a) / SR
                 chunks = caption_chunks(sent)
-                ws = [weight(c) for c in chunks]
+                allw = [w for c in chunks for w in c.split()]
+                tot = sum(weight(w) for w in allw)
                 tt = cursor
-                for c, wgt in zip(chunks, ws):
-                    d = dur * wgt / sum(ws)
-                    caps.append((tt, tt + d, c)); tt += d
-                cursor += dur + 0.12
+                for c in chunks:
+                    c0 = tt
+                    for j, w in enumerate(c.split()):
+                        d = dur * weight(w) / tot
+                        wcaps.append((tt, tt + d, c, j)); tt += d
+                    caps.append((c0, tt, c))
+                cursor += dur + 0.05
         if sc["visual"]["type"] == "countdown":
             secs = sc["visual"].get("seconds", 3)
             for k in range(secs):
@@ -403,7 +445,7 @@ def build(script_path):
             sc["_stage_times"] = [cursor + k for k in range(secs)]
             cursor += secs
             sfx.append((cursor, "reveal"))
-        cursor += sc.get("pause_after", 0.2)
+        cursor += sc.get("pause_after", 0.1)
         if sc.get("reveal"):
             sfx.append((start, "reveal"))
         timeline.append((start if timeline else 0.0, cursor, sc))
@@ -435,6 +477,8 @@ def build(script_path):
     bg = background()
     ch_rgb, ch_a = to_arr(chrome(ep_num))
     layer_cache, cap_cache = {}, {}
+    hook = to_arr(hook_img(ep["hook"])) if ep.get("hook") else None
+    hook_end = timeline[0][1] if timeline else 0
 
     def scene_layer(idx, sc, stage):
         key = (idx, stage)
@@ -472,12 +516,25 @@ def build(script_path):
             frame = frame * (1 - al * k) + rgb * (al * k)
             if sc.get("reveal") and preview_t is None:
                 preview_t = a + 1.0
-        frame = frame * (1 - ch_a) + ch_rgb * ch_a
-        for a, b, c in caps:
+        # camera: slow push within each scene; reveal scenes "pop" in with a flash
+        for a, b, sc in timeline:
             if a <= t < b:
-                if c not in cap_cache:
-                    cap_cache[c] = to_arr(caption_img(c))
-                rgb, al = cap_cache[c]
+                z = 1.0 + 0.045 * (t - a) / max(0.5, b - a)
+                if sc.get("reveal") and t - a < 0.3:
+                    z += 0.14 * (1 - (t - a) / 0.3) ** 2
+                frame = zoom(frame, z)
+                if sc.get("reveal") and t - a < 0.18:
+                    frame = frame + 160 * (1 - (t - a) / 0.18)
+                break
+        if hook is not None and t < hook_end:
+            hk = min(1.0, (hook_end - t) / 0.2)
+            frame = frame * (1 - hook[1] * hk) + hook[0] * (hook[1] * hk)
+        frame = frame * (1 - ch_a) + ch_rgb * ch_a
+        for a, b, c, j in wcaps:
+            if a <= t < b:
+                if (c, j) not in cap_cache:
+                    cap_cache[(c, j)] = to_arr(caption_img(c, j))
+                rgb, al = cap_cache[(c, j)]
                 frame = frame * (1 - al) + rgb * al
                 break
         # progress bar: keeps viewers aware the payoff is coming
