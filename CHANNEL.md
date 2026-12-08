@@ -1,6 +1,6 @@
 # Pocket Paradox — channel bible
 
-**One-line pitch:** One mind-bending puzzle a day: you guess before the countdown, then get the surprising answer explained in under a minute.
+**One-line pitch:** One mind-blowing everyday puzzle a day: you guess before the countdown, then get the surprising answer in under a minute. No maths degree needed.
 
 **Why people come back:** Every episode is a small game. The viewer commits to a guess, and the payoff is always at the end, so watching to the end is built in. Getting it right (or wrong) gives them a reason to comment. The daily habit, the numbered episodes (#001, #002…) and the fixed "lock in your guess" countdown make it a ritual.
 
@@ -19,9 +19,25 @@ This is a standalone channel. It shares no files, branding, accounts or settings
 
 Length: 28–45 s. Script: ~80–115 words. Cut every sentence that doesn't move toward the answer.
 
-## Topics (any genre that fits the guess-then-reveal pattern)
-Probability and statistics paradoxes, geometry surprises, logic puzzles and riddles, counting and big-number shocks, physics intuition traps, everyday-life math (money, sports, games), language and perception puzzles, famous paradoxes told freshly.
-Avoid: anything unverifiable or that depends on "fun facts" with weak sources, medical or financial advice, politics, real people, other creators' puzzles copied word-for-word. Classic puzzles are fine, but write every script in our own words with our own framing.
+## Topics: everyday, trendy, mainstream (not "math class")
+The audience is everyone scrolling, not maths fans. Each episode should feel like a mind-blowing fact you'd send to a friend, not a lesson.
+Priority topic lanes (rotate them, then let the data pick winners):
+1. **Money & choices:** "$1M now or a penny doubled for 30 days?", deals, tips, lottery-style odds, splitting bills.
+2. **Everyday life mysteries:** why the other line always moves faster, why the elevator always comes the wrong way, why your friends seem more popular than you.
+3. **Seasonal / what's trending this week:** tie the puzzle to the calendar (holidays, New Year, Super Bowl, Valentine's, exam season, summer travel). Check the date every run.
+4. **Food, sports, games, travel:** pizza sizes, free throws, card shuffles, plane seats, dice games.
+5. **Mind tricks & illusions:** perception puzzles you can show on screen, psychology surprises.
+6. **Huge-number shocks:** time, space and size comparisons ("how long is a billion seconds?").
+Use classic paradoxes only when they can be told through an everyday situation.
+Avoid: anything unverifiable, medical or financial advice, politics, real people or brands as the subject, copying other creators' scripts.
+
+## Tone
+- Talk like a friend sharing something wild, not a teacher. Short, punchy sentences. Contractions. Second person ("you").
+- Hooks are a bold situation or a choice: "Would you take...", "This shouldn't be possible...", "Your brain is lying to you about...". Never start with "Today we..." or a definition.
+- No made-up statistics such as "99% of people get this wrong". "Most people guess..." is fine.
+- Maths stays behind the scenes: show the idea with real footage and simple visuals and analogies. **At most one short equation scene per episode**, and only if it's the clearest way. Never show more than one formula on screen.
+- The twist line should be the shareable one ("so your friends really are more popular than you").
+- TikTok captions can use casual phrasing and trending tags (#fyp is fine); YouTube titles stay clear and honest.
 
 ## Accuracy
 Every number on screen must be checked (do the math in Python before rendering). If a puzzle has a famous "gotcha" ambiguity (Monty Hall host rules, boy-or-girl wording), state the rules explicitly in the setup.
