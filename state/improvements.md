@@ -5,7 +5,7 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 ## Next up (highest expected impact first)
 - [ ] Motion in diagrams: animate the key change (e.g. the rope ring growing outward, bars filling, dots lighting up one by one) instead of fading in finished images.
 - [ ] Loop ending: last line flows back into the first frame so replays feel seamless (replays count in Shorts).
-- [ ] Comment prompt: on-screen "Did you get it? A/B/C" at the reveal to invite comments.
+- [ ] Comment prompt (rule added 2026-12-07 EOD; first used in #003): build a reusable on-screen 'comment A/B/C' badge visual so it isn't just a text scene.
 - [ ] New visual types: number line, clock, coins flipping, dice rolling, people icons, calendar grid.
 - [ ] Pacing pass: target 35–45 s; cut any sentence that doesn't move toward the answer.
 - [ ] Music: vary the chord progression per category so episodes don't sound identical.

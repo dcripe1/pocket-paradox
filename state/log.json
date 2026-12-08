@@ -25,7 +25,7 @@
       "category": "probability",
       "hook_type": "how-many question",
       "title": "How Many People Until Two Share a Birthday?",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-07",
       "publish_at": "2026-12-07T11:00:00-05:00",
       "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0002.mp4",
@@ -33,7 +33,8 @@
         "youtube": "6b1647da12d16c2e39a3e7b5",
         "tiktok": "6b1647dda5bed0ae3e3e9a16"
       },
-      "metrics": {}
+      "metrics": {},
+      "published_at": "2026-12-07T16:02:27Z"
     }
   ],
   "buffer": {
