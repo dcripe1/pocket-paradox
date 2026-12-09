@@ -82,16 +82,18 @@
       "title": "One 18-Inch Pizza or Two 12-Inch Pizzas?",
       "category": "food",
       "hook_type": "this-or-that",
-      "status": "scheduled",
-      "scheduled_for": "2026-12-09T16:00:00-06:00",
+      "status": "published",
+      "scheduled_for": null,
       "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0005.mp4",
       "buffer": {
         "youtube": "6b19907bb9f97bfff03db014",
         "tiktok": "6b1990890029786dd2b85283"
       },
-      "youtube_url": null,
+      "youtube_url": "https://www.youtube.com/watch?v=86yclWreatg",
       "qa_total": 34,
-      "seconds": 21.3
+      "seconds": 21.3,
+      "published_at": "2026-12-09T17:35:03Z",
+      "note": "Posted now (11:35 AM CT) at owner request after the 10 AM slot was missed."
     }
   ],
   "buffer": {
