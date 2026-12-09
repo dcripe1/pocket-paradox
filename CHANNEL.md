@@ -80,6 +80,9 @@ Each daily run records the latest numbers per episode in `state/log.json` (views
 ## Comment prompt (added 2026-12-07)
 Right after the reveal, one short line spoken and on screen that asks viewers to say what they guessed ("Did you say 1, 2 or 3? Be honest in the comments."). End the YouTube description and TikTok caption with a question too. Comments push Shorts; we had 0 on the first two videos. Use the `comment` visual (speech bubble + A/B/C chips) as the last scene.
 
+## Opening rule (added 2026-12-08 EOD, from TikTok watch time)
+Scene 1 is ONE big plain question on screen (a `title` card, no kicker, no banner), spoken in 10 words or fewer. The answer choices are on screen by about 3 s. Data: one-question opener held 10.5 s; busy openers held under 5 s.
+
 ## Hook banner rule (added 2026-12-08)
 The hook banner is one line (≤ 26 characters) and says something different from the title card below it.
 

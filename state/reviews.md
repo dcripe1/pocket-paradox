@@ -3,10 +3,10 @@
 ## Scorecard (each episode must beat the previous one)
 | Episode | QA total (/35) | Views at 24 h (YT / TT) | Main fix applied vs previous |
 |---|---|---|---|
-| 0001 | n/a (pre-QA) | 158 / n/a (Buffer TT stats stale) | baseline |
-| 0002 | 24 (retro-scored) | 4 at ~1 h / n/a |
-| 0004 | 33 | | Unique footage (never reused), 1-line hook banner different from title card, comment bubble centred with chips shown at once |
-| 0003 | 31 | | Footage opener, no screen held >4 s, comment-prompt bubble, bars fit above captions | baseline |
+| 0001 | n/a (pre-QA) | 163 / 143 (avg watch 6.5 s) | baseline |
+| 0002 | 24 (retro-scored) | 53 / 154, 2 comments (avg watch 10.5 s) |
+| 0004 | 33 | 0 at 1 min / 80 at ~1.5 h (avg watch 4.7 s) | Unique footage (never reused), 1-line hook banner different from title card, comment bubble centred with chips shown at once |
+| 0003 | 31 | 9 at ~40 min / 88 (avg watch 3.8 s) | Footage opener, no screen held >4 s, comment-prompt bubble, bars fit above captions | baseline |
 
 
 Per-episode quality scores (before posting) and performance notes (12–48 h after posting). Newest first.
@@ -40,3 +40,10 @@ Per-episode quality scores (before posting) and performance notes (12–48 h aft
 - Fixes for #004: (1) PIPELINE: `fetch_footage` skips any Pixabay id used earlier in this episode or any past one (`state/footage_used.json`); (2) RULE: hook banner is one line (≤ 26 chars) and must say something different from the title card; (3) PIPELINE: comment bubble text centred, chips shown immediately.
 - Landed? Yes: 3 different clips (cash, coins, piggy bank), banner "$1 million or one penny?" vs card "A penny that doubles every day for 30 days", bubble centred.
 - Ops note: worker restarted mid-run again (render + hosting done, scheduling lost). Rescheduled to the next slot. Rule added: schedule in Buffer immediately after hosting, before any write-ups.
+
+### End of day · 2026-12-08 (Tue)
+- Numbers (Buffer, TikTok refreshed 03:09Z): TikTok views #001 143, #002 154 (2 comments, 1 like), #003 88, #004 80. YouTube #001 163, #002 53; #003/#004 not refreshed yet.
+- KEY FINDING: TikTok average watch time FELL as the videos got "better": #002 10.5 s → #001 6.5 s → #004 4.7 s → #003 3.8 s. Viewers leave in the first ~4 s on the new videos.
+- Why (from first-frame check): #003/#004 open with 4 text layers at once (hook banner + kicker + title card + captions) over busy footage, and the first spoken sentence is long (15–16 words) before the question lands. #002, the best holder and the only one with comments, opened on ONE big, plain question.
+- Improvement made: PIPELINE: when scene 1 is a `title`, the hook banner is not drawn (the title card IS the hook), and the kicker is dropped; RULE: scene 1 = one big question, spoken in ≤ 10 words, answer choices on screen by ~3 s. Next video must test this; success = TikTok avg watch > 6 s.
+- Ops: 2 restarts today; #003 and #004 both posted late (owner asked to post immediately). Tomorrow: #005 at 4 PM CT (Buffer 24 h limit), then 10 AM/4 PM from Thursday.

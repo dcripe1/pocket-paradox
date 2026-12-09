@@ -1,12 +1,15 @@
 # Audience insights
 
 ## Do more
+- Open on ONE big, plain question (#002: 10.5 s avg watch on TikTok, 2 comments). Probability/"how many" puzzles get comments.
 - Concrete physical setups you can picture (rope round Earth) with a shocking small/large number (#001: 158 YT views day 1).
 
 ## Do less
+- Busy openers: banner + kicker + title + captions over footage (#003 3.8 s, #004 4.7 s avg watch). Long first sentences.
 - Endings with no call to answer: 0 comments on #001 and #002.
 
 ## Test next
+- #005: single-question opener (≤10 spoken words, no banner/kicker). Target TikTok avg watch > 6 s.
 - Comment prompt at the reveal (from #003): do comments appear?
 - Trendy everyday topics vs classic puzzles
 - Footage-heavy vs diagram-heavy episodes

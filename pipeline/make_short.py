@@ -87,9 +87,8 @@ def layer():
 
 def v_title(p, stage):
     img, d = layer()
-    if p.get("kicker"):
-        centered(d, (W / 2, 560), p["kicker"].upper(), font(46, "Bold"), ACCENT2)
-    text_block(d, p["text"], 900, size=p.get("size", 104))
+    # one element only: the big question (kicker ignored on purpose)
+    text_block(d, p["text"], 860, size=p.get("size", 112))
     return img
 
 
@@ -568,7 +567,9 @@ def build(script_path):
     bg = background()
     ch_rgb, ch_a = to_arr(chrome(ep_num))
     layer_cache, cap_cache = {}, {}
-    hook = to_arr(hook_img(ep["hook"])) if ep.get("hook") else None
+    # The title card IS the hook when the video opens on one: never stack a banner on top of it (busy openers lost viewers in <4 s).
+    first_is_title = bool(ep["scenes"]) and ep["scenes"][0]["visual"]["type"] == "title"
+    hook = to_arr(hook_img(ep["hook"])) if ep.get("hook") and not first_is_title else None
     hook_end = timeline[0][1] if timeline else 0
 
     def scene_layer(idx, sc, stage):
