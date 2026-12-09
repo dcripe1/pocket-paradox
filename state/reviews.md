@@ -5,6 +5,7 @@
 |---|---|---|---|
 | 0001 | n/a (pre-QA) | 158 / n/a (Buffer TT stats stale) | baseline |
 | 0002 | 24 (retro-scored) | 4 at ~1 h / n/a |
+| 0004 | 33 | | Unique footage (never reused), 1-line hook banner different from title card, comment bubble centred with chips shown at once |
 | 0003 | 31 | | Footage opener, no screen held >4 s, comment-prompt bubble, bars fit above captions | baseline |
 
 
@@ -12,6 +13,7 @@ Per-episode quality scores (before posting) and performance notes (12–48 h aft
 
 | Episode | Stage | Hook | Visuals | Captions | Pacing | Payoff | Title | Trend | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| 0004 | pre-post | 5 | 4 | 5 | 5 | 4 | 5 | 5 | 33/35 (+2 vs #003, none lower). 27.6 s. |
 | 0003 | pre-post | 4 | 4 | 5 | 4 | 4 | 5 | 5 | 31/35. Fixed bars overlapping captions (re-render) and low-contrast gold-on-white in the bubble. |
 | 0002 | retro | 3 | 2 | 4 | 3 | 4 | 5 | 3 | 24/35, scored from its contact sheet on 2026-12-08. |
 
@@ -29,3 +31,12 @@ Per-episode quality scores (before posting) and performance notes (12–48 h aft
 - Fixes for #003: (1) open on real footage with a ≤8-word hook banner; (2) no screen held >4 s: split explanations into short scenes, footage on 4 of 8; (3) NEW pipeline visual `comment` (speech bubble + A/B/C chips, answer in gold) used as the last scene, every episode from now on.
 - Landed? Yes: contact sheets compared. Also found and fixed in QA: `bars` now auto-fits above the caption zone (carries over), bubble emphasis uses dark red for contrast.
 - Ops note: worker restart delayed this run ~11 h; the 10 AM slot was missed, so #003 goes out at 4 PM CT Dec 8.
+
+### Previous video critique · #003 twelve days (written before #004)
+- Weakest 1: the reveal reused the SAME stone-wall clip as the opener (two searches returned one Pixabay video), so the payoff looked like a replay.
+- Weakest 2: opener was cluttered: 2-line hook banner saying the same thing as the title card underneath.
+- Weakest 3: comment bubble text sat high with empty space below; answer chips only appeared halfway through the scene.
+- Keep: real footage behind the big gold reveal number, and the speech-bubble comment ending.
+- Fixes for #004: (1) PIPELINE: `fetch_footage` skips any Pixabay id used earlier in this episode or any past one (`state/footage_used.json`); (2) RULE: hook banner is one line (≤ 26 chars) and must say something different from the title card; (3) PIPELINE: comment bubble text centred, chips shown immediately.
+- Landed? Yes: 3 different clips (cash, coins, piggy bank), banner "$1 million or one penny?" vs card "A penny that doubles every day for 30 days", bubble centred.
+- Ops note: worker restarted mid-run again (render + hosting done, scheduling lost). Rescheduled to the next slot. Rule added: schedule in Buffer immediately after hosting, before any write-ups.

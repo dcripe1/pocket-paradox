@@ -80,5 +80,8 @@ Each daily run records the latest numbers per episode in `state/log.json` (views
 ## Comment prompt (added 2026-12-07)
 Right after the reveal, one short line spoken and on screen that asks viewers to say what they guessed ("Did you say 1, 2 or 3? Be honest in the comments."). End the YouTube description and TikTok caption with a question too. Comments push Shorts; we had 0 on the first two videos. Use the `comment` visual (speech bubble + A/B/C chips) as the last scene.
 
+## Hook banner rule (added 2026-12-08)
+The hook banner is one line (≤ 26 characters) and says something different from the title card below it.
+
 ## Pacing rule (added 2026-12-08)
 No single screen holds longer than ~4 s. Split long explanations into short scenes, and open on real footage, not a plain text card.

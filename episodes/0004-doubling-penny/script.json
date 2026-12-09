@@ -1,0 +1,50 @@
+{
+  "id": "0004",
+  "slug": "doubling-penny",
+  "category": "money",
+  "hook_type": "would-you-rather",
+  "title": "$1 Million Now or a Penny That Doubles for 30 Days?",
+  "hook": "$1 million or one penny?",
+  "tiktok_caption": "$1,000,000 right now, or 1 penny that doubles every day for 30 days? Pick before the countdown 👇 Which did you take? #money #wouldyourather #finance #brainteaser #funfacts",
+  "description": "Would you take $1 million today, or one penny that doubles every day for 30 days? Most people grab the million. The penny wins: on day 30 it's worth $5,368,709.12.\n\nThe catch is how slow it starts. Day 10: $5.12. Day 20: $5,242.88. It doesn't pass $1 million until day 28 ($1.34M), then day 29 is $2.68M and day 30 is $5.37M. That's doubling: 0.01 × 2^29.\n\nWhich did you pick? Tell us in the comments.\n\n#Shorts #money #wouldyourather #compounding #brainteaser\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+  "tags": ["penny doubled", "would you rather", "money", "compound interest", "brain teaser", "shorts"],
+  "scenes": [
+    {
+      "say": "A million dollars right now, or one penny that doubles every day for thirty days?",
+      "visual": {"type": "title", "kicker": "Pick one", "text": "A penny that *doubles* every day for 30 days."},
+      "footage": "money cash counting"
+    },
+    {
+      "say": "Most people grab the million. Which one are you?",
+      "visual": {"type": "options", "question": "You take...", "options": ["$1 million today", "The doubling penny"]}
+    },
+    {
+      "say": "Lock it in.",
+      "visual": {"type": "countdown", "seconds": 3},
+      "pause_after": 0.05
+    },
+    {
+      "say": "Take the penny. On day thirty, it's worth over five million dollars.",
+      "reveal": true,
+      "visual": {"type": "big", "above": "Day 30, the penny is worth", "value": "$5.37M", "size": 220, "below": "Over *5 times* the million."},
+      "footage": "gold coins"
+    },
+    {
+      "say": "But it's sneaky. After ten days, you have five bucks.",
+      "visual": {"type": "big", "above": "Day 10", "value": "$5.12", "below": "Feels like a *terrible* deal."},
+      "footage": "piggy bank"
+    },
+    {
+      "say": "Day twenty? Just five thousand.",
+      "visual": {"type": "big", "above": "Day 20", "value": "$5,243", "below": "Still *way* behind."}
+    },
+    {
+      "say": "It only passes a million on day twenty eight. Then it doubles, and doubles again.",
+      "visual": {"type": "equation", "lines": ["Day 28: $1.34M", "Day 29: $2.68M", "Day 30: $5.37M"], "size": 92}
+    },
+    {
+      "say": "Did you take the million? Be honest in the comments.",
+      "visual": {"type": "comment", "text": "Did you take the *million?*", "options": ["$1M", "Penny"], "answer": 1, "sub": "Follow for more"}
+    }
+  ]
+}

@@ -53,7 +53,26 @@
       "qa_total": 31,
       "seconds": 31.9,
       "published_at": "2026-12-08T17:47:15Z",
-      "note": "Posted now (11:47 AM CT) at owner request after the 10 AM slot was missed."
+      "note": "Posted now (11:47 AM CT) at owner request after the 10 AM slot was missed.",
+      "tiktok_url": "https://tiktok.com/@pocketparadoxx/video/7716991218709810446"
+    },
+    {
+      "id": "0004",
+      "slug": "doubling-penny",
+      "title": "$1 Million Now or a Penny That Doubles for 30 Days?",
+      "category": "money",
+      "hook_type": "would-you-rather",
+      "status": "scheduled",
+      "scheduled_for": "2026-12-09T10:00:00-06:00",
+      "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0004.mp4",
+      "buffer": {
+        "youtube": "6b18b23d9deff8d778d513e0",
+        "tiktok": "6b18b23f9deff8d778d51448"
+      },
+      "youtube_url": null,
+      "qa_total": 33,
+      "seconds": 27.6,
+      "note": "Made for 4 PM Dec 8; worker restart stopped the run before scheduling, so moved to 10 AM Dec 9."
     }
   ],
   "buffer": {

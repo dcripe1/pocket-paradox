@@ -258,9 +258,9 @@ def v_comment(p, stage):
     bx0, by0, bx1, by1 = 110, 520, W - 110, 900
     d.rounded_rectangle((bx0, by0, bx1, by1), 60, fill=(255, 255, 255, 235))
     d.polygon([(W / 2 - 60, by1 - 2), (W / 2 + 40, by1 - 2), (W / 2 - 90, by1 + 110)], fill=(255, 255, 255, 235))
-    text_block(d, p.get("text", "What did you guess?"), (by0 + by1) / 2 - 70, size=p.get("size", 80), color=(20, 20, 40), max_w=760, accent=(200, 40, 70))
+    text_block(d, p.get("text", "What did you guess?"), (by0 + by1) / 2 - 10, size=p.get("size", 88), color=(20, 20, 40), max_w=760, accent=(200, 40, 70))
     opts = p.get("options", [])
-    if opts and stage >= 1:
+    if opts:
         n = len(opts)
         cw = (W - 220 - 30 * (n - 1)) / n
         for i, o in enumerate(opts):
@@ -273,7 +273,7 @@ def v_comment(p, stage):
     if p.get("sub"):
         text_block(d, p["sub"], 1420, size=56, color=ACCENT, weight="ExtraBold")
     return img
-v_comment.stages = lambda p: 2 if p.get("options") else 1
+v_comment.stages = lambda p: 1
 
 
 VISUALS = {k[2:]: v for k, v in globals().items() if k.startswith("v_")}
@@ -374,8 +374,10 @@ def pixabay_key():
     return k
 
 
-def fetch_footage(query, cache_dir, min_dur=4):
-    """Download a matching clip (prefers 1080p/720p, at least min_dur seconds). Returns path or None."""
+def fetch_footage(query, cache_dir, min_dur=4, avoid=None):
+    """Download a matching clip (prefers 1080p/720p, at least min_dur seconds). Returns path or None.
+    Clips whose Pixabay id is in `avoid` (used earlier in this or any past episode) are skipped."""
+    avoid = avoid if avoid is not None else set()
     import urllib.request, urllib.parse
     key = pixabay_key()
     if not key:
@@ -388,6 +390,8 @@ def fetch_footage(query, cache_dir, min_dur=4):
         hits = json.loads(get(url))["hits"]
         hits = [h for h in hits if h.get("duration", 0) >= min_dur] or hits
         for h in hits:
+            if h["id"] in avoid:
+                continue
             for q in ("medium", "large", "small"):
                 v = h["videos"].get(q) or {}
                 if v.get("url") and v.get("height", 0) >= 540:
@@ -395,6 +399,7 @@ def fetch_footage(query, cache_dir, min_dur=4):
                     out = cache_dir / f"pixabay-{h['id']}-{q}.mp4"
                     if not out.exists():
                         out.write_bytes(get(v["url"]))
+                    avoid.add(h["id"])
                     return out
     except Exception as e:  # never fail a render because of footage
         print(f"footage skipped for {query!r}: {e}", file=sys.stderr)
@@ -574,12 +579,21 @@ def build(script_path):
         return layer_cache[key]
 
     footage = {}
+    # Never repeat a clip: not within this episode, not from any earlier episode.
+    used_file = ROOT / "state/footage_used.json"
+    used = json.loads(used_file.read_text()) if used_file.exists() else {}
+    avoid = {int(i) for k, ids in used.items() if k != ep["id"] for i in ids}
+    mine = set()
     for idx, (a, b, sc) in enumerate(timeline):
         q = sc.get("footage")
         if q:
-            fp = fetch_footage(q, out_dir / "_footage", min_dur=min(8, b - a))
+            before = set(avoid)
+            fp = fetch_footage(q, out_dir / "_footage", min_dur=min(8, b - a), avoid=avoid)
             if fp:
                 footage[idx] = fp
+                mine |= avoid - before
+    used[ep["id"]] = sorted(mine)
+    used_file.write_text(json.dumps(used, indent=1))
     readers = {}
 
     tmp_video = out_dir / "_video.mp4"

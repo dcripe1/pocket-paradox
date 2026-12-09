@@ -11,6 +11,7 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 - [ ] Render speed: precompute and cache layers more aggressively (currently about 3.5 min per episode).
 
 ## Done
+- [x] 2026-12-08 · #004: footage never repeats (per episode and across episodes); comment bubble centred with chips shown at once.
 - [x] 2026-12-08 · #003: `comment` visual (speech bubble + A/B/C chips) as the closing scene; `bars` auto-fit above captions; text_block accent colour option.
 - [x] 2026-12-08 · from #003: real stock footage behind scenes (Pixabay, filmed clips only, auto-darkened, skips fade-in).
 - [x] 2026-12-07 · from #003: natural Kokoro narrator, hook banner, word-by-word gold captions, slow camera push, reveal zoom-pop + flash, tighter pacing (~37 s vs 43 s).
