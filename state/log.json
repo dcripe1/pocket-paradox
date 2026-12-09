@@ -94,6 +94,23 @@
       "seconds": 21.3,
       "published_at": "2026-12-09T17:35:03Z",
       "note": "Posted now (11:35 AM CT) at owner request after the 10 AM slot was missed."
+    },
+    {
+      "id": "0006",
+      "slug": "checkout-line",
+      "title": "Why Is the Other Checkout Line Always Faster?",
+      "category": "everyday",
+      "hook_type": "why question",
+      "status": "published",
+      "published_at": "2026-12-09T23:32:28Z",
+      "youtube_url": "https://www.youtube.com/watch?v=6b19e50ae63d8e6a1bcb8e4e",
+      "buffer": {
+        "youtube": "6b19e50ae63d8e6a1bcb8e4e",
+        "tiktok": "6b19e513e0c82bff34fa410e"
+      },
+      "qa_total": 34,
+      "seconds": 24.1,
+      "note": "Meant for 4 PM CT; worker restart delayed it to 5:32 PM CT (posted immediately). Buffer accepted a 3rd post within 24 h, so the 2/24h limit is not strict."
     }
   ],
   "buffer": {

@@ -27,7 +27,7 @@
       "say": "It's math. With three lines open, another line wins two times out of three.",
       "reveal": true,
       "visual": {"type": "big", "above": "Another line wins", "value": "2 in 3", "below": "with *3 lines* open."},
-      "footage": "people waiting in line"
+      "footage": "cashier supermarket queue"
     },
     {
       "say": "Your line is just one of three. The odds it's the fastest? One in three.",
@@ -36,7 +36,7 @@
     {
       "say": "Five lines open? Someone else beats you four times out of five.",
       "visual": {"type": "big", "above": "With 5 lines", "value": "4 in 5", "below": "*someone else* is faster."},
-      "footage": "shopping cart"
+      "footage": "supermarket shopping cart"
     },
     {
       "say": "So which line do you always pick? Tell me in the comments.",

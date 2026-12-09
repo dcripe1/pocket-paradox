@@ -269,7 +269,10 @@ def v_comment(p, stage):
             d.rounded_rectangle((x, 1110, x + cw, 1290), 34, fill=(ACCENT if gold else (255, 255, 255, 30)),
                                 outline=ACCENT if gold else (255, 255, 255, 110), width=4)
             centered(d, (x + cw / 2, 1128), "ABCD"[i], font(58), (20, 20, 40) if gold else ACCENT2)
-            centered(d, (x + cw / 2, 1200), o, font(46, "Bold"), (20, 20, 40) if gold else INK)
+            fs = 46
+            while fs > 26 and d.textlength(o, font=font(fs, "Bold")) > cw - 24:
+                fs -= 2  # shrink long chip labels so they never spill into the next chip
+            centered(d, (x + cw / 2, 1200), o, font(fs, "Bold"), (20, 20, 40) if gold else INK)
     if p.get("sub"):
         text_block(d, p["sub"], 1420, size=56, color=ACCENT, weight="ExtraBold")
     return img
