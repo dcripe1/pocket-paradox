@@ -62,17 +62,18 @@
       "title": "$1 Million Now or a Penny That Doubles for 30 Days?",
       "category": "money",
       "hook_type": "would-you-rather",
-      "status": "scheduled",
-      "scheduled_for": "2026-12-09T10:00:00-06:00",
+      "status": "published",
+      "scheduled_for": null,
       "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0004.mp4",
       "buffer": {
         "youtube": "6b18b23d9deff8d778d513e0",
         "tiktok": "6b18b23f9deff8d778d51448"
       },
-      "youtube_url": null,
+      "youtube_url": "https://www.youtube.com/watch?v=_G5y0mX4j9s",
       "qa_total": 33,
       "seconds": 27.6,
-      "note": "Made for 4 PM Dec 8; worker restart stopped the run before scheduling, so moved to 10 AM Dec 9."
+      "note": "Missed 4 PM Dec 8 (worker restart); posted at 7:44 PM CT at owner request.",
+      "published_at": "2026-12-09T01:44:10Z"
     }
   ],
   "buffer": {

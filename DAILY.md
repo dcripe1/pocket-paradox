@@ -36,7 +36,7 @@ Channel launch date: **2026-12-07**. Work out the channel's age in days each run
 | **End of week 3** (age 21 days) | Check that the week-2 decisions worked. Look for format fatigue (falling retention or comments). | Refresh one format element (hook style, countdown look, ending, length) and A/B test it for a week. |
 | **End of month** (last day of each month, end-of-day review) | Monthly report: growth per platform, best and worst 3 episodes, what changed and whether it helped. | Set next month's 3 priorities at the top of `state/insights.md`, and give the owner a short headline of the report in the run summary. |
 
-> **Restart safety:** the worker can restart mid-run. Schedule the post in Buffer straight after hosting the MP4 (step 6 → 7), and push the episode folder right away; write reviews afterwards. If a run finds a rendered but unscheduled episode (video.mp4 present, no Buffer ids in log.json), schedule it first instead of making a new one.
+> **Restart safety:** the worker can restart mid-run. Schedule the post in Buffer straight after hosting the MP4 (step 6 → 7), and push the episode folder right away; write reviews afterwards. **Owner preference:** if a slot was missed and the video is ready, post it right away (shareNow) instead of waiting for the next slot, as long as Buffer's 2-per-24h limit allows. Then schedule the next video for the next slot the limit allows. If a run finds a rendered but unscheduled episode (video.mp4 present, no Buffer ids in log.json), schedule it first instead of making a new one.
 
 ## 3a. Learn from the previous video (required, every episode)
 Before choosing today's topic, study the **most recent episode**:
