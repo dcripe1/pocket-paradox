@@ -1,0 +1,48 @@
+{
+  "id": "0005",
+  "slug": "pizza-sizes",
+  "category": "food",
+  "hook_type": "this-or-that",
+  "title": "One 18-Inch Pizza or Two 12-Inch Pizzas?",
+  "tiktok_caption": "One 18-inch pizza or two 12-inch pizzas: which is more pizza? Pick before the countdown 👇 What did you pick? #pizza #food #foodhack #wouldyourather #funfacts",
+  "description": "One 18-inch pizza or two 12-inch pizzas: which is more pizza? Most people pick the two. The one big pizza wins.\n\nPizza sizes measure across, but you eat the area. One 18-inch pizza is about 254 square inches. Two 12-inch pizzas are about 226. The difference, about 28 square inches, is exactly the size of a 6-inch pizza. (Area = π × radius²: π×9² vs 2×π×6².)\n\nWhat did you pick? Tell us in the comments.\n\n#Shorts #pizza #food #foodhack #funfacts\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+  "tags": ["pizza", "pizza size", "food hack", "would you rather", "fun facts", "shorts"],
+  "scenes": [
+    {
+      "say": "One eighteen inch pizza, or two twelve inch pizzas?",
+      "visual": {"type": "title", "text": "One *18-inch* pizza or two *12-inch* pizzas?"},
+      "footage": "pizza"
+    },
+    {
+      "say": "Which one is more pizza?",
+      "visual": {"type": "options", "question": "More pizza?", "options": ["One 18-inch", "Two 12-inch", "Exactly the same"]}
+    },
+    {
+      "say": "Lock it in.",
+      "visual": {"type": "countdown", "seconds": 3},
+      "pause_after": 0.05
+    },
+    {
+      "say": "The one big pizza. And it's not even close.",
+      "reveal": true,
+      "visual": {"type": "big", "above": "More pizza", "value": "One 18\"", "size": 220, "below": "beats *two 12s.*"},
+      "footage": "pizza slice cheese"
+    },
+    {
+      "say": "Sizes measure across. But you eat the whole circle.",
+      "visual": {"type": "compare", "items": [
+        {"label": "One 18\"", "r": 250, "value": "254 in²", "color": [255, 205, 60]},
+        {"label": "Two 12\"", "r": 167, "value": "226 in²"}
+      ], "cy": 680, "caption": "You eat the *area,* not the width."}
+    },
+    {
+      "say": "The difference? Twenty eight square inches. That's a free six inch pizza.",
+      "visual": {"type": "big", "above": "The difference is", "value": "a free 6\"", "size": 190, "below": "pizza, *every single time.*"},
+      "footage": "pizza oven fire"
+    },
+    {
+      "say": "Did you pick the two twelves? Be honest in the comments.",
+      "visual": {"type": "comment", "text": "Did you pick *two 12s?*", "options": ["One 18", "Two 12s", "Same"], "answer": 0, "sub": "Follow for more"}
+    }
+  ]
+}

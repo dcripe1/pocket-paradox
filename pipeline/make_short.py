@@ -131,7 +131,8 @@ def v_options(p, stage):
         text_block(d, p["question"], 470, size=70)
     opts = p["options"]
     y0 = 700
-    for i, o in enumerate(opts[: stage + 1]):
+    shown = opts if p.get("all", True) else opts[: stage + 1]
+    for i, o in enumerate(shown):
         y = y0 + i * 210
         hl = p.get("answer") == i
         box = (110, y, W - 110, y + 170)
@@ -139,7 +140,7 @@ def v_options(p, stage):
         d.text((150, y + 42), "ABCD"[i], font=font(76), fill=ACCENT if hl else ACCENT2)
         d.text((260, y + 50), o, font=font(64, "Bold"), fill=INK)
     return img
-v_options.stages = lambda p: len(p["options"])
+v_options.stages = lambda p: 1 if p.get("all", True) else len(p["options"])  # all choices at once by default: get them on screen fast
 
 
 def v_circle(p, stage):

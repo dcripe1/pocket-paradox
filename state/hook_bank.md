@@ -7,3 +7,6 @@ Alternative hooks not used, kept for future tests. Format: episode, then hook.
 - 0003: 12 Days of Christmas: how many gifts? (used)
 - 0003: The 12 Days of Christmas song hides a crazy number.
 - 0003: You'd end up owning 42 swans. Here's why.
+- 0005: One 18-inch pizza or two 12-inch pizzas? (used)
+- 0005: Your pizza order is ripping you off.
+- 0005: Two pizzas is NOT more pizza.

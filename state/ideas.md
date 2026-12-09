@@ -8,7 +8,7 @@ The daily run picks from here or invents something better, then deletes the line
 - [everyday] Why do your friends have more friends than you? (friendship paradox: popular people show up in more friend lists)
 - [everyday] Why does the elevator always come the wrong way first? (it spends more time on the side of the building with more floors)
 - [seasonal: New Year] How long is a billion seconds? Over 31 years. A trillion? About 31,700 years
-- [food] One 18-inch pizza or two 12-inch pizzas? (the one 18-inch: more pizza)
+- [x used #005] [food] One 18-inch pizza or two 12-inch pizzas? (the one 18-inch: more pizza)
 - [counting] Fold a sheet of paper 42 times: how thick? (past the Moon)
 - [probability] Monty Hall with 100 doors. Stating the host's rules makes switching obvious.
 - [logic] Two guards, one always lies: the one question that finds the safe door

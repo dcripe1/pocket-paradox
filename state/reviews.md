@@ -5,6 +5,7 @@
 |---|---|---|---|
 | 0001 | n/a (pre-QA) | 163 / 143 (avg watch 6.5 s) | baseline |
 | 0002 | 24 (retro-scored) | 53 / 154, 2 comments (avg watch 10.5 s) |
+| 0005 | 34 | | One-question opener (no banner/kicker), all choices on screen at 3.5 s, 21 s total |
 | 0004 | 33 | 0 at 1 min / 80 at ~1.5 h (avg watch 4.7 s) | Unique footage (never reused), 1-line hook banner different from title card, comment bubble centred with chips shown at once |
 | 0003 | 31 | 9 at ~40 min / 88 (avg watch 3.8 s) | Footage opener, no screen held >4 s, comment-prompt bubble, bars fit above captions | baseline |
 
@@ -13,6 +14,7 @@ Per-episode quality scores (before posting) and performance notes (12–48 h aft
 
 | Episode | Stage | Hook | Visuals | Captions | Pacing | Payoff | Title | Trend | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| 0005 | pre-post | 5 | 4 | 5 | 5 | 5 | 5 | 5 | 34/35 (+1 vs #004, none lower). Fixed: options showed only A (render bug), compare layout raised. |
 | 0004 | pre-post | 5 | 4 | 5 | 5 | 4 | 5 | 5 | 33/35 (+2 vs #003, none lower). 27.6 s. |
 | 0003 | pre-post | 4 | 4 | 5 | 4 | 4 | 5 | 5 | 31/35. Fixed bars overlapping captions (re-render) and low-contrast gold-on-white in the bubble. |
 | 0002 | retro | 3 | 2 | 4 | 3 | 4 | 5 | 3 | 24/35, scored from its contact sheet on 2026-12-08. |
@@ -47,3 +49,12 @@ Per-episode quality scores (before posting) and performance notes (12–48 h aft
 - Why (from first-frame check): #003/#004 open with 4 text layers at once (hook banner + kicker + title card + captions) over busy footage, and the first spoken sentence is long (15–16 words) before the question lands. #002, the best holder and the only one with comments, opened on ONE big, plain question.
 - Improvement made: PIPELINE: when scene 1 is a `title`, the hook banner is not drawn (the title card IS the hook), and the kicker is dropped; RULE: scene 1 = one big question, spoken in ≤ 10 words, answer choices on screen by ~3 s. Next video must test this; success = TikTok avg watch > 6 s.
 - Ops: 2 restarts today; #003 and #004 both posted late (owner asked to post immediately). Tomorrow: #005 at 4 PM CT (Buffer 24 h limit), then 10 AM/4 PM from Thursday.
+
+### Previous video critique · #004 doubling penny (written before #005)
+- Weakest 1: opener stacked banner + kicker + title + captions over busy cash footage; first sentence 16 words. TikTok avg watch 4.7 s.
+- Weakest 2: choices appeared one at a time, so the full A/B wasn't readable until ~6 s.
+- Weakest 3: Day 20 and the Day 28–30 list were plain text on the star background, the flattest stretch.
+- Keep: escalating big numbers ($5.12 → $5,243 → $5.37M) and the comment bubble.
+- Fixes for #005: (1) one-question opener, 8 spoken words, no banner/kicker (pipeline, from EOD review); (2) PIPELINE: `options` shows all choices at once by default; (3) visual payoff via a `compare` diagram plus footage behind the "free 6-inch pizza" twist.
+- Landed? Yes: frame 0 = the whole question; A/B/C fully visible at 3.5 s; video 21 s (was 28).
+- Ops: worker restarted again mid-run (~10 h gap); scheduled for 4 PM CT as planned, both posts confirmed in Buffer.
