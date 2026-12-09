@@ -136,7 +136,7 @@ def v_options(p, stage):
         y = y0 + i * 210
         hl = p.get("answer") == i
         box = (110, y, W - 110, y + 170)
-        d.rounded_rectangle(box, 36, fill=(255, 255, 255, 22), outline=ACCENT if hl else (255, 255, 255, 90), width=6 if hl else 3)
+        d.rounded_rectangle(box, 36, fill=(10, 12, 30, 190), outline=ACCENT if hl else (255, 255, 255, 90), width=6 if hl else 3)
         d.text((150, y + 42), "ABCD"[i], font=font(76), fill=ACCENT if hl else ACCENT2)
         d.text((260, y + 50), o, font=font(64, "Bold"), fill=INK)
     return img
