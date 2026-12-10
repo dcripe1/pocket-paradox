@@ -1,0 +1,19 @@
+{
+  "id": "0008",
+  "slug": "paper-fold-moon",
+  "category": "huge numbers",
+  "hook_type": "how-thick question",
+  "title": "Fold Paper 42 Times. How Thick Is It?",
+  "tiktok_caption": "Fold a sheet of paper 42 times. How thick is it? Guess before the countdown 👇 What did you say? #mindblown #funfacts #space #brainteaser #didyouknow",
+  "description": "If you could fold a normal sheet of paper (0.1 mm thick) in half 42 times, how thick would it be? It would reach past the Moon.\n\nEvery fold doubles the thickness: 0.1 mm × 2^42 ≈ 440,000 km, and the Moon is about 384,000 km away. 10 folds ≈ 10 cm, 20 folds ≈ 105 m, 30 folds ≈ 107 km. In real life you can't fold paper more than about 12 times, so this is a thought experiment about doubling.\n\nWhat did you guess? Tell us in the comments.\n\n#Shorts #mindblown #funfacts #space #didyouknow\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+  "tags": ["paper folding", "fold paper 42 times", "moon", "exponential", "fun facts", "shorts"],
+  "scenes": [
+    {"say": "Fold paper forty two times. How thick is it?", "visual": {"type": "title", "text": "Fold paper *42 times.* How thick is it?"}, "footage": ["folding paper", "paper sheet"]},
+    {"say": "A few meters? Taller than Everest? Or past the Moon?", "visual": {"type": "options", "question": "It would be...", "options": ["A few meters", "Taller than Everest", "Past the Moon"]}, "footage": ["mount everest", "mountain peak snow"]},
+    {"say": "Lock it in.", "visual": {"type": "countdown", "seconds": 3}, "pause_after": 0.05},
+    {"say": "Past the Moon. About four hundred forty thousand kilometers.", "reveal": true, "visual": {"type": "big", "above": "42 folds reaches", "value": "the Moon", "size": 200, "below": "*440,000 km* of paper."}, "footage": ["full moon", "moon"]},
+    {"say": "Every fold doubles it. Ten folds? About as thick as a phone is long.", "visual": {"type": "big", "above": "10 folds", "value": "10 cm", "below": "about a *phone's* length."}, "footage": ["smartphone hand", "phone"]},
+    {"say": "Twenty folds? Taller than a skyscraper. Thirty? You're in space.", "visual": {"type": "big", "above": "20 folds · 30 folds", "value": "105 m → 107 km", "size": 112, "below": "Skyscraper, then *space.*"}, "footage": ["skyscraper", "city skyline"]},
+    {"say": "Did you say a few meters? Be honest in the comments.", "visual": {"type": "comment", "text": "Did you say *a few meters?*", "options": ["Meters", "Everest", "The Moon"], "answer": 2, "sub": "Follow for more"}}
+  ]
+}

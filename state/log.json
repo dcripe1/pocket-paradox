@@ -128,6 +128,23 @@
       "youtube_url": null,
       "qa_total": 34,
       "seconds": 23.2
+    },
+    {
+      "id": "0008",
+      "slug": "paper-fold-moon",
+      "title": "Fold Paper 42 Times. How Thick Is It?",
+      "category": "huge numbers",
+      "hook_type": "how-thick question",
+      "status": "scheduled",
+      "scheduled_for": "2026-12-10T16:00:00-06:00",
+      "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0008.mp4",
+      "buffer": {
+        "youtube": "6b1a58a4563a660e27a5e99f",
+        "tiktok": "6b1a58a6eaf8fcd7acb0991b"
+      },
+      "youtube_url": null,
+      "qa_total": 35,
+      "seconds": 24.5
     }
   ],
   "buffer": {

@@ -5,6 +5,9 @@
 |---|---|---|---|
 | 0001 | n/a (pre-QA) | 163 / 143 (avg watch 6.5 s) | baseline |
 | 0002 | 24 (retro-scored) | 53 / 154, 2 comments (avg watch 10.5 s) |
+| 0008 | 35 | | Thought-experiment caveat in description; QA caught edge-touching value text (size 130→112) |
+| 0007 | 34 | | Footage query fallbacks; every clip matches its line |
+| 0006 | 33 | | Chip labels auto-fit; darker option boxes over footage |
 | 0005 | 34 | | One-question opener (no banner/kicker), all choices on screen at 3.5 s, 21 s total |
 | 0004 | 33 | 0 at 1 min / 80 at ~1.5 h (avg watch 4.7 s) | Unique footage (never reused), 1-line hook banner different from title card, comment bubble centred with chips shown at once |
 | 0003 | 31 | 9 at ~40 min / 88 (avg watch 3.8 s) | Footage opener, no screen held >4 s, comment-prompt bubble, bars fit above captions | baseline |
@@ -65,3 +68,9 @@ Per-episode quality scores (before posting) and performance notes (12–48 h aft
 - Fixes for #007: PIPELINE `footage` takes a list of queries (specific first, fallbacks after); every scene's footage literally shows the thing said (clock, hourglass, candles, calendar, pyramids); no diagram-only screens.
 - Landed: yes, every clip matches its line. QA 34/35.
 - Ops: Buffer posting needed owner approval each time after restarts; owner approved unattended posting on 2026-12-10 (.claude/settings.json allow rule).
+
+### Previous video critique · #007 billion seconds (written before #008)
+- Weakest: two big-number cards in a row (11.6 days, 31,700 yrs) felt samey; options scene took 4 s; ending bubble faded late.
+- Keep: footage that literally matches every line.
+- Fixes for #008: escalation in one scene (105 m → 107 km) instead of two similar cards; honest caveat ("you can't really fold paper 12+ times") in description; QA rule: any value text closer than 30 px to the frame edge gets resized (caught and fixed).
+- QA 35/35.
