@@ -103,7 +103,7 @@
       "hook_type": "why question",
       "status": "published",
       "published_at": "2026-12-09T23:32:28Z",
-      "youtube_url": "https://www.youtube.com/watch?v=6b19e50ae63d8e6a1bcb8e4e",
+      "youtube_url": "https://www.youtube.com/watch?v=Trc0p4D3Pgo",
       "buffer": {
         "youtube": "6b19e50ae63d8e6a1bcb8e4e",
         "tiktok": "6b19e513e0c82bff34fa410e"
@@ -111,6 +111,23 @@
       "qa_total": 34,
       "seconds": 24.1,
       "note": "Meant for 4 PM CT; worker restart delayed it to 5:32 PM CT (posted immediately). Buffer accepted a 3rd post within 24 h, so the 2/24h limit is not strict."
+    },
+    {
+      "id": "0007",
+      "slug": "billion-seconds",
+      "title": "How Long Is a Billion Seconds?",
+      "category": "huge numbers",
+      "hook_type": "how-long question",
+      "status": "scheduled",
+      "scheduled_for": "2026-12-10T10:00:00-06:00",
+      "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0007.mp4",
+      "buffer": {
+        "youtube": "6b1a56f8263843d08b4a2ce0",
+        "tiktok": "6b1a56fadaef79825d8638a1"
+      },
+      "youtube_url": null,
+      "qa_total": 34,
+      "seconds": 23.2
     }
   ],
   "buffer": {

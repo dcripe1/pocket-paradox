@@ -58,3 +58,10 @@ Per-episode quality scores (before posting) and performance notes (12–48 h aft
 - Fixes for #005: (1) one-question opener, 8 spoken words, no banner/kicker (pipeline, from EOD review); (2) PIPELINE: `options` shows all choices at once by default; (3) visual payoff via a `compare` diagram plus footage behind the "free 6-inch pizza" twist.
 - Landed? Yes: frame 0 = the whole question; A/B/C fully visible at 3.5 s; video 21 s (was 28).
 - Ops: worker restarted again mid-run (~10 h gap); scheduled for 4 PM CT as planned, both posts confirmed in Buffer.
+
+### Previous video critique · #006 checkout line (written before #007)
+- Weakest: reveal footage (snowy walkers) and "4 in 5" footage (street market) didn't match the line; 3-dot grid was a flat, static screen.
+- Keep: open-ended comment question ("Which line do you pick?") invites real answers.
+- Fixes for #007: PIPELINE `footage` takes a list of queries (specific first, fallbacks after); every scene's footage literally shows the thing said (clock, hourglass, candles, calendar, pyramids); no diagram-only screens.
+- Landed: yes, every clip matches its line. QA 34/35.
+- Ops: Buffer posting needed owner approval each time after restarts; owner approved unattended posting on 2026-12-10 (.claude/settings.json allow rule).

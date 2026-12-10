@@ -593,7 +593,11 @@ def build(script_path):
         q = sc.get("footage")
         if q:
             before = set(avoid)
-            fp = fetch_footage(q, out_dir / "_footage", min_dur=min(8, b - a), avoid=avoid)
+            fp = None
+            for qq in ([q] if isinstance(q, str) else q):  # a list = most specific first, broader fallbacks after
+                fp = fetch_footage(qq, out_dir / "_footage", min_dur=min(8, b - a), avoid=avoid)
+                if fp:
+                    break
             if fp:
                 footage[idx] = fp
                 mine |= avoid - before

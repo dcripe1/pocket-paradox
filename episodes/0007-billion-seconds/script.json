@@ -1,0 +1,19 @@
+{
+  "id": "0007",
+  "slug": "billion-seconds",
+  "category": "huge numbers",
+  "hook_type": "how-long question",
+  "title": "How Long Is a Billion Seconds?",
+  "tiktok_caption": "How long is a billion seconds? Guess before the countdown 👇 What did you say? #funfacts #mindblown #numbers #brainteaser #didyouknow",
+  "description": "How long is a billion seconds? Most people guess a few days or a year. It's almost 32 years.\n\nA million seconds is about 11.6 days. A billion seconds is about 31.7 years. A trillion seconds is about 31,700 years, far longer than all of recorded history (writing is about 5,000 years old). Check: 1,000,000,000 ÷ (60 × 60 × 24 × 365.25) ≈ 31.7.\n\nWhat did you guess? Tell us in the comments.\n\n#Shorts #funfacts #mindblown #numbers #didyouknow\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+  "tags": ["billion seconds", "big numbers", "fun facts", "mind blown", "brain teaser", "shorts"],
+  "scenes": [
+    {"say": "How long is a billion seconds?", "visual": {"type": "title", "text": "How long is a *billion seconds?*"}, "footage": ["clock ticking", "clock"]},
+    {"say": "A week? A year? Or thirty years?", "visual": {"type": "options", "question": "A billion seconds is...", "options": ["About a week", "About a year", "Over 30 years"]}, "footage": ["hourglass sand", "hourglass"]},
+    {"say": "Lock it in.", "visual": {"type": "countdown", "seconds": 3}, "pause_after": 0.05},
+    {"say": "Almost thirty two years. Born today, you'd hit a billion seconds in your thirties.", "reveal": true, "visual": {"type": "big", "above": "A billion seconds is", "value": "31.7 yrs", "size": 210, "below": "Born today? You hit it in your *30s.*"}, "footage": ["birthday cake candles", "birthday candles"]},
+    {"say": "A million seconds? Just eleven and a half days.", "visual": {"type": "big", "above": "A million seconds", "value": "11.6 days", "size": 200, "below": "Less than *two weeks.*"}, "footage": ["calendar pages", "calendar"]},
+    {"say": "And a trillion seconds? Thirty one thousand years. Longer than all of recorded history.", "visual": {"type": "big", "above": "A trillion seconds", "value": "31,700 yrs", "size": 180, "below": "Longer than *all of recorded history.*"}, "footage": ["ancient ruins", "pyramids"]},
+    {"say": "So, did you say a year? Be honest in the comments.", "visual": {"type": "comment", "text": "Did you say *a year?*", "options": ["A week", "A year", "30+ years"], "answer": 2, "sub": "Follow for more"}}
+  ]
+}
