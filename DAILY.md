@@ -38,6 +38,8 @@ Channel launch date: **2026-12-07**. Work out the channel's age in days each run
 
 > **Queue cushion (owner must never step in):** keep 3 future slots filled on both channels. Runs can start hours late after worker restarts; a full queue means posting never depends on a run being on time. Under 2 slots filled → make 2 episodes this run. New episodes go into the next empty slot after the last queued one.
 
+> **YouTube 24-hour limit (added 2026-12-11, after #010 failed on YouTube):** Buffer allows at most 2 YouTube posts in any rolling 24 h, counted from the time each post was actually SENT (usually 1–4 min after its slot). So a YouTube post must be scheduled at least **24 h + 10 min after the sentAt of the YouTube post two before it**. Use the 10:00/16:00 slot if that is late enough, otherwise the first :15/:30/:45 after it. TikTok keeps the plain 10:00/16:00 slots. Every run checks for posts with status `error`; if one says "daily posting limit", re-post it with shareNow as soon as the window allows and push the later YouTube posts back so they clear it.
+
 > **Restart safety:** the worker can restart mid-run. Schedule the post in Buffer straight after hosting the MP4 (step 6 → 7), and push the episode folder right away; write reviews afterwards. **Owner preference:** if a slot was missed and the video is ready, post it right away (shareNow) instead of waiting for the next slot, as long as Buffer's 2-per-24h limit allows. Then schedule the next video for the next slot the limit allows. If a run finds a rendered but unscheduled episode (video.mp4 present, no Buffer ids in log.json), schedule it first instead of making a new one.
 
 ## 3a. Learn from the previous video (required, every episode)

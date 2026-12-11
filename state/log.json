@@ -162,13 +162,16 @@
    "id": "0010",
    "slug": "soda-can",
    "title": "Soda Can: Is It Taller or Longer Around?",
-   "status": "scheduled",
+   "status": "published",
    "due": "2026-12-11T16:00:00-06:00",
    "buffer": {
     "youtube": "6b1b4b4ca46e408d20936a34",
     "tiktok": "6b1b4b50a46e408d20936a67"
    },
-   "qa": 35
+   "qa": 35,
+   "youtube": "https://www.youtube.com/watch?v=Lm1bgMQUjgc",
+   "tiktok": "https://tiktok.com/@pocketparadoxx/video/7718169909422771470",
+   "note": "YouTube hit Buffer 2-per-24h limit at 16:00; re-posted 16:02 CT"
   },
   {
    "id": "0011",
@@ -181,7 +184,8 @@
     "youtube": "6b1b9717d26164b7b9eddfbf",
     "tiktok": "6b1b9720623bb285404f1a00"
    },
-   "qa": 35
+   "qa": 35,
+   "due_youtube": "2026-12-12T10:15:00-06:00"
   },
   {
    "id": "0012",
@@ -194,7 +198,8 @@
     "youtube": "6b1b9727f8a960ad80f060ce",
     "tiktok": "6b1b972c8bef3245b35e5041"
    },
-   "qa": 35
+   "qa": 35,
+   "due_youtube": "2026-12-12T16:15:00-06:00"
   },
   {
    "id": "0013",
@@ -207,7 +212,8 @@
     "youtube": "6b1c4b16493a6639d48e97f4",
     "tiktok": "6b1c4b1d8f298016c65a1460"
    },
-   "qa": 35
+   "qa": 35,
+   "due_youtube": "2026-12-13T10:30:00-06:00"
   }
  ],
  "buffer": {
