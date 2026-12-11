@@ -1,7 +1,7 @@
 # Idea backlog
 
 ## Huge-number queue (main format, pick from here first; numbers checked 2026-12-10)
-- How long to spend $1 billion at $1,000 a day? (2,740 years: start in ancient Egypt... still spending. Rome-era start ≈ 2,740 y ago fits 700 BC)
+- How long to spend $1 billion at $1,000 a day? (~2,740 years: you would have had to start around 700 BC to finish today)
 - How tall is a stack of a billion $1 bills? (≈110 km, past the edge of space at 100 km; bill ≈ 0.11 mm)
 - How many times does your heart beat in a lifetime? (~3 billion at 70 bpm over 80 years)
 - How far do you walk in a lifetime? (~166,000 km at 7,500 steps/day: 4 times around Earth)
