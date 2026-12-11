@@ -89,12 +89,13 @@ The hook banner is one line (≤ 26 characters) and says something different fro
 ## Pacing rule (added 2026-12-08)
 No single screen holds longer than ~4 s. Split long explanations into short scenes, and open on real footage, not a plain text card.
 
-## Main format: "How big is a number you hear all the time?" (owner request 2026-12-10)
-The billion-seconds video (#007) got ~1,000 YouTube views, 2–3× anything else. The owner wants more like it. **At least 3 of every 4 videos use this format**; the 4th can be an everyday pick-a-side (pizza style) to drive comments.
-What made #007 work (copy the recipe, never the topic or numbers):
-1. A huge number people hear every day (billion, million, lifetime, Moon, Sun), turned into something you can FEEL: time, distance, money, your own body.
-2. Title = "How long/far/many/tall is …?" in ≤ 7 words. Answer is NOT in the title.
-3. Choices span small → absurd (days / a year / 32 years). The real answer is the shocking one.
-4. Reveal is ONE big number, then 1–2 escalation lines that stack on it, then the comment ending.
-5. Footage shows the literal thing in every line (clock, Moon, cash, heart, crowd).
-Never redo a used topic or a near-copy of its math (no "count to a million" after "billion seconds"). Each pick must be a NEW unit or object.
+## Popularity checklist (owner request 2026-12-10): every video must aim to be as popular as #007
+Goal: every video pulls views like billion seconds (~1,000 YT views), WHATEVER the topic. Topics stay varied; never copy a topic or its math.
+Why #007 (983 views) and #004 (470) beat the rest: anyone gets the question in 2 seconds, it uses a word everyone knows (billion, million, Moon), the answer is shocking (people guess days, it's 32 years), and the video is short (23 s) so people finish and replay it. #006 (3 views) had no number and no shock.
+Before picking an idea, score it 0–2 on each, and only make ideas scoring 8+ out of 10:
+1. **2-second question:** a 12-year-old gets it instantly, no maths words.
+2. **Shock gap:** the common guess is off by 10× or more, or flips to the opposite.
+3. **Everyday stakes:** money, time, food, your body, phone, Earth/Moon/space.
+4. **Title pull:** ≤ 7 words, a big familiar word, answer NOT in the title.
+5. **Short + loop:** fits in 20–25 s with the last line flowing back into the first.
+Log the score next to the idea in state/log.json ("pop_score"). After 3 days, compare pop_score with real views and adjust the checklist.

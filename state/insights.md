@@ -1,5 +1,5 @@
 ## Latest (2026-12-10 EOD)
-- OWNER DIRECTION: more videos like billion seconds. At least 3 of 4 videos = huge-number format (CHANNEL.md, 'Main format'). Pick from the huge-number queue in ideas.md first.
+- OWNER DIRECTION: every video should be as popular as billion seconds (not the same format). Use the Popularity checklist in CHANNEL.md; only make ideas scoring 8+/10. Keep topics varied.
 - YouTube winner format: huge number you can picture (billion seconds 983 views, penny 470, paper fold 244 in 90 min). Do more.
 - TikTok: single-question opener works (avg watch 7.2/6.6/5.8/7.5 s vs 3.8/4.5 before). Keep it.
 - Comments come from everyday pick-a-side choices (pizza, birthday). Alternate huge-number and pick-a-side episodes.
