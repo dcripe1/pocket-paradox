@@ -74,3 +74,27 @@ Per-episode quality scores (before posting) and performance notes (12–48 h aft
 - Keep: footage that literally matches every line.
 - Fixes for #008: escalation in one scene (105 m → 107 km) instead of two similar cards; honest caveat ("you can't really fold paper 12+ times") in description; QA rule: any value text closer than 30 px to the frame edge gets resized (caught and fixed).
 - QA 35/35.
+
+### End of day · 2026-12-10 (Thu) — owner-requested review
+Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
+| # | Topic | YT views | YT likes | TT views | TT avg watch | Comments |
+|---|---|---|---|---|---|---|
+| 001 | rope | 165 | 2 | 143 | 6.7 s | 0 |
+| 002 | birthday | 82 | 2 | 157 | 10.3 s | 2 TT |
+| 003 | 12 days | 56 | 0 | 89 | 3.8 s | 0 |
+| 004 | penny | 470 | 4 | 90 | 4.5 s | 0 |
+| 005 | pizza | 306 | 1 | 182 | 7.2 s | 2 YT + 1 TT |
+| 006 | checkout | 3 | 0 | 119 | 6.6 s | 0 |
+| 007 | billion sec | **983** | 10 | 98 | 5.8 s | 0 |
+| 008 | paper fold | 244 (1.5 h old) | 8 | 37 (40 min old) | 7.5 s | 0 |
+- Totals: YouTube ~2,300 views, TikTok ~915.
+- FINDING 1: YouTube is now the growth engine. "Huge number you can picture" (billion seconds, doubling penny, paper to the Moon) is the winning format there: 470 → 983 → 244 in 90 min. Relatable/no-number topics died on YT (#006 checkout: 3 views).
+- FINDING 2: the single-question opener fixed TikTok watch time: 3.8/4.5 s before → 7.2, 6.6, 5.8, 7.5 s after (target > 6 s hit 3 of 4).
+- FINDING 3: comments only come from "pick a side" everyday choices (birthday, pizza). TikTok views are flat (~100–180); its reach needs comments/shares.
+- Plan: alternate the two winners: (a) huge-number reveal for YouTube reach, (b) everyday pick-a-side for comments. #009 deck shuffle = (a), #010 soda can = (b). Avoid pure "relatable observation" topics without a number.
+
+### Previous video critique · #008 paper fold (written before #009/#010)
+- Weakest: reveal footage far too dark (Moon barely visible behind branches); "the Moon" text filled the full width and hid the subject; ending just stopped (no replay pull).
+- Fixes: (1) PIPELINE auto-exposure now lifts dark clips too (gain up to 1.8×) and the mid-frame shade is lighter; (2) PIPELINE `big` value auto-fits to ≤ 860 px wide; (3) SCRIPT loop ending: last line trails into the first ("…and next time you" → "Shuffle a deck").
+- QA #009: 35/35 (footage visibly brighter, every clip on topic). QA #010: 35/35 after two re-renders. Caught in QA: "string" query returned a double-bass player and "cans" a watering can; fixed with specific queries (tape measure, cola can opening).
+- Lesson: avoid one-word footage queries that have a second meaning (string, cans); always put the drink or object word first.

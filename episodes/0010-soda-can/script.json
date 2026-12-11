@@ -1,0 +1,112 @@
+{
+ "id": "0010",
+ "slug": "soda-can",
+ "category": "everyday geometry",
+ "hook_type": "which-is-longer question",
+ "title": "Soda Can: Is It Taller or Longer Around?",
+ "tiktok_caption": "Soda can: is it taller, or longer around? Guess before the countdown 👇 Most people get this wrong #mindblown #lifehacks #funfacts #brainteaser #didyouknow",
+ "description": "Which is longer: a soda can's height, or the distance around it? Around, by a lot.\n\nA standard 12 oz can is about 12.2 cm tall and 6.6 cm wide. The distance around is π × width ≈ 3.14 × 6.6 ≈ 20.7 cm, about 1.7 times its height. Try it with a piece of string.\n\nWhat did you guess? Tell us in the comments.\n\n#Shorts #mindblown #funfacts #lifehacks #didyouknow\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": [
+  "soda can",
+  "circumference",
+  "pi",
+  "optical illusion",
+  "fun facts",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "say": "A soda can. Is it taller, or longer around?",
+   "visual": {
+    "type": "title",
+    "text": "Soda can: *taller* or longer *around?*"
+   },
+   "footage": [
+    "soda can",
+    "cola can"
+   ]
+  },
+  {
+   "say": "The height? Around it? Or about the same?",
+   "visual": {
+    "type": "options",
+    "question": "Which is longer?",
+    "options": [
+     "The height",
+     "Around it",
+     "About the same"
+    ]
+   },
+   "footage": [
+    "soda cans shelf",
+    "beverage cans",
+    "cola can"
+   ]
+  },
+  {
+   "say": "Lock it in.",
+   "visual": {
+    "type": "countdown",
+    "seconds": 3
+   },
+   "pause_after": 0.05
+  },
+  {
+   "say": "Around. By a lot. Twenty centimeters around, only twelve tall.",
+   "reveal": true,
+   "visual": {
+    "type": "big",
+    "above": "around the can",
+    "value": "20.7 cm",
+    "below": "It's only *12.2 cm* tall."
+   },
+   "footage": [
+    "cola can opening",
+    "opening soda can",
+    "cola drink"
+   ]
+  },
+  {
+   "say": "Why? Around is pi times the width. And pi is more than three.",
+   "visual": {
+    "type": "big",
+    "above": "around = π × width",
+    "value": "3.14 × 6.6",
+    "size": 160,
+    "below": "Three widths and a bit."
+   },
+   "footage": [
+    "pouring soda",
+    "soda glass ice"
+   ]
+  },
+  {
+   "say": "Wrap a string around it, then stand it up. It's way taller than the can.",
+   "visual": {
+    "type": "big",
+    "above": "string around the can",
+    "value": "1.7×",
+    "below": "taller than the *can itself.*"
+   },
+   "footage": [
+    "measuring tape",
+    "tape measure",
+    "ruler measuring"
+   ]
+  },
+  {
+   "say": "Did you say the height? Most people do. Tell me below. Next time you see",
+   "visual": {
+    "type": "comment",
+    "text": "Did you say *the height?*",
+    "options": [
+     "Height",
+     "Around",
+     "Same"
+    ],
+    "answer": 1,
+    "sub": "Follow for more"
+   }
+  }
+ ]
+}

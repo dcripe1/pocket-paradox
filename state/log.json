@@ -1,158 +1,182 @@
 {
-  "channel": "Pocket Paradox",
-  "publish_time": "17:00 America/New_York",
-  "episodes": [
-    {
-      "id": "0001",
-      "slug": "rope-around-earth",
-      "category": "geometry",
-      "hook_type": "impossible-sounding question",
-      "title": "Add 1 Meter of Rope Around Earth. How High Does It Lift?",
-      "status": "published",
-      "created": "2026-12-06",
-      "publish_at": "2026-12-07T00:20:00-05:00",
-      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0001.mp4",
-      "metrics": {},
-      "buffer_post_ids": {
-        "youtube": "6b163e4d78e96a263b90b25e",
-        "tiktok": "6b163ece1c7bb424031a0208"
-      },
-      "youtube_url": "https://www.youtube.com/watch?v=AwLXDZY_AFE"
-    },
-    {
-      "id": "0002",
-      "slug": "birthday-paradox",
-      "category": "probability",
-      "hook_type": "how-many question",
-      "title": "How Many People Until Two Share a Birthday?",
-      "status": "published",
-      "created": "2026-12-07",
-      "publish_at": "2026-12-07T11:00:00-05:00",
-      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0002.mp4",
-      "buffer_post_ids": {
-        "youtube": "6b1647da12d16c2e39a3e7b5",
-        "tiktok": "6b1647dda5bed0ae3e3e9a16"
-      },
-      "metrics": {},
-      "published_at": "2026-12-07T16:02:27Z"
-    },
-    {
-      "id": "0003",
-      "slug": "twelve-days-gifts",
-      "title": "How Many Gifts Are in the 12 Days of Christmas?",
-      "category": "seasonal",
-      "hook_type": "how-many question",
-      "status": "published",
-      "scheduled_for": null,
-      "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0003.mp4",
-      "buffer": {
-        "youtube": "6b18427a59adf582947b3d85",
-        "tiktok": "6b18427dd65b41a0ca9c901a"
-      },
-      "youtube_url": "https://www.youtube.com/watch?v=12pF3wFZl1A",
-      "qa_total": 31,
-      "seconds": 31.9,
-      "published_at": "2026-12-08T17:47:15Z",
-      "note": "Posted now (11:47 AM CT) at owner request after the 10 AM slot was missed.",
-      "tiktok_url": "https://tiktok.com/@pocketparadoxx/video/7716991218709810446"
-    },
-    {
-      "id": "0004",
-      "slug": "doubling-penny",
-      "title": "$1 Million Now or a Penny That Doubles for 30 Days?",
-      "category": "money",
-      "hook_type": "would-you-rather",
-      "status": "published",
-      "scheduled_for": null,
-      "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0004.mp4",
-      "buffer": {
-        "youtube": "6b18b23d9deff8d778d513e0",
-        "tiktok": "6b18b23f9deff8d778d51448"
-      },
-      "youtube_url": "https://www.youtube.com/watch?v=_G5y0mX4j9s",
-      "qa_total": 33,
-      "seconds": 27.6,
-      "note": "Missed 4 PM Dec 8 (worker restart); posted at 7:44 PM CT at owner request.",
-      "published_at": "2026-12-09T01:44:10Z",
-      "tiktok_url": "https://tiktok.com/@pocketparadoxx/video/7717114076832288014"
-    },
-    {
-      "id": "0005",
-      "slug": "pizza-sizes",
-      "title": "One 18-Inch Pizza or Two 12-Inch Pizzas?",
-      "category": "food",
-      "hook_type": "this-or-that",
-      "status": "published",
-      "scheduled_for": null,
-      "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0005.mp4",
-      "buffer": {
-        "youtube": "6b19907bb9f97bfff03db014",
-        "tiktok": "6b1990890029786dd2b85283"
-      },
-      "youtube_url": "https://www.youtube.com/watch?v=86yclWreatg",
-      "qa_total": 34,
-      "seconds": 21.3,
-      "published_at": "2026-12-09T17:35:03Z",
-      "note": "Posted now (11:35 AM CT) at owner request after the 10 AM slot was missed."
-    },
-    {
-      "id": "0006",
-      "slug": "checkout-line",
-      "title": "Why Is the Other Checkout Line Always Faster?",
-      "category": "everyday",
-      "hook_type": "why question",
-      "status": "published",
-      "published_at": "2026-12-09T23:32:28Z",
-      "youtube_url": "https://www.youtube.com/watch?v=Trc0p4D3Pgo",
-      "buffer": {
-        "youtube": "6b19e50ae63d8e6a1bcb8e4e",
-        "tiktok": "6b19e513e0c82bff34fa410e"
-      },
-      "qa_total": 34,
-      "seconds": 24.1,
-      "note": "Meant for 4 PM CT; worker restart delayed it to 5:32 PM CT (posted immediately). Buffer accepted a 3rd post within 24 h, so the 2/24h limit is not strict."
-    },
-    {
-      "id": "0007",
-      "slug": "billion-seconds",
-      "title": "How Long Is a Billion Seconds?",
-      "category": "huge numbers",
-      "hook_type": "how-long question",
-      "status": "scheduled",
-      "scheduled_for": "2026-12-10T10:00:00-06:00",
-      "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0007.mp4",
-      "buffer": {
-        "youtube": "6b1a56f8263843d08b4a2ce0",
-        "tiktok": "6b1a56fadaef79825d8638a1"
-      },
-      "youtube_url": null,
-      "qa_total": 34,
-      "seconds": 23.2
-    },
-    {
-      "id": "0008",
-      "slug": "paper-fold-moon",
-      "title": "Fold Paper 42 Times. How Thick Is It?",
-      "category": "huge numbers",
-      "hook_type": "how-thick question",
-      "status": "scheduled",
-      "scheduled_for": "2026-12-10T16:00:00-06:00",
-      "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0008.mp4",
-      "buffer": {
-        "youtube": "6b1a58a4563a660e27a5e99f",
-        "tiktok": "6b1a58a6eaf8fcd7acb0991b"
-      },
-      "youtube_url": null,
-      "qa_total": 35,
-      "seconds": 24.5
-    }
-  ],
-  "buffer": {
-    "organization_id": "6b157a18e16413a1c11a402c",
-    "account_timezone": "America/Chicago",
-    "channels": {
-      "youtube": "6b157a505ead0a865d335859",
-      "tiktok": "6b163ea55ead0a865d3ed267"
-    }
+ "channel": "Pocket Paradox",
+ "publish_time": "17:00 America/New_York",
+ "episodes": [
+  {
+   "id": "0001",
+   "slug": "rope-around-earth",
+   "category": "geometry",
+   "hook_type": "impossible-sounding question",
+   "title": "Add 1 Meter of Rope Around Earth. How High Does It Lift?",
+   "status": "published",
+   "created": "2026-12-06",
+   "publish_at": "2026-12-07T00:20:00-05:00",
+   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0001.mp4",
+   "metrics": {},
+   "buffer_post_ids": {
+    "youtube": "6b163e4d78e96a263b90b25e",
+    "tiktok": "6b163ece1c7bb424031a0208"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=AwLXDZY_AFE"
+  },
+  {
+   "id": "0002",
+   "slug": "birthday-paradox",
+   "category": "probability",
+   "hook_type": "how-many question",
+   "title": "How Many People Until Two Share a Birthday?",
+   "status": "published",
+   "created": "2026-12-07",
+   "publish_at": "2026-12-07T11:00:00-05:00",
+   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0002.mp4",
+   "buffer_post_ids": {
+    "youtube": "6b1647da12d16c2e39a3e7b5",
+    "tiktok": "6b1647dda5bed0ae3e3e9a16"
+   },
+   "metrics": {},
+   "published_at": "2026-12-07T16:02:27Z"
+  },
+  {
+   "id": "0003",
+   "slug": "twelve-days-gifts",
+   "title": "How Many Gifts Are in the 12 Days of Christmas?",
+   "category": "seasonal",
+   "hook_type": "how-many question",
+   "status": "published",
+   "scheduled_for": null,
+   "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0003.mp4",
+   "buffer": {
+    "youtube": "6b18427a59adf582947b3d85",
+    "tiktok": "6b18427dd65b41a0ca9c901a"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=12pF3wFZl1A",
+   "qa_total": 31,
+   "seconds": 31.9,
+   "published_at": "2026-12-08T17:47:15Z",
+   "note": "Posted now (11:47 AM CT) at owner request after the 10 AM slot was missed.",
+   "tiktok_url": "https://tiktok.com/@pocketparadoxx/video/7716991218709810446"
+  },
+  {
+   "id": "0004",
+   "slug": "doubling-penny",
+   "title": "$1 Million Now or a Penny That Doubles for 30 Days?",
+   "category": "money",
+   "hook_type": "would-you-rather",
+   "status": "published",
+   "scheduled_for": null,
+   "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0004.mp4",
+   "buffer": {
+    "youtube": "6b18b23d9deff8d778d513e0",
+    "tiktok": "6b18b23f9deff8d778d51448"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=_G5y0mX4j9s",
+   "qa_total": 33,
+   "seconds": 27.6,
+   "note": "Missed 4 PM Dec 8 (worker restart); posted at 7:44 PM CT at owner request.",
+   "published_at": "2026-12-09T01:44:10Z",
+   "tiktok_url": "https://tiktok.com/@pocketparadoxx/video/7717114076832288014"
+  },
+  {
+   "id": "0005",
+   "slug": "pizza-sizes",
+   "title": "One 18-Inch Pizza or Two 12-Inch Pizzas?",
+   "category": "food",
+   "hook_type": "this-or-that",
+   "status": "published",
+   "scheduled_for": null,
+   "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0005.mp4",
+   "buffer": {
+    "youtube": "6b19907bb9f97bfff03db014",
+    "tiktok": "6b1990890029786dd2b85283"
+   },
+   "youtube_url": "https://www.youtube.com/watch?v=86yclWreatg",
+   "qa_total": 34,
+   "seconds": 21.3,
+   "published_at": "2026-12-09T17:35:03Z",
+   "note": "Posted now (11:35 AM CT) at owner request after the 10 AM slot was missed."
+  },
+  {
+   "id": "0006",
+   "slug": "checkout-line",
+   "title": "Why Is the Other Checkout Line Always Faster?",
+   "category": "everyday",
+   "hook_type": "why question",
+   "status": "published",
+   "published_at": "2026-12-09T23:32:28Z",
+   "youtube_url": "https://www.youtube.com/watch?v=Trc0p4D3Pgo",
+   "buffer": {
+    "youtube": "6b19e50ae63d8e6a1bcb8e4e",
+    "tiktok": "6b19e513e0c82bff34fa410e"
+   },
+   "qa_total": 34,
+   "seconds": 24.1,
+   "note": "Meant for 4 PM CT; worker restart delayed it to 5:32 PM CT (posted immediately). Buffer accepted a 3rd post within 24 h, so the 2/24h limit is not strict."
+  },
+  {
+   "id": "0007",
+   "slug": "billion-seconds",
+   "title": "How Long Is a Billion Seconds?",
+   "category": "huge numbers",
+   "hook_type": "how-long question",
+   "status": "published",
+   "scheduled_for": "2026-12-10T10:00:00-06:00",
+   "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0007.mp4",
+   "buffer": {
+    "youtube": "6b1a56f8263843d08b4a2ce0",
+    "tiktok": "6b1a56fadaef79825d8638a1"
+   },
+   "youtube_url": null,
+   "qa_total": 34,
+   "seconds": 23.2
+  },
+  {
+   "id": "0008",
+   "slug": "paper-fold-moon",
+   "title": "Fold Paper 42 Times. How Thick Is It?",
+   "category": "huge numbers",
+   "hook_type": "how-thick question",
+   "status": "published",
+   "scheduled_for": "2026-12-10T16:00:00-06:00",
+   "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0008.mp4",
+   "buffer": {
+    "youtube": "6b1a58a4563a660e27a5e99f",
+    "tiktok": "6b1a58a6eaf8fcd7acb0991b"
+   },
+   "youtube_url": null,
+   "qa_total": 35,
+   "seconds": 24.5
+  },
+  {
+   "id": "0009",
+   "slug": "deck-shuffle",
+   "title": "Has Your Card Shuffle Ever Happened Before?",
+   "status": "scheduled",
+   "due": "2026-12-11T10:00:00-06:00",
+   "buffer": {
+    "youtube": "6b1b48c80b61813c3cb1ec79",
+    "tiktok": "6b1b48cd9b8eb9c2dd06091f"
+   },
+   "qa": 35
+  },
+  {
+   "id": "0010",
+   "slug": "soda-can",
+   "title": "Soda Can: Is It Taller or Longer Around?",
+   "status": "scheduled",
+   "due": "2026-12-11T16:00:00-06:00",
+   "buffer": {
+    "youtube": "6b1b4b4ca46e408d20936a34",
+    "tiktok": "6b1b4b50a46e408d20936a67"
+   },
+   "qa": 35
   }
+ ],
+ "buffer": {
+  "organization_id": "6b157a18e16413a1c11a402c",
+  "account_timezone": "America/Chicago",
+  "channels": {
+   "youtube": "6b157a505ead0a865d335859",
+   "tiktok": "6b163ea55ead0a865d3ed267"
+  }
+ }
 }

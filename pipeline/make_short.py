@@ -104,8 +104,11 @@ def v_big(p, stage):
     img, d = layer()
     if p.get("above"):
         centered(d, (W / 2, 560), p["above"].upper(), font(50, "Bold"), MUTED)
-    f = font(p.get("size", 260))
-    centered(d, (W / 2, 660), p["value"], f, ACCENT)
+    # auto-fit: value never wider than 860 px, so it can't touch the edges or hide the footage subject
+    sz = p.get("size", 260)
+    while sz > 80 and d.textlength(p["value"], font=font(sz)) > 860:
+        sz -= 6
+    centered(d, (W / 2, 660), p["value"], font(sz), ACCENT)
     if p.get("below"):
         text_block(d, p["below"], 1130, size=64, color=INK, weight="Bold")
     return img
@@ -417,16 +420,16 @@ class FootageReader:
                                    "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
         y = np.linspace(0, 1, H)[:, None, None]
         # darker at top/bottom (header, captions), lighter in the middle
-        self.shade = (0.30 + 0.22 * np.sin(np.pi * y)).astype(np.float32)
+        self.shade = (0.32 + 0.25 * np.sin(np.pi * y)).astype(np.float32)
 
     def frame(self):
         buf = self.p.stdout.read(W * H * 3)
         if len(buf) < W * H * 3:
             return None
         f = np.frombuffer(buf, np.uint8).reshape(H, W, 3).astype(np.float32)
-        # auto-exposure: bright clips get pulled down so white/gold text always reads
+        # auto-exposure both ways: bright clips pulled down (text reads), dark clips lifted (subject visible)
         m = float(f[::16, ::16].mean()) + 1
-        return f * self.shade * min(1.0, 95.0 / m)
+        return np.minimum(f * min(1.8, 100.0 / m), 255) * self.shade
 
     def close(self):
         self.p.kill()

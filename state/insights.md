@@ -1,3 +1,9 @@
+## Latest (2026-12-10 EOD)
+- YouTube winner format: huge number you can picture (billion seconds 983 views, penny 470, paper fold 244 in 90 min). Do more.
+- TikTok: single-question opener works (avg watch 7.2/6.6/5.8/7.5 s vs 3.8/4.5 before). Keep it.
+- Comments come from everyday pick-a-side choices (pizza, birthday). Alternate huge-number and pick-a-side episodes.
+- Do less: relatable topics with no number (checkout line: 3 YT views).
+
 # Audience insights
 
 ## Do more

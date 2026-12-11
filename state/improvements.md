@@ -4,13 +4,14 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 
 ## Next up (highest expected impact first)
 - [ ] Motion in diagrams: animate the key change (e.g. the rope ring growing outward, bars filling, dots lighting up one by one) instead of fading in finished images.
-- [ ] Loop ending: last line flows back into the first frame so replays feel seamless (replays count in Shorts).
+
 - [ ] New visual types: number line, clock, coins flipping, dice rolling, people icons, calendar grid.
 - [ ] Pacing pass: target 35–45 s; cut any sentence that doesn't move toward the answer.
 - [ ] Music: vary the chord progression per category so episodes don't sound identical.
 - [ ] Render speed: precompute and cache layers more aggressively (currently about 3.5 min per episode).
 
 ## Done
+- [x] 2026-12-10 · #009: footage auto-exposure lifts dark clips; `big` auto-fit width; loop ending (last line trails into the opening).
 - [x] 2026-12-09 · #005: `options` shows all choices at once by default (get choices on screen by ~3 s).
 - [x] 2026-12-08 EOD: no hook banner/kicker over a title opener; title text larger (112). From TikTok avg-watch drop.
 - [x] 2026-12-08 · #004: footage never repeats (per episode and across episodes); comment bubble centred with chips shown at once.

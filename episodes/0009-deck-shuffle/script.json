@@ -1,0 +1,19 @@
+{
+  "id": "0009",
+  "slug": "deck-shuffle",
+  "category": "huge numbers",
+  "hook_type": "has-it-ever-happened question",
+  "title": "Has Your Card Shuffle Ever Happened Before?",
+  "tiktok_caption": "Shuffle a deck of cards. Has that exact order ever existed before? Guess before the countdown 👇 #mindblown #cards #funfacts #brainteaser #didyouknow",
+  "description": "Shuffle a deck of cards well. Has that exact order of 52 cards ever existed before? Almost certainly not.\n\nThere are 52! (52 factorial) possible orders, about 8 × 10^67, a number with 68 digits. If all 8 billion people on Earth shuffled a deck every second since the Big Bang (13.8 billion years), that would be about 3.5 × 10^27 shuffles, a tiny fraction of all possible orders. (Assumes a properly random shuffle.)\n\nWhat did you guess? Tell us in the comments.\n\n#Shorts #mindblown #cards #funfacts #didyouknow\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+  "tags": ["deck of cards", "52 factorial", "card shuffle", "big numbers", "fun facts", "shorts"],
+  "scenes": [
+    {"say": "Shuffle a deck. Has this exact order ever existed?", "visual": {"type": "title", "text": "Has this *exact shuffle* ever existed?"}, "footage": ["shuffling cards", "playing cards"]},
+    {"say": "Yes, loads of times? Maybe once? Or never?", "visual": {"type": "options", "question": "This order has happened...", "options": ["Loads of times", "Maybe once", "Never"]}, "footage": ["poker cards", "card game"]},
+    {"say": "Lock it in.", "visual": {"type": "countdown", "seconds": 3}, "pause_after": 0.05},
+    {"say": "Almost certainly never. Your shuffle is brand new.", "reveal": true, "visual": {"type": "big", "above": "this exact order", "value": "Never", "below": "Your shuffle is a *world first.*"}, "footage": ["cards table", "deck of cards"]},
+    {"say": "A deck has a number of orders with sixty eight digits.", "visual": {"type": "big", "above": "possible orders", "value": "68 digits", "size": 200, "below": "An *8* followed by *67* zeros."}, "footage": ["galaxy", "stars night sky"]},
+    {"say": "If everyone on Earth shuffled every second since the Big Bang, we wouldn't make a dent.", "visual": {"type": "big", "above": "8 billion people · 13.8 billion years", "value": "Not even close", "size": 130, "below": "Still a *tiny fraction.*"}, "footage": ["crowd of people", "busy street people"]},
+    {"say": "Did you say yes? Be honest below. And next time you", "visual": {"type": "comment", "text": "Did you say *loads of times?*", "options": ["Loads", "Once", "Never"], "answer": 2, "sub": "Follow for more"}}
+  ]
+}
