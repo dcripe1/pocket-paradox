@@ -1,5 +1,20 @@
 # Idea backlog
 
+## Huge-number queue (main format, pick from here first; numbers checked 2026-12-10)
+- How long to spend $1 billion at $1,000 a day? (2,740 years: start in ancient Egypt... still spending. Rome-era start ≈ 2,740 y ago fits 700 BC)
+- How tall is a stack of a billion $1 bills? (≈110 km, past the edge of space at 100 km; bill ≈ 0.11 mm)
+- How many times does your heart beat in a lifetime? (~3 billion at 70 bpm over 80 years)
+- How far do you walk in a lifetime? (~166,000 km at 7,500 steps/day: 4 times around Earth)
+- How long to walk to the Moon? (~8.8 years nonstop at 5 km/h)
+- How long to drive to the nearest star at highway speed? (~46 million years at 100 km/h; Proxima 4.24 ly)
+- How many ants are there for every person? (~2.5 million; ~20 quadrillion ants, 2022 study)
+- How many years of your life do you spend asleep? (~26 of 80 at 8 h a night)
+- How many Earths fit inside the Sun? (~1.3 million)
+- How many people have ever lived? (~117 billion estimate; today's 8 billion ≈ 7%)
+- Rice on a chessboard (see below)
+
+## Other ideas
+
 The daily run picks from here or invents something better, then deletes the line it used. Keep at least 10 ideas queued. Every idea must have a clear guess and a satisfying answer.
 
 - [x used #003] [seasonal: December] 12 Days of Christmas: how many gifts in total? (364: one for almost every day of the year)

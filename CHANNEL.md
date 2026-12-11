@@ -75,7 +75,7 @@ Platforms: YouTube Shorts (Pocket Paradox, @PocketParadoxv) and TikTok (@pocketp
 Each daily run records the latest numbers per episode in `state/log.json` (views, likes, comments, shares when available). Every Sunday's run writes a short review to `state/insights.md`:
 - Compare categories and hook types by views and engagement rate.
 - Do more of the top 25%, test one new idea per week, retire patterns that underperform 3 times in a row.
-- Until there are 14 published episodes, rotate categories evenly; data is too thin to act on.
+- ~~Rotate categories evenly~~ (retired 2026-12-10, owner request + data).
 
 ## Comment prompt (added 2026-12-07)
 Right after the reveal, one short line spoken and on screen that asks viewers to say what they guessed ("Did you say 1, 2 or 3? Be honest in the comments."). End the YouTube description and TikTok caption with a question too. Comments push Shorts; we had 0 on the first two videos. Use the `comment` visual (speech bubble + A/B/C chips) as the last scene.
@@ -88,3 +88,13 @@ The hook banner is one line (≤ 26 characters) and says something different fro
 
 ## Pacing rule (added 2026-12-08)
 No single screen holds longer than ~4 s. Split long explanations into short scenes, and open on real footage, not a plain text card.
+
+## Main format: "How big is a number you hear all the time?" (owner request 2026-12-10)
+The billion-seconds video (#007) got ~1,000 YouTube views, 2–3× anything else. The owner wants more like it. **At least 3 of every 4 videos use this format**; the 4th can be an everyday pick-a-side (pizza style) to drive comments.
+What made #007 work (copy the recipe, never the topic or numbers):
+1. A huge number people hear every day (billion, million, lifetime, Moon, Sun), turned into something you can FEEL: time, distance, money, your own body.
+2. Title = "How long/far/many/tall is …?" in ≤ 7 words. Answer is NOT in the title.
+3. Choices span small → absurd (days / a year / 32 years). The real answer is the shocking one.
+4. Reveal is ONE big number, then 1–2 escalation lines that stack on it, then the comment ending.
+5. Footage shows the literal thing in every line (clock, Moon, cash, heart, crowd).
+Never redo a used topic or a near-copy of its math (no "count to a million" after "billion seconds"). Each pick must be a NEW unit or object.
