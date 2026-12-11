@@ -103,3 +103,8 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - QA caught: #012 options scene went black (Pixabay "earth from space" clip is a tiny Earth in black space, avg brightness 24/255); "solar system" query returned solar panels; "earth planet" returned a highway. #011 options showed wood instead of ants.
 - Fixes: PIPELINE `fetch_footage` now skips clips with avg brightness < 45 (`clip_brightness`). Space scenes with no matching clip use the starry background instead of wrong footage. Rule: wrong footage is worse than no footage.
 - Lesson: Pixabay's space library is thin and mostly used up by the avoid list. Keep space topics to ≤ 1 per 2 days, or plan 1–2 scenes on the starry background.
+
+### End of day · 2026-12-10 (scheduled run, 05:08Z)
+- Fresh: TikTok #008 93 views, avg 5.1 s (was 7.5 s on its first 37 views); #007 TT 108 views, 6.0 s. YouTube not refreshed since 23:25Z (#007 983, #008 244).
+- Reading: TikTok views stay ~90–180 whatever the topic; YouTube is where a strong topic breaks out. Popularity checklist (CHANNEL.md) now gates every idea.
+- Improvement made today: footage fetch skips near-black clips (see #011/#012 entry). Queue: 4 slots filled through Sat 4 PM CT.
