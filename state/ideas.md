@@ -7,9 +7,9 @@
 - How far do you walk in a lifetime? (~166,000 km at 7,500 steps/day: 4 times around Earth)
 - How long to walk to the Moon? (~8.8 years nonstop at 5 km/h)
 - How long to drive to the nearest star at highway speed? (~46 million years at 100 km/h; Proxima 4.24 ly)
-- How many ants are there for every person? (~2.5 million; ~20 quadrillion ants, 2022 study)
+- [x used #011] How many ants are there for every person? (~2.5 million; ~20 quadrillion ants, 2022 study)
 - How many years of your life do you spend asleep? (~26 of 80 at 8 h a night)
-- How many Earths fit inside the Sun? (~1.3 million)
+- [x used #012] How many Earths fit inside the Sun? (~1.3 million)
 - How many people have ever lived? (~117 billion estimate; today's 8 billion ≈ 7%)
 - Rice on a chessboard (see below)
 

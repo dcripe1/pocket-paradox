@@ -98,3 +98,8 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Fixes: (1) PIPELINE auto-exposure now lifts dark clips too (gain up to 1.8×) and the mid-frame shade is lighter; (2) PIPELINE `big` value auto-fits to ≤ 860 px wide; (3) SCRIPT loop ending: last line trails into the first ("…and next time you" → "Shuffle a deck").
 - QA #009: 35/35 (footage visibly brighter, every clip on topic). QA #010: 35/35 after two re-renders. Caught in QA: "string" query returned a double-bass player and "cans" a watering can; fixed with specific queries (tape measure, cola can opening).
 - Lesson: avoid one-word footage queries that have a second meaning (string, cans); always put the drink or object word first.
+
+### #011 ants + #012 Earths in the Sun (made 2026-12-11, pop scores 9 and 10)
+- QA caught: #012 options scene went black (Pixabay "earth from space" clip is a tiny Earth in black space, avg brightness 24/255); "solar system" query returned solar panels; "earth planet" returned a highway. #011 options showed wood instead of ants.
+- Fixes: PIPELINE `fetch_footage` now skips clips with avg brightness < 45 (`clip_brightness`). Space scenes with no matching clip use the starry background instead of wrong footage. Rule: wrong footage is worse than no footage.
+- Lesson: Pixabay's space library is thin and mostly used up by the avoid list. Keep space topics to ≤ 1 per 2 days, or plan 1–2 scenes on the starry background.

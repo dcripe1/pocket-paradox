@@ -380,6 +380,18 @@ def pixabay_key():
     return k
 
 
+def clip_brightness(path):
+    """Average luma (0-255) of the first seconds the renderer uses; 255 if it can't be measured."""
+    try:
+        r = subprocess.run(["ffmpeg", "-ss", "1.5", "-t", "4", "-i", str(path), "-vf",
+                            "fps=1,signalstats,metadata=print:key=lavfi.signalstats.YAVG", "-f", "null", "-"],
+                           capture_output=True, text=True, timeout=60)
+        vals = [float(x.split("=")[1]) for x in r.stderr.split() if x.startswith("lavfi.signalstats.YAVG=")]
+        return sum(vals) / len(vals) if vals else 255
+    except Exception:
+        return 255
+
+
 def fetch_footage(query, cache_dir, min_dur=4, avoid=None):
     """Download a matching clip (prefers 1080p/720p, at least min_dur seconds). Returns path or None.
     Clips whose Pixabay id is in `avoid` (used earlier in this or any past episode) are skipped."""
@@ -406,6 +418,9 @@ def fetch_footage(query, cache_dir, min_dur=4, avoid=None):
                     if not out.exists():
                         out.write_bytes(get(v["url"]))
                     avoid.add(h["id"])
+                    if clip_brightness(out) < 45:  # mostly black (e.g. tiny planet in space): reads as an empty screen
+                        out.unlink(missing_ok=True)
+                        break
                     return out
     except Exception as e:  # never fail a render because of footage
         print(f"footage skipped for {query!r}: {e}", file=sys.stderr)
