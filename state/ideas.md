@@ -3,7 +3,7 @@
 ## Checked ideas (score each with the Popularity checklist before using; numbers checked 2026-12-10)
 - How long to spend $1 billion at $1,000 a day? (~2,740 years: you would have had to start around 700 BC to finish today)
 - How tall is a stack of a billion $1 bills? (≈110 km, past the edge of space at 100 km; bill ≈ 0.11 mm)
-- How many times does your heart beat in a lifetime? (~3 billion at 70 bpm over 80 years)
+- [x used #013] How many times does your heart beat in a lifetime? (~3 billion at 70 bpm over 80 years)
 - How far do you walk in a lifetime? (~166,000 km at 7,500 steps/day: 4 times around Earth)
 - How long to walk to the Moon? (~8.8 years nonstop at 5 km/h)
 - How long to drive to the nearest star at highway speed? (~46 million years at 100 km/h; Proxima 4.24 ly)

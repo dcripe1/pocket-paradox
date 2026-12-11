@@ -150,7 +150,7 @@
    "id": "0009",
    "slug": "deck-shuffle",
    "title": "Has Your Card Shuffle Ever Happened Before?",
-   "status": "scheduled",
+   "status": "published",
    "due": "2026-12-11T10:00:00-06:00",
    "buffer": {
     "youtube": "6b1b48c80b61813c3cb1ec79",
@@ -193,6 +193,19 @@
    "buffer": {
     "youtube": "6b1b9727f8a960ad80f060ce",
     "tiktok": "6b1b972c8bef3245b35e5041"
+   },
+   "qa": 35
+  },
+  {
+   "id": "0013",
+   "slug": "heartbeats",
+   "title": "How Many Times Will Your Heart Beat?",
+   "status": "scheduled",
+   "due": "2026-12-13T10:00:00-06:00",
+   "pop_score": 10,
+   "buffer": {
+    "youtube": "6b1c4b16493a6639d48e97f4",
+    "tiktok": "6b1c4b1d8f298016c65a1460"
    },
    "qa": 35
   }

@@ -1,0 +1,106 @@
+{
+ "id": "0013",
+ "slug": "heartbeats",
+ "category": "your body",
+ "hook_type": "how-many question",
+ "pop_score": 10,
+ "title": "How Many Times Will Your Heart Beat?",
+ "tiktok_caption": "How many times will your heart beat in your whole life? Guess before the countdown 👇 #mindblown #humanbody #funfacts #health #didyouknow",
+ "description": "How many times will your heart beat in your life? About 3 billion.\n\nAt a typical resting rate of about 70 beats a minute, that's roughly 100,000 beats a day, and about 2.9 billion over 80 years (more during exercise). At rest your heart pumps around 5 liters of blood a minute, about 7,000 liters a day. Over a lifetime that's over 200 million liters, enough to fill about 80 Olympic swimming pools (2.5 million liters each). Numbers vary from person to person.\n\nWhat did you guess? Tell us in the comments.\n\n#Shorts #mindblown #humanbody #funfacts #didyouknow\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": [
+  "heartbeat",
+  "heart facts",
+  "human body",
+  "how many heartbeats in a lifetime",
+  "fun facts",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "say": "How many times will your heart beat in your life?",
+   "visual": {
+    "type": "title",
+    "text": "How many times will your *heart beat?*"
+   },
+   "footage": [
+    "heart rate"
+   ]
+  },
+  {
+   "say": "A million? A hundred million? Or billions?",
+   "visual": {
+    "type": "options",
+    "question": "In your whole life...",
+    "options": [
+     "About 1 million",
+     "About 100 million",
+     "Billions"
+    ]
+   },
+   "footage": [
+    "man running"
+   ]
+  },
+  {
+   "say": "Lock it in.",
+   "visual": {
+    "type": "countdown",
+    "seconds": 3
+   },
+   "pause_after": 0.05
+  },
+  {
+   "say": "About three billion. Without a single day off.",
+   "reveal": true,
+   "visual": {
+    "type": "big",
+    "above": "heartbeats in a lifetime",
+    "value": "3 billion",
+    "below": "and it *never takes a break.*"
+   },
+   "footage": [
+    "doctor stethoscope",
+    "stethoscope heart"
+   ]
+  },
+  {
+   "say": "That's over a hundred thousand beats every day. Even while you sleep.",
+   "visual": {
+    "type": "big",
+    "above": "every single day",
+    "value": "100,000",
+    "below": "beats, *even while you sleep.*"
+   },
+   "footage": [
+    "sleeping woman bed",
+    "man sleeping"
+   ]
+  },
+  {
+   "say": "And the blood it pumps could fill about eighty Olympic pools.",
+   "visual": {
+    "type": "big",
+    "above": "blood pumped in a lifetime",
+    "value": "80 pools",
+    "below": "*Olympic-size* swimming pools."
+   },
+   "footage": [
+    "swimmer pool"
+   ]
+  },
+  {
+   "say": "Did you say a million? Tell me below. Now feel your pulse and ask,",
+   "visual": {
+    "type": "comment",
+    "text": "Did you say *a million?*",
+    "options": [
+     "1 million",
+     "100 million",
+     "Billions"
+    ],
+    "answer": 2,
+    "sub": "Follow for more"
+   }
+  }
+ ]
+}

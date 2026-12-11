@@ -11,6 +11,7 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 - [ ] Render speed: precompute and cache layers more aggressively (currently about 3.5 min per episode).
 
 ## Done
+- [x] 2026-12-11 · #013: captions never split a spoken number; footage preview strip before rendering (DAILY.md).
 - [x] 2026-12-11 · #012: footage fetch skips near-black clips (brightness < 45).
 - [x] 2026-12-10 · #009: footage auto-exposure lifts dark clips; `big` auto-fit width; loop ending (last line trails into the opening).
 - [x] 2026-12-09 · #005: `options` shows all choices at once by default (get choices on screen by ~3 s).

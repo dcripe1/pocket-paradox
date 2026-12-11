@@ -56,6 +56,7 @@ Pick the idea most likely to perform, based on insights.md once there's enough d
 ## 4. Write the script
 Create `episodes/NNNN-slug/script.json` (next id, zero-padded). Copy the structure of `episodes/0001-rope-around-earth/script.json`. Available visual types (see `pipeline/make_short.py`): `title, text, big, equation, options, circle, compare, grid, bars, tokens, countdown`. Use `*word*` for gold emphasis in text. Mark the answer scene `"reveal": true`. Set `hook` (short on-screen question) and add `"footage"` search terms to 3–5 real-world scenes (see CHANNEL.md, "Real footage").
 **Check every number with Python before rendering.**
+**Preview footage before rendering (added 2026-12-11):** for each footage scene, fetch the candidate clips and look at one frame of each in a single strip; put the query that returned the right clip first. One look saves a 4-minute re-render. One-word or ambiguous queries (string, cans, solar system) return the wrong thing.
 
 ## 4b. Improve the show (every run)
 Read `state/improvements.md`. Make exactly **one** improvement this run, chosen in this order:

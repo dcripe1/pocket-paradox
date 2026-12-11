@@ -108,3 +108,10 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Fresh: TikTok #008 93 views, avg 5.1 s (was 7.5 s on its first 37 views); #007 TT 108 views, 6.0 s. YouTube not refreshed since 23:25Z (#007 983, #008 244).
 - Reading: TikTok views stay ~90–180 whatever the topic; YouTube is where a strong topic breaks out. Popularity checklist (CHANNEL.md) now gates every idea.
 - Improvement made today: footage fetch skips near-black clips (see #011/#012 entry). Queue: 4 slots filled through Sat 4 PM CT.
+
+### Previous video critique · #012 Earths in the Sun (written before #013)
+- Weakest: (1) captions split "one point three | million" so the screen read "THREE MILLION EARTHS" (wrong number on screen); (2) two scenes fell back to the plain starry background (Pixabay space clips used up); (3) reveal flash frame washed out.
+- Keep: escalation chain 1.3 million → 99.8% → billions of Suns.
+- Fixes for #013: (1) PIPELINE `caption_chunks` never breaks inside a spoken number or right after a filler word; (2) footage-rich topic (your body), every non-countdown scene has footage; (3) RULE (DAILY.md): preview candidate clips in one strip before rendering.
+- QA #013: 35/35. Every caption shows a whole number ("over a hundred thousand"). Footage on 5 of 5 scenes: runner, nurse with stethoscope, sleeper, swimmer pool.
+- Weak spot carried forward: opener clip (pulse monitor) is a very bright white scene, so the auto-exposure dims it to flat grey. Next: opener clip must have colour and a clear subject; check it in the preview strip.

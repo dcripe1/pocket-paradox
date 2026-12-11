@@ -321,12 +321,22 @@ def split_sentences(text):
     return [s.strip() for s in re.split(r"(?<=[.!?])\s+", text.strip()) if s.strip()]
 
 
+GLUE = {"point", "a", "an", "the", "of", "and", "to", "per", "than", "over", "about"}
+SCALE = {"hundred", "thousand", "million", "billion", "trillion", "quadrillion", "percent", "times"}
+
+
 def caption_chunks(sentence, max_words=3):
+    """Short caption chunks. Never breaks inside a spoken number ("one point three | million")
+    or right after a filler word, so a chunk can't read as a different claim."""
     words = sentence.split()
+    bare = lambda w: re.sub(r"[^a-z]", "", w.lower())
     out, cur = [], []
-    for w in words:
+    for i, w in enumerate(words):
         cur.append(w)
-        if len(cur) >= max_words or re.search(r"[.,!?;:]$", w):
+        nxt = bare(words[i + 1]) if i + 1 < len(words) else ""
+        punct = re.search(r"[.,!?;:]$", w)
+        hold = not punct and ((bare(w) in GLUE and len(cur) < max_words + 2) or (nxt in SCALE and len(cur) < max_words + 3))
+        if punct or (len(cur) >= max_words and not hold):
             out.append(" ".join(cur)); cur = []
     if cur:
         out.append(" ".join(cur))
