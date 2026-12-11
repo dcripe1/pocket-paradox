@@ -1,0 +1,16 @@
+{
+ "id": "0011", "slug": "ants-per-person", "category": "nature numbers", "hook_type": "how-many question", "pop_score": 9,
+ "title": "How Many Ants Are There Per Person?",
+ "tiktok_caption": "How many ants are there for every person on Earth? Guess before the countdown 👇 #mindblown #ants #nature #funfacts #didyouknow",
+ "description": "How many ants are there for every person on Earth? About 2.5 million.\n\nA 2022 study (Schultheiss et al., PNAS) estimated at least 20 quadrillion ants (20,000,000,000,000,000) live on Earth. Divided by about 8 billion people, that's roughly 2.5 million ants each. Together their dry carbon weight is more than all wild birds and wild mammals combined. (The estimate is conservative, so the real number may be higher.)\n\nWhat did you guess? Tell us in the comments.\n\n#Shorts #mindblown #nature #funfacts #didyouknow\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": ["ants", "how many ants", "nature facts", "big numbers", "fun facts", "shorts"],
+ "scenes": [
+  {"say": "How many ants are there for every person on Earth?", "visual": {"type": "title", "text": "How many *ants* for every *person?*"}, "footage": ["ants close up", "ant macro"]},
+  {"say": "A hundred? Ten thousand? Or millions?", "visual": {"type": "options", "question": "Ants per person...", "options": ["About 100", "About 10,000", "Millions"]}, "footage": ["ants walking", "ant trail"]},
+  {"say": "Lock it in.", "visual": {"type": "countdown", "seconds": 3}, "pause_after": 0.05},
+  {"say": "About two and a half million. Each.", "reveal": true, "visual": {"type": "big", "above": "ants per person", "value": "2.5 million", "below": "for *every single* human."}, "footage": ["ant colony", "anthill"]},
+  {"say": "That's twenty quadrillion ants. A twenty with fifteen zeros.", "visual": {"type": "big", "above": "ants on Earth", "value": "20 quadrillion", "below": "a 20 with *15 zeros.*"}, "footage": ["ants carrying food", "leafcutter ants"]},
+  {"say": "Put together, they outweigh all wild birds and mammals combined.", "visual": {"type": "big", "above": "all ants together", "value": "Heavier", "below": "than all wild *birds and mammals.*"}, "footage": ["flock of birds flying", "wild deer"]},
+  {"say": "Did you say a hundred? Tell me below. And next time you see one ant,", "visual": {"type": "comment", "text": "Did you say *a hundred?*", "options": ["100", "10,000", "Millions"], "answer": 2, "sub": "Follow for more"}}
+ ]
+}
