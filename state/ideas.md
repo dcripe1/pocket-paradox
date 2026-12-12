@@ -15,6 +15,8 @@
 
 - [x used #014] How big is all the gold ever mined? (one 22 m cube, ~216,000 t; fits under the Eiffel Tower)
 
+- [x used #015] How much hair does your head grow in a lifetime? (~1,200 km combined; 35 m a day)
+
 ## Other ideas
 
 The daily run picks from here or invents something better, then deletes the line it used. Keep at least 10 ideas queued. Every idea must have a clear guess and a satisfying answer.

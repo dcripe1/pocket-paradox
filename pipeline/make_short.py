@@ -323,6 +323,9 @@ def split_sentences(text):
 
 GLUE = {"point", "a", "an", "the", "of", "and", "to", "per", "than", "over", "about"}
 SCALE = {"hundred", "thousand", "million", "billion", "trillion", "quadrillion", "percent", "times"}
+NUMW = {"zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve",
+        "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "thirty",
+        "forty", "fifty", "sixty", "seventy", "eighty", "ninety", "point"} | SCALE
 
 
 def caption_chunks(sentence, max_words=3):
@@ -335,7 +338,8 @@ def caption_chunks(sentence, max_words=3):
         cur.append(w)
         nxt = bare(words[i + 1]) if i + 1 < len(words) else ""
         punct = re.search(r"[.,!?;:]$", w)
-        hold = not punct and ((bare(w) in GLUE and len(cur) < max_words + 2) or (nxt in SCALE and len(cur) < max_words + 3))
+        hold = not punct and ((bare(w) in GLUE and len(cur) < max_words + 2) or (nxt in SCALE and len(cur) < max_words + 3)
+                                or (bare(w) in NUMW and nxt in NUMW and len(cur) < max_words + 4))
         if punct or (len(cur) >= max_words and not hold):
             out.append(" ".join(cur)); cur = []
     if cur:
@@ -678,7 +682,7 @@ def build(script_path):
                     z += 0.14 * (1 - (t - a) / 0.3) ** 2
                 frame = zoom(frame, z)
                 if sc.get("reveal") and t - a < 0.18:
-                    frame = frame + 160 * (1 - (t - a) / 0.18)
+                    frame = frame + np.array([95.0, 75.0, 20.0]) * (1 - (t - a) / 0.18)  # warm gold pop, not a white-out
                 break
         if hook is not None and t < hook_end:
             hk = min(1.0, (hook_end - t) / 0.2)

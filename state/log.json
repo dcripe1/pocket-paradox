@@ -177,7 +177,7 @@
    "id": "0011",
    "slug": "ants-per-person",
    "title": "How Many Ants Are There Per Person?",
-   "status": "scheduled",
+   "status": "published",
    "due": "2026-12-12T10:00:00-06:00",
    "pop_score": 9,
    "buffer": {
@@ -185,7 +185,8 @@
     "tiktok": "6b1b9720623bb285404f1a00"
    },
    "qa": 35,
-   "due_youtube": "2026-12-12T10:15:00-06:00"
+   "due_youtube": "2026-12-12T10:15:00-06:00",
+   "youtube": "https://www.youtube.com/shorts/3hVEC2kOZ2A"
   },
   {
    "id": "0012",
@@ -226,6 +227,20 @@
    "buffer": {
     "youtube": "6b1d50536424bceeb21d21be",
     "tiktok": "6b1d59a2f30f22d706cf34b2"
+   },
+   "qa": 35
+  },
+  {
+   "id": "0015",
+   "slug": "lifetime-hair",
+   "title": "How Much Hair Will You Grow in Your Life?",
+   "status": "scheduled",
+   "due": "2026-12-14T10:00:00-06:00",
+   "due_youtube": "2026-12-14T10:45:00-06:00",
+   "pop_score": 10,
+   "buffer": {
+    "youtube": "6b1d9776e4127730e179ac2b",
+    "tiktok": "6b1d977ee4127730e179ae12"
    },
    "qa": 35
   }

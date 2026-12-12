@@ -11,6 +11,7 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 - [ ] Render speed: precompute and cache layers more aggressively (currently about 3.5 min per episode).
 
 ## Done
+- [x] 2026-12-12 · #015: gold-tint reveal pop instead of white flash; captions keep compound number words together.
 - [x] 2026-12-12 · #014: footage preview strip used before rendering; first-render ship.
 - [x] 2026-12-11 · #013: captions never split a spoken number; footage preview strip before rendering (DAILY.md).
 - [x] 2026-12-11 · #012: footage fetch skips near-black clips (brightness < 45).

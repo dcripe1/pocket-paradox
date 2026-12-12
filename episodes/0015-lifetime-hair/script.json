@@ -1,0 +1,16 @@
+{
+ "id": "0015", "slug": "lifetime-hair", "category": "your body", "hook_type": "how-much question", "pop_score": 10,
+ "title": "How Much Hair Will You Grow in Your Life?",
+ "tiktok_caption": "Add up every hair on your head. How much hair will you grow in your whole life? Guess before the countdown 👇 #hair #mindblown #humanbody #funfacts #didyouknow",
+ "description": "Add up every hair on your head. How much hair will you grow in your life? About 1,200 kilometers, roughly the distance from New York to Chicago.\n\nA scalp has about 100,000 hairs, and each grows about 0.35 mm a day (about 1.25 cm a month). Together that's about 35 meters of new hair every day, roughly the height of a 10-story building, and about 1,200 km over 80 years. That's the combined growth of all your hairs (individual hairs fall out and regrow), and it varies from person to person.\n\nWhat did you guess? Tell us in the comments.\n\n#Shorts #hair #mindblown #humanbody #didyouknow\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": ["hair", "how much hair do you grow", "human body facts", "hair growth", "fun facts", "shorts"],
+ "scenes": [
+  {"say": "How much hair will your head grow in your life?", "visual": {"type": "title", "text": "How much *hair* will you grow in your *life?*"}, "footage": ["woman long hair"]},
+  {"say": "Add up every hair. Ten meters? A kilometer? Or over a thousand?", "visual": {"type": "options", "question": "Every hair, added up...", "options": ["About 10 meters", "About 1 kilometer", "Over 1,000 km"]}, "footage": ["barber haircut"]},
+  {"say": "Lock it in.", "visual": {"type": "countdown", "seconds": 3}, "pause_after": 0.05},
+  {"say": "About twelve hundred kilometers. New York to Chicago.", "reveal": true, "visual": {"type": "big", "above": "hair grown in a lifetime", "value": "1,200 km", "below": "like *New York to Chicago.*"}, "footage": ["highway driving"]},
+  {"say": "You have about a hundred thousand hairs, and they all grow every day.", "visual": {"type": "big", "above": "hairs on your head", "value": "100,000", "below": "all growing *every day.*"}, "footage": ["hair blowing wind"]},
+  {"say": "Together that's thirty five meters a day. Ten floors of hair.", "visual": {"type": "big", "above": "every single day", "value": "35 meters", "below": "about *10 floors* tall."}, "footage": ["skyscraper looking up"]},
+  {"say": "Did you say ten meters? Tell me below. So, quick question.", "visual": {"type": "comment", "text": "Did you say *ten meters?*", "options": ["10 m", "1 km", "1,000+ km"], "answer": 2, "sub": "Follow for more"}}
+ ]
+}

@@ -134,3 +134,9 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Keep: footage that literally shows each line (runner, nurse, sleeper, swimmer).
 - Fixes for #014: (1) RULE applied: footage preview strip BEFORE rendering. It caught 3 wrong clips ("gold bars" = a beer mug, "gold nuggets"/"gold ingot" = hand washing) and #014 shipped on the FIRST render; (2) opener must be colourful and show the object (gold coin close-up, checklist item 3); (3) physical-object topic per the 2026-12-11 EOD finding (gold).
 - QA #014: 35/35, 22.6 s, 1 render (was 2–4). All 5 footage scenes on topic: gold coin, stadium, coin pile, rings, Eiffel Tower.
+
+### Previous video critique · #014 all the gold (written before #015)
+- Weakest: (1) reveal flash (+160 white for 0.18 s) washed the frame almost white just as the big number lands; (2) comment chip "7-floor cube" too long, tiny text; (3) "Fits" was a vague value, not a number.
+- Keep: footage preview strip → first-render ship; colourful object opener.
+- Fixes for #015: (1) PIPELINE reveal pop is now a warm gold tint (+95/75/20), not a white-out; (2) RULE: comment chips ≤ 9 characters ("10 m", "1 km", "1,000+ km"); every big value is a number (1,200 km, 100,000, 35 meters); (3) PIPELINE captions never split two number words (caught "thirty | five meters" showing as "FIVE METERS A DAY" in QA, fixed, re-rendered).
+- QA #015: 35/35, 24.1 s. Preview strip rejected a cat being brushed ("hair brushing") and a hillside ("road trip car").
