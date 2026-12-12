@@ -13,6 +13,8 @@
 - How many people have ever lived? (~117 billion estimate; today's 8 billion ≈ 7%)
 - Rice on a chessboard (see below)
 
+- [x used #014] How big is all the gold ever mined? (one 22 m cube, ~216,000 t; fits under the Eiffel Tower)
+
 ## Other ideas
 
 The daily run picks from here or invents something better, then deletes the line it used. Keep at least 10 ideas queued. Every idea must have a clear guess and a satisfying answer.

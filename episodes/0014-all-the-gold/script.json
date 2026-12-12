@@ -1,0 +1,16 @@
+{
+ "id": "0014", "slug": "all-the-gold", "category": "money & stuff", "hook_type": "how-big question", "pop_score": 10,
+ "title": "How Big Is All the Gold Ever Mined?",
+ "tiktok_caption": "All the gold ever mined in human history. How big a pile is it? Guess before the countdown 👇 #gold #mindblown #money #funfacts #didyouknow",
+ "description": "All the gold ever mined in human history. How big would it be in one pile? Just one cube about 22 meters (73 feet) on each side, roughly 7 floors tall.\n\nThe World Gold Council estimates about 216,000 tonnes of gold have been mined so far. Gold is very dense (19.3 tonnes per cubic meter), so that's only about 11,200 cubic meters: a cube about 22.4 m wide, or about 4.5 Olympic swimming pools. It would fit under the Eiffel Tower, whose legs stand about 74 m apart.\n\nWhat did you guess? Tell us in the comments.\n\n#Shorts #gold #mindblown #funfacts #didyouknow\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": ["gold", "all the gold in the world", "how much gold has been mined", "money facts", "fun facts", "shorts"],
+ "scenes": [
+  {"say": "All the gold ever mined. How big is it?", "visual": {"type": "title", "text": "All the *gold* ever mined. *How big?*"}, "footage": ["gold bullion"]},
+  {"say": "A mountain? A whole stadium? Or one cube, seven floors tall?", "visual": {"type": "options", "question": "In one pile, it's...", "options": ["A mountain", "A full stadium", "A 7-floor cube"]}, "footage": ["football stadium"]},
+  {"say": "Lock it in.", "visual": {"type": "countdown", "seconds": 3}, "pause_after": 0.05},
+  {"say": "Just one cube. About twenty two meters wide.", "reveal": true, "visual": {"type": "big", "above": "all the gold ever mined", "value": "22 m cube", "below": "about *7 floors* tall."}, "footage": ["gold coins"]},
+  {"say": "That's over two hundred thousand tons, squeezed into one block.", "visual": {"type": "big", "above": "total weight", "value": "216,000 t", "below": "Gold is *super heavy.*"}, "footage": ["gold jewelry"]},
+  {"say": "The whole pile would fit under the Eiffel Tower.", "visual": {"type": "big", "above": "the whole pile", "value": "Fits", "below": "under the *Eiffel Tower.*"}, "footage": ["paris eiffel"]},
+  {"say": "Did you say a mountain? Tell me below. Now guess again.", "visual": {"type": "comment", "text": "Did you say *a mountain?*", "options": ["Mountain", "Stadium", "7-floor cube"], "answer": 2, "sub": "Follow for more"}}
+ ]
+}

@@ -214,6 +214,20 @@
    },
    "qa": 35,
    "due_youtube": "2026-12-13T10:30:00-06:00"
+  },
+  {
+   "id": "0014",
+   "slug": "all-the-gold",
+   "title": "How Big Is All the Gold Ever Mined?",
+   "status": "scheduled",
+   "due": "2026-12-13T16:00:00-06:00",
+   "due_youtube": "2026-12-13T16:30:00-06:00",
+   "pop_score": 10,
+   "buffer": {
+    "youtube": "6b1d50536424bceeb21d21be",
+    "tiktok": "6b1d59a2f30f22d706cf34b2"
+   },
+   "qa": 35
   }
  ],
  "buffer": {

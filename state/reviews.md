@@ -128,3 +128,9 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - IMPROVEMENT (rule): Popularity checklist item 3 is now "Thing you can hold": the question must be about a real object/amount the viewer can picture in the first frame. Abstract arrangements, probabilities or counting puzzles score 0 there and so need a perfect score elsewhere. Opener footage must show that object.
 - TikTok is flat at ~85–120 views per video regardless of topic; avg watch 4.8–6 s. YouTube is the growth channel.
 - Ops: #010 YouTube hit Buffer's 2-per-24h limit, re-posted at 4:02 PM; YouTube posts now scheduled ≥ 24 h 10 min after the post two before (DAILY.md).
+
+### Previous video critique · #013 heartbeats (written before #014)
+- Weakest: (1) opener clip (pulse monitor) was a white scene dimmed to flat grey, the worst possible first frame; (2) took 4 renders across #012/#013 because footage was checked only after rendering; (3) comment bubble fades in late on the last scene.
+- Keep: footage that literally shows each line (runner, nurse, sleeper, swimmer).
+- Fixes for #014: (1) RULE applied: footage preview strip BEFORE rendering. It caught 3 wrong clips ("gold bars" = a beer mug, "gold nuggets"/"gold ingot" = hand washing) and #014 shipped on the FIRST render; (2) opener must be colourful and show the object (gold coin close-up, checklist item 3); (3) physical-object topic per the 2026-12-11 EOD finding (gold).
+- QA #014: 35/35, 22.6 s, 1 render (was 2–4). All 5 footage scenes on topic: gold coin, stadium, coin pile, rings, Eiffel Tower.
