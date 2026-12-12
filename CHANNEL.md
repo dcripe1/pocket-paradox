@@ -95,7 +95,7 @@ Why #007 (983 views) and #004 (470) beat the rest: anyone gets the question in 2
 Before picking an idea, score it 0–2 on each, and only make ideas scoring 8+ out of 10:
 1. **2-second question:** a 12-year-old gets it instantly, no maths words.
 2. **Shock gap:** the common guess is off by 10× or more, or flips to the opposite.
-3. **Everyday stakes:** money, time, food, your body, phone, Earth/Moon/space.
+3. **Thing you can hold or picture (updated 2026-12-11):** the question is about a real object or amount (soda can, pizza, paper, money, seconds, your heart). Abstract counting, orderings or probability puzzles score 0 here (card-shuffle #009: 80 YT views vs soda can 316). The opener footage must show that object.
 4. **Title pull:** ≤ 7 words, a big familiar word, answer NOT in the title.
 5. **Short + loop:** fits in 20–25 s with the last line flowing back into the first.
 Log the score next to the idea in state/log.json ("pop_score"). After 3 days, compare pop_score with real views and adjust the checklist.

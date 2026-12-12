@@ -1,4 +1,7 @@
-## Latest (2026-12-10 EOD)
+## Latest (2026-12-11 EOD)
+- Winners star a physical thing you can picture (billion seconds 1,021, paper 412, pizza 365, soda can 316 in 2.6 h). Abstract counting flops (card shuffle 80, birthday 82, 12 days 56). Checklist item 3 updated.
+
+## 2026-12-10 EOD
 - OWNER DIRECTION: every video should be as popular as billion seconds (not the same format). Use the Popularity checklist in CHANNEL.md; only make ideas scoring 8+/10. Keep topics varied.
 - YouTube winner format: huge number you can picture (billion seconds 983 views, penny 470, paper fold 244 in 90 min). Do more.
 - TikTok: single-question opener works (avg watch 7.2/6.6/5.8/7.5 s vs 3.8/4.5 before). Keep it.

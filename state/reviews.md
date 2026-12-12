@@ -115,3 +115,16 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Fixes for #013: (1) PIPELINE `caption_chunks` never breaks inside a spoken number or right after a filler word; (2) footage-rich topic (your body), every non-countdown scene has footage; (3) RULE (DAILY.md): preview candidate clips in one strip before rendering.
 - QA #013: 35/35. Every caption shows a whole number ("over a hundred thousand"). Footage on 5 of 5 scenes: runner, nurse with stethoscope, sleeper, swimmer pool.
 - Weak spot carried forward: opener clip (pulse monitor) is a very bright white scene, so the auto-exposure dims it to flat grey. Next: opener clip must have colour and a clear subject; check it in the preview strip.
+
+### End of day · 2026-12-11 (Fri)
+| # | Topic | YT views | YT likes | TT views | TT avg |
+|---|---|---|---|---|---|
+| 007 | billion seconds | 1,021 | 10 | 118 | 6.0 s |
+| 008 | paper fold | 412 | 7 | 103 | 5.7 s |
+| 009 | card shuffle | **80** (9 h) | 1 | 86 | 5.9 s |
+| 010 | soda can | **316** (2.6 h) | 7 | 101 | 4.8 s |
+| 005 | pizza | 365 | 1 (2 comments) | 182 | 7.2 s |
+- FINDING: winners all star a physical thing you can picture or hold (seconds/clock, paper, soda can, pizza, penny). Abstract counting loses on YouTube: card orders 80, birthday pairs 82, 12-days gift sums 56. #009 scored 9 on the checklist but flopped, so the checklist over-rated it.
+- IMPROVEMENT (rule): Popularity checklist item 3 is now "Thing you can hold": the question must be about a real object/amount the viewer can picture in the first frame. Abstract arrangements, probabilities or counting puzzles score 0 there and so need a perfect score elsewhere. Opener footage must show that object.
+- TikTok is flat at ~85–120 views per video regardless of topic; avg watch 4.8–6 s. YouTube is the growth channel.
+- Ops: #010 YouTube hit Buffer's 2-per-24h limit, re-posted at 4:02 PM; YouTube posts now scheduled ≥ 24 h 10 min after the post two before (DAILY.md).
