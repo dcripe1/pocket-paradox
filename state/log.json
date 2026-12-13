@@ -433,6 +433,24 @@
     "tiktok": "6b1d977ee4127730e179ae12"
    },
    "qa": 35
+  },
+  {
+   "id": "0016",
+   "slug": "santa-speed",
+   "title": "How Fast Would Santa Have to Go?",
+   "category": "holiday",
+   "hook_type": "how-fast question",
+   "status": "scheduled",
+   "due": "2026-12-14T16:00:00-06:00",
+   "due_youtube": "2026-12-14T16:45:00-06:00",
+   "pop_score": 10,
+   "qa": 35,
+   "duration": 25.98,
+   "buffer": {
+    "youtube": "6b1e3f172efac0defcfeccbc",
+    "tiktok": "6b1e3f1974fb133409378b0a"
+   },
+   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0016.mp4"
   }
  ],
  "buffer": {

@@ -18,7 +18,7 @@
 - [x used #015] How much hair does your head grow in a lifetime? (~1,200 km combined; 35 m a day)
 
 ## Trend ideas (weekly review 2026-12-13; check every number in Python before use)
-- [holiday] How fast would Santa fly to visit every home in one night? (sleigh speed vs a rocket) · score 9
+- [x used #016] How fast would Santa have to go? (18,000 homes/s; 1,800 km/s)
 - [holiday] How much water does a real Christmas tree drink in a day? (about 1 quart per inch of trunk width) · score 8
 - [holiday] How heavy is a life-size snowman? (three snowballs, snow density) · score 8
 - [New Year, post Dec 30/31] How heavy is the Times Square ball? (crystal count and weight) · score 9

@@ -249,7 +249,7 @@ def v_countdown(p, stage):
     img, d = layer()
     centered(d, (W / 2, 520), p.get("text", "LOCK IN YOUR GUESS").upper(), font(64, "ExtraBold"), ACCENT2)
     n = p.get("seconds", 3) - stage
-    d.ellipse((W / 2 - 230, 700, W / 2 + 230, 1160), outline=ACCENT, width=14)
+    d.ellipse((W / 2 - 230, 700, W / 2 + 230, 1160), fill=(10, 10, 30, 170), outline=ACCENT, width=14)  # dark disc: number stays readable over footage
     centered(d, (W / 2, 760), str(n), font(300), ACCENT)
     return img
 v_countdown.stages = lambda p: p.get("seconds", 3)
@@ -432,7 +432,7 @@ def fetch_footage(query, cache_dir, min_dur=4, avoid=None):
                     if not out.exists():
                         out.write_bytes(get(v["url"]))
                     avoid.add(h["id"])
-                    if clip_brightness(out) < 45:  # mostly black (e.g. tiny planet in space): reads as an empty screen
+                    if clip_brightness(out) < 58:  # mostly black (e.g. tiny planet in space): reads as an empty screen
                         out.unlink(missing_ok=True)
                         break
                     return out

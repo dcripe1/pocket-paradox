@@ -147,3 +147,9 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Trend scan: holiday and year-end content leads in December; also Dune and Spider-Man buzz, and NFL.
 - Improvements made: (1) CHANNEL.md seasonal rule (2 of 7 episodes holiday-tied, posted before the date); (2) next week's plan written at the top of insights.md; (3) 6 trend ideas added to ideas.md (Santa speed ranked top).
 - No failed posts.
+
+### Previous video critique · #015 lifetime hair (written before #016)
+- Weakest: (1) the "100,000 hairs" footage (hair in wind) was so dark it read as an empty screen; (2) the 3 s countdown was a plain dark card, dead visually; (3) the opener showed a green blur, not hair (it broke the "show the object" rule).
+- Keep: big real numbers with a picture-able comparison (NY→Chicago, 10 floors).
+- Fixes for #016: (1) PIPELINE minimum clip brightness raised from 45 to 58; (2) PIPELINE countdown circle has a dark disc, so the countdown can now sit over footage (#016 uses a lit-up Christmas street); (3) RULE the opener clip must show the subject itself: Santa in frame 1.
+- QA #016: 35/35 (hook 5, variety 5, captions 5, pacing 5, payoff 5, title 5, trend 5); no category lower than #015. 26.0 s. First holiday-tied episode (seasonal test) and the first TikTok caption with 3 hashtags (reach test).

@@ -11,6 +11,7 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 - [ ] Render speed: precompute and cache layers more aggressively (currently about 3.5 min per episode).
 
 ## Done
+- [x] 2026-12-13 · #016: clip brightness floor 45→58; countdown disc lets footage run under the countdown.
 - [x] 2026-12-13 · weekly review: seasonal topic rule; TikTok caption test (question + max 3 hashtags) queued for week 2.
 - [x] 2026-12-12 · #015: gold-tint reveal pop instead of white flash; captions keep compound number words together.
 - [x] 2026-12-12 · #014: footage preview strip used before rendering; first-render ship.

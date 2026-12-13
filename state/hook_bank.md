@@ -10,3 +10,4 @@ Alternative hooks not used, kept for future tests. Format: episode, then hook.
 - 0005: One 18-inch pizza or two 12-inch pizzas? (used)
 - 0005: Your pizza order is ripping you off.
 - 0005: Two pizzas is NOT more pizza.
+- #016 losers: "Santa has one night. Could he really do it?" / "Every chimney on Earth before sunrise. Possible?"
