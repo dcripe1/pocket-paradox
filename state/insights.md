@@ -1,3 +1,13 @@
+## NEXT WEEK PLAN (week 2, Dec 14–20) · written 2026-12-13 weekly review
+- **Week 1 ranking (YouTube views):** billion seconds 1,027 · soda can 576 · ants 551 (13 h) · penny 475 · paper fold 471 · Earths in Sun 429 (7 h) · pizza 367 · rope 170 · card shuffle 130 · birthday 86 · 12 days 61 · checkout line 7. Median ≈ 400.
+- **Lanes:** a physical thing you can picture plus a huge number wins (8 of the top 8). Abstract counting and no-number topics are the bottom 4. The checklist is working: every episode since #010 scored 8+ and landed at or above the median within a day.
+- **Platforms:** YouTube is the engine (about 5,000 views this week, up). TikTok is fading: 90–180 views at first, then only 27–38 views and 0 reach on #011/#012, with average watch stuck at 3–6 s. Keep posting there (it costs nothing), but judge every decision by YouTube.
+- **Length:** the 20–25 s episodes (#010–#012) hold up as well as the 30 s+ ones. Keep 20–25 s.
+- **Topic mix:** 10 of 14 are physical "how big / how many / how long"; 4 of 14 are holiday or New Year (Santa, tree, ball drop, snowman), and they must still score 8+. No abstract counting.
+- **Hooks to use:** the object on screen in frame 1 with a short question (the winner). Test the "you" framing (heart, hair) against the object framing (gold, Sun) at 24 h.
+- **Format tests:** (1) holiday-timed topics vs evergreen ones, at the same checklist score; (2) a TikTok caption that is the question only (no hashtags beyond 3), to see if reach comes back.
+- **Top 3 fixes first:** (1) the opener must be colourful (no dimmed first clip); (2) every value is a real number, and chips are ≤ 9 characters; (3) preview footage before every render (it has saved 4 re-renders so far).
+
 ## Latest (2026-12-11 EOD)
 - Winners star a physical thing you can picture (billion seconds 1,021, paper 412, pizza 365, soda can 316 in 2.6 h). Abstract counting flops (card shuffle 80, birthday 82, 12 days 56). Checklist item 3 updated.
 

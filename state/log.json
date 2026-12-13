@@ -54,7 +54,26 @@
    "seconds": 31.9,
    "published_at": "2026-12-08T17:47:15Z",
    "note": "Posted now (11:47 AM CT) at owner request after the 10 AM slot was missed.",
-   "tiktok_url": "https://tiktok.com/@pocketparadoxx/video/7716991218709810446"
+   "tiktok_url": "https://tiktok.com/@pocketparadoxx/video/7716991218709810446",
+   "metrics": {
+    "tiktok": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 89,
+     "shares": 0,
+     "reach": 87,
+     "totalTimeWatched": 6.2,
+     "averageTimeWatched": 3.72
+    },
+    "youtube": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 61
+    }
+   },
+   "metrics_updated": "2026-12-13"
   },
   {
    "id": "0004",
@@ -74,7 +93,26 @@
    "seconds": 27.6,
    "note": "Missed 4 PM Dec 8 (worker restart); posted at 7:44 PM CT at owner request.",
    "published_at": "2026-12-09T01:44:10Z",
-   "tiktok_url": "https://tiktok.com/@pocketparadoxx/video/7717114076832288014"
+   "tiktok_url": "https://tiktok.com/@pocketparadoxx/video/7717114076832288014",
+   "metrics": {
+    "tiktok": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 90,
+     "shares": 0,
+     "reach": 89,
+     "totalTimeWatched": 7.53,
+     "averageTimeWatched": 4.52
+    },
+    "youtube": {
+     "reactions": 4,
+     "comments": 0,
+     "engagementRate": 0.84,
+     "views": 475
+    }
+   },
+   "metrics_updated": "2026-12-13"
   },
   {
    "id": "0005",
@@ -93,7 +131,26 @@
    "qa_total": 34,
    "seconds": 21.3,
    "published_at": "2026-12-09T17:35:03Z",
-   "note": "Posted now (11:35 AM CT) at owner request after the 10 AM slot was missed."
+   "note": "Posted now (11:35 AM CT) at owner request after the 10 AM slot was missed.",
+   "metrics": {
+    "tiktok": {
+     "reactions": 2,
+     "comments": 1,
+     "engagementRate": 1.65,
+     "views": 182,
+     "shares": 0,
+     "reach": 180,
+     "totalTimeWatched": 24.1,
+     "averageTimeWatched": 7.23
+    },
+    "youtube": {
+     "reactions": 1,
+     "comments": 2,
+     "engagementRate": 0.82,
+     "views": 367
+    }
+   },
+   "metrics_updated": "2026-12-13"
   },
   {
    "id": "0006",
@@ -110,7 +167,26 @@
    },
    "qa_total": 34,
    "seconds": 24.1,
-   "note": "Meant for 4 PM CT; worker restart delayed it to 5:32 PM CT (posted immediately). Buffer accepted a 3rd post within 24 h, so the 2/24h limit is not strict."
+   "note": "Meant for 4 PM CT; worker restart delayed it to 5:32 PM CT (posted immediately). Buffer accepted a 3rd post within 24 h, so the 2/24h limit is not strict.",
+   "metrics": {
+    "tiktok": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 121,
+     "shares": 0,
+     "reach": 121,
+     "totalTimeWatched": 14.43,
+     "averageTimeWatched": 6.56
+    },
+    "youtube": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 7
+    }
+   },
+   "metrics_updated": "2026-12-13"
   },
   {
    "id": "0007",
@@ -127,7 +203,26 @@
    },
    "youtube_url": null,
    "qa_total": 34,
-   "seconds": 23.2
+   "seconds": 23.2,
+   "metrics": {
+    "tiktok": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 121,
+     "shares": 0,
+     "reach": 112,
+     "totalTimeWatched": 13.18,
+     "averageTimeWatched": 5.95
+    },
+    "youtube": {
+     "reactions": 10,
+     "comments": 0,
+     "engagementRate": 0.97,
+     "views": 1027
+    }
+   },
+   "metrics_updated": "2026-12-13"
   },
   {
    "id": "0008",
@@ -144,7 +239,26 @@
    },
    "youtube_url": null,
    "qa_total": 35,
-   "seconds": 24.5
+   "seconds": 24.5,
+   "metrics": {
+    "tiktok": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 104,
+     "shares": 0,
+     "reach": 101,
+     "totalTimeWatched": 10.57,
+     "averageTimeWatched": 5.62
+    },
+    "youtube": {
+     "reactions": 7,
+     "comments": 0,
+     "engagementRate": 1.49,
+     "views": 471
+    }
+   },
+   "metrics_updated": "2026-12-13"
   },
   {
    "id": "0009",
@@ -156,7 +270,26 @@
     "youtube": "6b1b48c80b61813c3cb1ec79",
     "tiktok": "6b1b48cd9b8eb9c2dd06091f"
    },
-   "qa": 35
+   "qa": 35,
+   "metrics": {
+    "tiktok": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 97,
+     "shares": 0,
+     "reach": 84,
+     "totalTimeWatched": 9.78,
+     "averageTimeWatched": 5.76
+    },
+    "youtube": {
+     "reactions": 1,
+     "comments": 0,
+     "engagementRate": 0.77,
+     "views": 130
+    }
+   },
+   "metrics_updated": "2026-12-13"
   },
   {
    "id": "0010",
@@ -171,7 +304,26 @@
    "qa": 35,
    "youtube": "https://www.youtube.com/watch?v=Lm1bgMQUjgc",
    "tiktok": "https://tiktok.com/@pocketparadoxx/video/7718169909422771470",
-   "note": "YouTube hit Buffer 2-per-24h limit at 16:00; re-posted 16:02 CT"
+   "note": "YouTube hit Buffer 2-per-24h limit at 16:00; re-posted 16:02 CT",
+   "metrics": {
+    "youtube": {
+     "reactions": 4,
+     "comments": 0,
+     "engagementRate": 0.69,
+     "views": 576
+    },
+    "tiktok": {
+     "reactions": 1,
+     "comments": 0,
+     "engagementRate": 0.93,
+     "views": 107,
+     "shares": 0,
+     "reach": 88,
+     "totalTimeWatched": 9.1,
+     "averageTimeWatched": 5.06
+    }
+   },
+   "metrics_updated": "2026-12-13"
   },
   {
    "id": "0011",
@@ -186,13 +338,32 @@
    },
    "qa": 35,
    "due_youtube": "2026-12-12T10:15:00-06:00",
-   "youtube": "https://www.youtube.com/shorts/3hVEC2kOZ2A"
+   "youtube": "https://www.youtube.com/shorts/3hVEC2kOZ2A",
+   "metrics": {
+    "youtube": {
+     "reactions": 7,
+     "comments": 0,
+     "engagementRate": 1.27,
+     "views": 551
+    },
+    "tiktok": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 38,
+     "shares": 0,
+     "reach": 0,
+     "totalTimeWatched": 2.33,
+     "averageTimeWatched": 3.26
+    }
+   },
+   "metrics_updated": "2026-12-13"
   },
   {
    "id": "0012",
    "slug": "earths-in-sun",
    "title": "How Many Earths Fit Inside the Sun?",
-   "status": "scheduled",
+   "status": "published",
    "due": "2026-12-12T16:00:00-06:00",
    "pop_score": 10,
    "buffer": {
@@ -200,7 +371,26 @@
     "tiktok": "6b1b972c8bef3245b35e5041"
    },
    "qa": 35,
-   "due_youtube": "2026-12-12T16:15:00-06:00"
+   "due_youtube": "2026-12-12T16:15:00-06:00",
+   "metrics": {
+    "youtube": {
+     "reactions": 5,
+     "comments": 0,
+     "engagementRate": 1.17,
+     "views": 429
+    },
+    "tiktok": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 27,
+     "shares": 0,
+     "reach": 0,
+     "totalTimeWatched": 2.25,
+     "averageTimeWatched": 5.42
+    }
+   },
+   "metrics_updated": "2026-12-13"
   },
   {
    "id": "0013",

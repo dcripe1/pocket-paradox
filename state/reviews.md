@@ -140,3 +140,10 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Keep: footage preview strip → first-render ship; colourful object opener.
 - Fixes for #015: (1) PIPELINE reveal pop is now a warm gold tint (+95/75/20), not a white-out; (2) RULE: comment chips ≤ 9 characters ("10 m", "1 km", "1,000+ km"); every big value is a number (1,200 km, 100,000, 35 meters); (3) PIPELINE captions never split two number words (caught "thirty | five meters" showing as "FIVE METERS A DAY" in QA, fixed, re-rendered).
 - QA #015: 35/35, 24.1 s. Preview strip rejected a cat being brushed ("hair brushing") and a hillside ("road trip car").
+
+## 2026-12-13 · End of day + End of week 1 (age 6 days)
+- Today: #012 (Earths in Sun) had 429 YT views in 7 h, close to the channel median. #011 (ants) had 551 in 13 h. Test answer: physical "how many fit" topics hold the median; the checklist works.
+- TikTok: #011 38 views, #012 27 views, reach 0, average watch 3.3/5.4 s. A steady decline since day 1. YouTube is about 10× TikTok.
+- Trend scan: holiday and year-end content leads in December; also Dune and Spider-Man buzz, and NFL.
+- Improvements made: (1) CHANNEL.md seasonal rule (2 of 7 episodes holiday-tied, posted before the date); (2) next week's plan written at the top of insights.md; (3) 6 trend ideas added to ideas.md (Santa speed ranked top).
+- No failed posts.

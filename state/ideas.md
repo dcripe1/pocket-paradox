@@ -17,6 +17,14 @@
 
 - [x used #015] How much hair does your head grow in a lifetime? (~1,200 km combined; 35 m a day)
 
+## Trend ideas (weekly review 2026-12-13; check every number in Python before use)
+- [holiday] How fast would Santa fly to visit every home in one night? (sleigh speed vs a rocket) · score 9
+- [holiday] How much water does a real Christmas tree drink in a day? (about 1 quart per inch of trunk width) · score 8
+- [holiday] How heavy is a life-size snowman? (three snowballs, snow density) · score 8
+- [New Year, post Dec 30/31] How heavy is the Times Square ball? (crystal count and weight) · score 9
+- [football] How far does an NFL receiver run in one game? · score 8
+- [holiday] How many miles of lights are on the Rockefeller tree? · score 8
+
 ## Other ideas
 
 The daily run picks from here or invents something better, then deletes the line it used. Keep at least 10 ideas queued. Every idea must have a clear guess and a satisfying answer.

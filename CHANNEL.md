@@ -89,6 +89,9 @@ The hook banner is one line (≤ 26 characters) and says something different fro
 ## Pacing rule (added 2026-12-08)
 No single screen holds longer than ~4 s. Split long explanations into short scenes, and open on real footage, not a plain text card.
 
+## Seasonal rule (added 2026-12-13 weekly review)
+From Dec 14 to Jan 1, about 2 of every 7 episodes tie into the holidays or New Year (Santa, trees, snow, the ball drop). They still need 8+ on the checklist and must star a physical thing. Post a date-specific topic (e.g. the ball drop) 1–2 days before the date, never after.
+
 ## Popularity checklist (owner request 2026-12-10): every video must aim to be as popular as #007
 Goal: every video pulls views like billion seconds (~1,000 YT views), WHATEVER the topic. Topics stay varied; never copy a topic or its math.
 Why #007 (983 views) and #004 (470) beat the rest: anyone gets the question in 2 seconds, it uses a word everyone knows (billion, million, Moon), the answer is shocking (people guess days, it's 32 years), and the video is short (23 s) so people finish and replay it. #006 (3 views) had no number and no shock.
