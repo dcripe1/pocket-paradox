@@ -160,3 +160,9 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Fixes for #017: (1) PIPELINE warns when a render is over 25.5 s (#017 is 20.9 s, 52 spoken words); (2) RULE the preview strip now shows 2 frames per clip (0.5 s and 3 s), which catches blurry or flat clips; (3) PIPELINE real crossfade between footage scenes: the outgoing clip keeps running until the next has faded in. QA caught a blank frame between the 109 km and Everest scenes; fixed and re-rendered.
 - QA #017: 35/35 (no category lower than #016), 20.9 s.
 - Note: this run started about 10 h late after worker restarts (scheduled 18:37Z, posts made 04:19Z). The queue cushion meant no slot was missed.
+
+## 2026-12-14 · Subscriber push (owner request: "change everything that would make more subscribers and increase engagement")
+- Pipeline: red SUBSCRIBE pill on the end card ("a new one every day"); NEXT UP tease of the next episode; header series name "GUESS THE NUMBER #NNN"; the end card is lifted so captions never cover it (caught in QA on the first render).
+- Re-rendered the 3 queued videos (#015, #016, #017) with the new ending (each teases the next one in the queue). Hosted as -v2 and swapped into all 6 Buffer posts (same times); YouTube descriptions now ask viewers to subscribe.
+- Rules: CHANNEL.md "Subscribe end card"; DAILY.md step 3 reads state/next_up.md (#018 = snowman, promised at the end of #017).
+- Measure: subscribers gained per 1,000 YouTube views, before (#001–#014) vs after (#015+). Check in the Dec 20 weekly review.

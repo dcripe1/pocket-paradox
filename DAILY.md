@@ -53,6 +53,7 @@ Before choosing today's topic, study the **most recent episode**:
 Keep a running scorecard table in `state/reviews.md` (episode, QA total, views at 24 h, main fix applied) so the trend is visible.
 
 ## 3. Choose today's episode
+**First read `state/next_up.md`:** the previous video promised that topic on screen, so make it (unless it fails the fact check; then pick the closest idea and note why). Then choose the topic after it and write it into `next_up.md` and this episode's end card (`"next"`).
 Pick the idea most likely to perform, based on insights.md once there's enough data; before then, rotate categories. Don't repeat a topic already in the log. You may invent new ideas. Keep the backlog at 10 or more ideas.
 
 ## 4. Write the script

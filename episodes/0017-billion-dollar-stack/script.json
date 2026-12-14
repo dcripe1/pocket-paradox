@@ -1,16 +1,107 @@
 {
- "id": "0017", "slug": "billion-dollar-stack", "category": "money", "hook_type": "how-tall question", "pop_score": 10,
+ "id": "0017",
+ "slug": "billion-dollar-stack",
+ "category": "money",
+ "hook_type": "how-tall question",
+ "pop_score": 10,
  "title": "How Tall Is a Billion Dollar Stack?",
  "tiktok_caption": "Stack a billion $1 bills. How tall is it? 💵 #money #mindblown #funfacts",
- "description": "Stack a billion one-dollar bills. How tall is it? About 109 km (68 miles): past the edge of space.\n\nA US dollar bill is about 0.0043 inches (0.109 mm) thick. A billion of them: 1,000,000,000 × 0.109 mm ≈ 109 km. Space is usually said to begin at the Kármán line, 100 km up. That's about 12 Mount Everests (8,849 m) stacked up. Each bill weighs about 1 gram, so the stack weighs about 1,000 tonnes.\n\nWhat did you guess? Tell us in the comments.\n\n#Shorts #money #mindblown #funfacts #didyouknow\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
- "tags": ["billion dollars", "stack of a billion dollars", "money facts", "how tall is a billion dollars", "fun facts", "shorts"],
+ "description": "Stack a billion one-dollar bills. How tall is it? About 109 km (68 miles): past the edge of space.\n\nA US dollar bill is about 0.0043 inches (0.109 mm) thick. A billion of them: 1,000,000,000 × 0.109 mm ≈ 109 km. Space is usually said to begin at the Kármán line, 100 km up. That's about 12 Mount Everests (8,849 m) stacked up. Each bill weighs about 1 gram, so the stack weighs about 1,000 tonnes.\n\nWhat did you guess? Tell us in the comments. New \"Guess the Number\" every day: subscribe so you don't miss one.\n\n#Shorts #money #mindblown #funfacts #didyouknow\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": [
+  "billion dollars",
+  "stack of a billion dollars",
+  "money facts",
+  "how tall is a billion dollars",
+  "fun facts",
+  "shorts"
+ ],
  "scenes": [
-  {"say": "Stack a billion one dollar bills. How tall is it?", "visual": {"type": "title", "text": "How tall is a *billion dollars* in $1 bills?"}, "footage": ["dollar bills"]},
-  {"say": "A skyscraper? Mount Everest? Or all the way to space?", "visual": {"type": "options", "question": "A billion $1 bills, stacked...", "options": ["A skyscraper", "Mount Everest", "Into space"]}, "footage": ["city skyline"]},
-  {"say": "Lock it in.", "visual": {"type": "countdown", "seconds": 3}, "pause_after": 0.05, "footage": ["stack of money"]},
-  {"say": "About a hundred and nine kilometers. Past the edge of space.", "reveal": true, "visual": {"type": "big", "above": "a billion $1 bills", "value": "109 km", "below": "*past the edge of space.*"}, "footage": ["earth from space"]},
-  {"say": "That's about twelve Mount Everests.", "visual": {"type": "big", "above": "that's about", "value": "12 Everests", "below": "stacked *on top of each other.*"}, "footage": ["mount everest"]},
-  {"say": "And it weighs a thousand tonnes.", "visual": {"type": "big", "above": "and it weighs", "value": "1,000 tonnes", "below": "*1 gram* every bill"}, "footage": ["money counting"]},
-  {"say": "Did you say Everest? Tell me below. So, quick question.", "visual": {"type": "comment", "text": "Did you say *Everest?*", "options": ["Tower", "Everest", "Space"], "answer": 2, "sub": "Follow for more"}}
+  {
+   "say": "Stack a billion one dollar bills. How tall is it?",
+   "visual": {
+    "type": "title",
+    "text": "How tall is a *billion dollars* in $1 bills?"
+   },
+   "footage": [
+    "dollar bills"
+   ]
+  },
+  {
+   "say": "A skyscraper? Mount Everest? Or all the way to space?",
+   "visual": {
+    "type": "options",
+    "question": "A billion $1 bills, stacked...",
+    "options": [
+     "A skyscraper",
+     "Mount Everest",
+     "Into space"
+    ]
+   },
+   "footage": [
+    "city skyline"
+   ]
+  },
+  {
+   "say": "Lock it in.",
+   "visual": {
+    "type": "countdown",
+    "seconds": 3
+   },
+   "pause_after": 0.05,
+   "footage": [
+    "stack of money"
+   ]
+  },
+  {
+   "say": "About a hundred and nine kilometers. Past the edge of space.",
+   "reveal": true,
+   "visual": {
+    "type": "big",
+    "above": "a billion $1 bills",
+    "value": "109 km",
+    "below": "*past the edge of space.*"
+   },
+   "footage": [
+    "earth from space"
+   ]
+  },
+  {
+   "say": "That's about twelve Mount Everests.",
+   "visual": {
+    "type": "big",
+    "above": "that's about",
+    "value": "12 Everests",
+    "below": "stacked *on top of each other.*"
+   },
+   "footage": [
+    "mount everest"
+   ]
+  },
+  {
+   "say": "And it weighs a thousand tonnes.",
+   "visual": {
+    "type": "big",
+    "above": "and it weighs",
+    "value": "1,000 tonnes",
+    "below": "*1 gram* every bill"
+   },
+   "footage": [
+    "money counting"
+   ]
+  },
+  {
+   "say": "Did you say Everest? Next up: how heavy is a snowman? Subscribe so you don't miss it.",
+   "visual": {
+    "type": "comment",
+    "text": "Did you say *Everest?*",
+    "options": [
+     "Tower",
+     "Everest",
+     "Space"
+    ],
+    "answer": 2,
+    "next": "How heavy is a *snowman?*"
+   }
+  }
  ]
 }

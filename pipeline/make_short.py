@@ -258,7 +258,9 @@ v_countdown.stages = lambda p: p.get("seconds", 3)
 def v_comment(p, stage):
     """Comment prompt after the reveal: speech bubble + answer chips (A/B/C), the right one in gold."""
     img, d = layer()
-    bx0, by0, bx1, by1 = 110, 520, W - 110, 900
+    end_card = bool(p.get("next")) or p.get("subscribe", True)
+    up = 110 if end_card else 0  # end card: lift everything so captions never cover the subscribe pill
+    bx0, by0, bx1, by1 = 110, 520 - (120 if up else 0), W - 110, 900 - (160 if up else 0)
     d.rounded_rectangle((bx0, by0, bx1, by1), 60, fill=(255, 255, 255, 235))
     d.polygon([(W / 2 - 60, by1 - 2), (W / 2 + 40, by1 - 2), (W / 2 - 90, by1 + 110)], fill=(255, 255, 255, 235))
     text_block(d, p.get("text", "What did you guess?"), (by0 + by1) / 2 - 10, size=p.get("size", 88), color=(20, 20, 40), max_w=760, accent=(200, 40, 70))
@@ -269,14 +271,23 @@ def v_comment(p, stage):
         for i, o in enumerate(opts):
             x = 110 + i * (cw + 30)
             gold = p.get("answer") == i
-            d.rounded_rectangle((x, 1110, x + cw, 1290), 34, fill=(ACCENT if gold else (255, 255, 255, 30)),
+            d.rounded_rectangle((x, 1110 - 210 * bool(up), x + cw, 1290 - 210 * bool(up)), 34, fill=(ACCENT if gold else (255, 255, 255, 30)),
                                 outline=ACCENT if gold else (255, 255, 255, 110), width=4)
-            centered(d, (x + cw / 2, 1128), "ABCD"[i], font(58), (20, 20, 40) if gold else ACCENT2)
+            centered(d, (x + cw / 2, 1128 - 210 * bool(up)), "ABCD"[i], font(58), (20, 20, 40) if gold else ACCENT2)
             fs = 46
             while fs > 26 and d.textlength(o, font=font(fs, "Bold")) > cw - 24:
                 fs -= 2  # shrink long chip labels so they never spill into the next chip
-            centered(d, (x + cw / 2, 1200), o, font(fs, "Bold"), (20, 20, 40) if gold else INK)
-    if p.get("sub"):
+            centered(d, (x + cw / 2, 1200 - 210 * bool(up)), o, font(fs, "Bold"), (20, 20, 40) if gold else INK)
+    if p.get("next"):  # tease the next episode: a reason to subscribe now
+        centered(d, (W / 2, 1135), "NEXT UP", font(38, "ExtraBold"), ACCENT2)
+        text_block(d, p["next"], 1222, size=50, color=INK, weight="Bold", max_w=900)
+    if p.get("subscribe", True):  # red subscribe pill (end card), above the caption zone
+        lab = p.get("sub_text", "SUBSCRIBE  ·  a new one every day")
+        f = font(46, "ExtraBold")
+        tw = d.textlength(lab, font=f)
+        d.rounded_rectangle((W / 2 - tw / 2 - 44, 1300, W / 2 + tw / 2 + 44, 1390), 45, fill=(230, 33, 23, 240))
+        centered(d, (W / 2, 1319), lab, f, (255, 255, 255))
+    elif p.get("sub"):
         text_block(d, p["sub"], 1420, size=56, color=ACCENT, weight="ExtraBold")
     return img
 v_comment.stages = lambda p: 1
@@ -480,7 +491,7 @@ def background():
 def chrome(ep_num):
     img, d = layer()
     centered(d, (W / 2, 150), "POCKET PARADOX", font(40, "ExtraBold"), (255, 255, 255, 170))
-    centered(d, (W / 2, 200), f"#{ep_num:03d}", font(34, "Bold"), (255, 205, 60, 190))
+    centered(d, (W / 2, 200), f"GUESS THE NUMBER  #{ep_num:03d}", font(34, "Bold"), (255, 205, 60, 190))  # series name: viewers learn the game
     return img
 
 

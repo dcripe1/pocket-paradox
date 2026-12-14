@@ -92,6 +92,14 @@ No single screen holds longer than ~4 s. Split long explanations into short scen
 ## Seasonal rule (added 2026-12-13 weekly review)
 From Dec 14 to Jan 1, about 2 of every 7 episodes tie into the holidays or New Year (Santa, trees, snow, the ball drop). They still need 8+ on the checklist and must star a physical thing. Post a date-specific topic (e.g. the ball drop) 1–2 days before the date, never after.
 
+## Subscribe end card (owner request 2026-12-14: more subscribers and engagement)
+- Every episode ends with the comment scene plus `"next": "<next episode question>"` (from `state/next_up.md`) and the red SUBSCRIBE pill (on by default in the pipeline).
+- Spoken ending: "Did you say <wrong guess>? Next up: <next question>? Subscribe so you don't miss it." No "So, quick question" loop line any more.
+- The header shows the series name "GUESS THE NUMBER #NNN" so viewers learn the game.
+- YouTube description: after "What did you guess? Tell us in the comments." add `New "Guess the Number" every day: subscribe so you don't miss one.`
+- TikTok caption: the question plus "Comment your guess 👇" and 3 hashtags at most.
+- Duration may run to 27 s because of the end card; keep the rest of the script tight.
+
 ## Popularity checklist (owner request 2026-12-10): every video must aim to be as popular as #007
 Goal: every video pulls views like billion seconds (~1,000 YT views), WHATEVER the topic. Topics stay varied; never copy a topic or its math.
 Why #007 (983 views) and #004 (470) beat the rest: anyone gets the question in 2 seconds, it uses a word everyone knows (billion, million, Moon), the answer is shocking (people guess days, it's 32 years), and the video is short (23 s) so people finish and replay it. #006 (3 views) had no number and no shock.
