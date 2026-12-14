@@ -166,3 +166,4 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Re-rendered the 3 queued videos (#015, #016, #017) with the new ending (each teases the next one in the queue). Hosted as -v2 and swapped into all 6 Buffer posts (same times); YouTube descriptions now ask viewers to subscribe.
 - Rules: CHANNEL.md "Subscribe end card"; DAILY.md step 3 reads state/next_up.md (#018 = snowman, promised at the end of #017).
 - Measure: subscribers gained per 1,000 YouTube views, before (#001–#014) vs after (#015+). Check in the Dec 20 weekly review.
+- 2026-12-14 (later): owner asked that it not be crowded. The end card is cut to 3 items (no answer chips, short SUBSCRIBE pill) and the header to one line. Queued videos re-rendered as v3 and swapped into all 6 Buffer posts.

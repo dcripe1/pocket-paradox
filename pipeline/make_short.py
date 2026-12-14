@@ -260,11 +260,11 @@ def v_comment(p, stage):
     img, d = layer()
     end_card = bool(p.get("next")) or p.get("subscribe", True)
     up = 110 if end_card else 0  # end card: lift everything so captions never cover the subscribe pill
-    bx0, by0, bx1, by1 = 110, 520 - (120 if up else 0), W - 110, 900 - (160 if up else 0)
+    bx0, by0, bx1, by1 = 110, 520 - (40 if up else 0), W - 110, 900 - (120 if up else 0)
     d.rounded_rectangle((bx0, by0, bx1, by1), 60, fill=(255, 255, 255, 235))
     d.polygon([(W / 2 - 60, by1 - 2), (W / 2 + 40, by1 - 2), (W / 2 - 90, by1 + 110)], fill=(255, 255, 255, 235))
     text_block(d, p.get("text", "What did you guess?"), (by0 + by1) / 2 - 10, size=p.get("size", 88), color=(20, 20, 40), max_w=760, accent=(200, 40, 70))
-    opts = p.get("options", [])
+    opts = [] if up else p.get("options", [])  # end card stays simple: question, next up, subscribe
     if opts:
         n = len(opts)
         cw = (W - 220 - 30 * (n - 1)) / n
@@ -279,14 +279,14 @@ def v_comment(p, stage):
                 fs -= 2  # shrink long chip labels so they never spill into the next chip
             centered(d, (x + cw / 2, 1200 - 210 * bool(up)), o, font(fs, "Bold"), (20, 20, 40) if gold else INK)
     if p.get("next"):  # tease the next episode: a reason to subscribe now
-        centered(d, (W / 2, 1135), "NEXT UP", font(38, "ExtraBold"), ACCENT2)
-        text_block(d, p["next"], 1222, size=50, color=INK, weight="Bold", max_w=900)
+        centered(d, (W / 2, 1010), "NEXT UP", font(38, "ExtraBold"), ACCENT2)
+        text_block(d, p["next"], 1100, size=50, color=INK, weight="Bold", max_w=900)
     if p.get("subscribe", True):  # red subscribe pill (end card), above the caption zone
-        lab = p.get("sub_text", "SUBSCRIBE  ·  a new one every day")
-        f = font(46, "ExtraBold")
+        lab = p.get("sub_text", "SUBSCRIBE")
+        f = font(44, "ExtraBold")
         tw = d.textlength(lab, font=f)
-        d.rounded_rectangle((W / 2 - tw / 2 - 44, 1300, W / 2 + tw / 2 + 44, 1390), 45, fill=(230, 33, 23, 240))
-        centered(d, (W / 2, 1319), lab, f, (255, 255, 255))
+        d.rounded_rectangle((W / 2 - tw / 2 - 40, 1250, W / 2 + tw / 2 + 40, 1335), 45, fill=(230, 33, 23, 240))
+        centered(d, (W / 2, 1267), lab, f, (255, 255, 255))
     elif p.get("sub"):
         text_block(d, p["sub"], 1420, size=56, color=ACCENT, weight="ExtraBold")
     return img
@@ -490,8 +490,7 @@ def background():
 
 def chrome(ep_num):
     img, d = layer()
-    centered(d, (W / 2, 150), "POCKET PARADOX", font(40, "ExtraBold"), (255, 255, 255, 170))
-    centered(d, (W / 2, 200), f"GUESS THE NUMBER  #{ep_num:03d}", font(34, "Bold"), (255, 205, 60, 190))  # series name: viewers learn the game
+    centered(d, (W / 2, 160), f"GUESS THE NUMBER  #{ep_num:03d}", font(36, "ExtraBold"), (255, 255, 255, 150))  # one quiet line: series name
     return img
 
 
