@@ -44,6 +44,9 @@ Avoid: anything unverifiable, medical or financial advice, politics, real people
 ## Accuracy
 Every number on screen must be checked (do the math in Python before rendering). If a puzzle has a famous "gotcha" ambiguity (Monty Hall host rules, boy-or-girl wording), state the rules explicitly in the setup.
 
+## Disputed numbers (added 2026-12-14)
+When good sources disagree, show an honest range ("1–3 miles"), cite the spread in the description, and put the shock on a solid, well-sourced stat instead. Never pick the most dramatic single figure.
+
 ## Titles
 Titles must promise exactly what the video delivers, and the video must answer it. Pattern: concrete situation + the question. ≤ 60 characters where possible. No clickbait the video doesn't pay off, no ALL CAPS, at most one emoji (prefer none).
 Good: "Add 1 Meter of Rope Around Earth. How High Does It Lift?"

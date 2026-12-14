@@ -1,4 +1,4 @@
 # Next up (the topic the previous episode's end card already promised)
 Each run MUST make this topic next (it was teased on screen), then replace it with the topic for the episode after, chosen now (8+ on the Popularity checklist), and put that in the new episode's end card `next`.
 
-- **#019: How far does an NFL player run in a game?** Teased at the end of #018 ("How far does an NFL player run?"). Verify with a reliable source (NFL Next Gen Stats: wide receivers and cornerbacks often cover about 1–2 miles a game). If it can't be verified, use the closest sports idea and say so in reviews.md.
+- **#020: How far will you walk in your life?** Teased at the end of #019. Check the inputs in Python and state them honestly (e.g. a common estimate of about 5,000–7,500 steps a day × about 0.7–0.8 m a step × 80 years → about 100,000–170,000 km, roughly 3–4 times around the Earth). Use a range, or "about", if the sources differ.

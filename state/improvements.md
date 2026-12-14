@@ -11,6 +11,7 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 - [ ] Render speed: precompute and cache layers more aggressively (currently about 3.5 min per episode).
 
 ## Done
+- [x] 2026-12-14 · #019: honest-range rule for disputed numbers; "why" twist as the final fact.
 - [x] 2026-12-14 · #018: outlined text on big-number scenes; footage behind the end card.
 - [x] 2026-12-14 · subscriber push: subscribe pill, next-up tease, series name; queued #015–#017 re-rendered as v2.
 - [x] 2026-12-14 · #017: footage crossfade (no dip to empty background between scenes); over-25 s render warning.

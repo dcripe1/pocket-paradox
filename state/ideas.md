@@ -19,7 +19,7 @@
 
 ## Ranked for the next runs (2026-12-13 EOD)
 1. [x used #018] snowman weight
-2. NFL receiver distance per game (evergreen + football season; tease it at the end of #018)
+2. [x used #019] NFL distance per game
 3. How far will you walk in your life? (about 4 times around the Earth; check in Python)
 4. Times Square ball weight: hold for Dec 29–30
 

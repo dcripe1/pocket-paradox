@@ -1,0 +1,16 @@
+{
+ "id": "0019", "slug": "nfl-distance", "category": "sports", "hook_type": "how-far question", "pop_score": 9,
+ "title": "How Far Does an NFL Player Run?",
+ "tiktok_caption": "How far does an NFL player run in one game? Comment your guess 👇 #nfl #football #mindblown",
+ "description": "How far does an NFL player run in a game? Only about 1 to 3 miles, even for the wide receivers and cornerbacks who run the most.\n\nTracking studies differ on the exact number (estimates for receivers range from about 1.25 to 2.7 miles a game), but it's far less than a soccer player, who can cover about 7 miles in a match. The reason: in a typical 3-hour NFL broadcast the ball is actually in play for only about 11 minutes (Wall Street Journal analysis).\n\nWhat did you guess? Tell us in the comments. New \"Guess the Number\" every day: subscribe so you don't miss one.\n\n#Shorts #nfl #football #mindblown #funfacts\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": ["nfl", "how far does an nfl player run", "football facts", "nfl facts", "fun facts", "shorts"],
+ "scenes": [
+  {"say": "How far does an NFL player run in one game?", "visual": {"type": "title", "text": "How far does an *NFL player* run in a game?"}, "footage": ["american football"]},
+  {"say": "Half a mile? A few miles? Or over ten?", "visual": {"type": "options", "question": "A receiver runs...", "options": ["Half a mile", "1 to 3 miles", "Over 10 miles"]}, "footage": ["football stadium"]},
+  {"say": "Lock it in.", "visual": {"type": "countdown", "seconds": 3}, "pause_after": 0.05, "footage": ["stadium lights"]},
+  {"say": "Only about one to three miles. Even the fastest guys.", "reveal": true, "visual": {"type": "big", "above": "a receiver runs about", "value": "1–3 miles", "below": "*in a whole game.*"}, "footage": ["american football field"]},
+  {"say": "A soccer player can run about seven.", "visual": {"type": "big", "above": "a soccer player", "value": "7 miles", "below": "in *one match.*"}, "footage": ["soccer match"]},
+  {"say": "Why? In a three hour broadcast, the ball is live for about eleven minutes.", "visual": {"type": "big", "above": "ball actually in play", "value": "11 min", "below": "in a *3-hour* broadcast"}, "footage": ["tv remote"]},
+  {"say": "Did you say over ten? Next up: how far you'll walk in your life. Subscribe so you don't miss it.", "visual": {"type": "comment", "text": "Did you say *over ten?*", "options": ["0.5 mi", "1–3 mi", "10+ mi"], "answer": 1, "next": "How far will *you* walk in your life?"}, "footage": ["football fans cheering"]}
+ ]
+}

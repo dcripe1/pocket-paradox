@@ -464,7 +464,7 @@
    "id": "0015",
    "slug": "lifetime-hair",
    "title": "How Much Hair Will You Grow in Your Life?",
-   "status": "scheduled",
+   "status": "published",
    "due": "2026-12-14T10:00:00-06:00",
    "due_youtube": "2026-12-14T10:45:00-06:00",
    "pop_score": 10,
@@ -473,7 +473,9 @@
     "tiktok": "6b1d977ee4127730e179ae12"
    },
    "qa": 35,
-   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0015-v3.mp4"
+   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0015-v3.mp4",
+   "youtube": "https://www.youtube.com/shorts/I7ClpmKaVTA",
+   "tiktok": "https://tiktok.com/@pocketparadoxx/video/7719191159872048397"
   },
   {
    "id": "0016",
@@ -528,6 +530,24 @@
     "tiktok": "6b1fd2c60b459dc07eec06cd"
    },
    "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0018.mp4"
+  },
+  {
+   "id": "0019",
+   "slug": "nfl-distance",
+   "title": "How Far Does an NFL Player Run?",
+   "category": "sports",
+   "hook_type": "how-far question",
+   "status": "scheduled",
+   "due": "2026-12-16T10:00:00-06:00",
+   "due_youtube": "2026-12-16T11:15:00-06:00",
+   "pop_score": 9,
+   "qa": 34,
+   "duration": 24.36,
+   "buffer": {
+    "youtube": "6b20605e95f1294aacdcfba2",
+    "tiktok": "6b20606693f8a271d93accb7"
+   },
+   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0019.mp4"
   }
  ],
  "buffer": {

@@ -183,3 +183,11 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Fixes for #018: (1) PIPELINE dark outline on all big-number scene text (label, value, line below), readable over any footage; (2) RULE the last fact must be the most picture-able twist: "a full bathtub when it melts"; (3) the end card gets soft footage behind it and a shorter spoken line (#018: 6.5 s → 5 s, moving background).
 - QA #018: 34/35 (hook 4: the opener shows small snowmen in a Christmas village, not one big snowman; Pixabay had no better clip). The other categories are 5, equal to #017. Re-rendered once (end card). 22.5 s.
 - Note: worker restarts delayed this run by about 5 h (fired 06:37Z, scheduled 11:28Z). The queue cushion covered it.
+
+### Previous video critique · #018 snowman (written before #019)
+- Weakest: (1) the opener didn't show one clear snowman (stock gap); (2) the options scene was on screen for only about 1.5 s; (3) the end card's comment question was the only interaction prompt, with no reason to pick.
+- Keep: outlined big numbers (readable over snow glare); end card with footage behind it.
+- Fixes for #019: (1) RULE when sources disagree, show an honest range ("1–3 miles") and move the shock to a solid stat (ball in play about 11 minutes, WSJ); (2) the twist "why" line is the final fact (the most surprising), per the CHANNEL.md rule; (3) previewed 13 clips across 2 strips and rejected a wedding, a bird on a wire and foosball. The opener now shows yard lines, so it reads as football at once.
+- QA #019: 34/35 (hook 4: no players in the opener; Pixabay has no NFL game footage). Same as #018, no category lower. 24.4 s.
+- Fact sources: receiver distance estimates 1.25–2.7 mi/game (secondary sources and tracking analyses disagree); soccer about 7 mi (SI); about 11 min of live action (WSJ analysis, widely cited).
+- Note: worker restarts delayed scheduling to 21:32Z; the queue cushion covered it.
