@@ -56,7 +56,7 @@ def wrap(draw, text, fnt, max_w):
     return lines
 
 
-def text_block(draw, text, cy, size=96, color=INK, max_w=920, weight="Black", spacing=1.15, accent=ACCENT):
+def text_block(draw, text, cy, size=96, color=INK, max_w=920, weight="Black", spacing=1.15, accent=ACCENT, stroke=0):
     """Draw centered wrapped text; supports *gold* emphasis on whole words."""
     fnt = font(size, weight)
     plain = text.replace("*", "")
@@ -68,15 +68,15 @@ def text_block(draw, text, cy, size=96, color=INK, max_w=920, weight="Black", sp
         x = (W - draw.textlength(line, font=fnt)) / 2
         for i, word in enumerate(line.split()):
             c = accent if word.strip(".,!?:;").lower() in gold else color
-            draw.text((x, y), word, font=fnt, fill=c)
+            draw.text((x, y), word, font=fnt, fill=c, stroke_width=stroke, stroke_fill=(10, 10, 25, 200))
             x += draw.textlength(word + " ", font=fnt)
         y += lh
     return y
 
 
-def centered(draw, xy, text, fnt, fill):
+def centered(draw, xy, text, fnt, fill, stroke=0):
     x, y = xy
-    draw.text((x - draw.textlength(text, font=fnt) / 2, y), text, font=fnt, fill=fill)
+    draw.text((x - draw.textlength(text, font=fnt) / 2, y), text, font=fnt, fill=fill, stroke_width=stroke, stroke_fill=(10, 10, 25, 200))
 
 
 # ---------- visuals: each returns an RGBA layer for a given stage ----------
@@ -103,14 +103,14 @@ def v_text(p, stage):
 def v_big(p, stage):
     img, d = layer()
     if p.get("above"):
-        centered(d, (W / 2, 560), p["above"].upper(), font(50, "Bold"), MUTED)
+        centered(d, (W / 2, 560), p["above"].upper(), font(50, "Bold"), (225, 225, 240), stroke=4)  # dark outline: readable over bright footage (#017 sun flare)
     # auto-fit: value never wider than 860 px, so it can't touch the edges or hide the footage subject
     sz = p.get("size", 260)
     while sz > 80 and d.textlength(p["value"], font=font(sz)) > 860:
         sz -= 6
-    centered(d, (W / 2, 660), p["value"], font(sz), ACCENT)
+    centered(d, (W / 2, 660), p["value"], font(sz), ACCENT, stroke=6)
     if p.get("below"):
-        text_block(d, p["below"], 1130, size=64, color=INK, weight="Bold")
+        text_block(d, p["below"], 1130, size=64, color=INK, weight="Bold", stroke=4)
     return img
 
 

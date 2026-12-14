@@ -1,5 +1,9 @@
 # Reviews
 
+## START OF DAY · 2026-12-14 (Mon)
+- Today public: #015 hair (TikTok 10:00, YouTube 10:45) and #016 Santa (TikTok 16:00, YouTube 16:45), the first two with the subscribe end card.
+- Test: does the end card (NEXT UP + SUBSCRIBE) change subscribers per 1,000 YouTube views vs #001–#014? Also evergreen "you" topic (hair) vs holiday (Santa) at 24 h.
+
 ## Scorecard (each episode must beat the previous one)
 | Episode | QA total (/35) | Views at 24 h (YT / TT) | Main fix applied vs previous |
 |---|---|---|---|
@@ -172,3 +176,10 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Today's pair: #013 heart (TT 81 views, 2.8 s avg watch) vs #014 gold (TT 3 views at about 2 h). YouTube numbers not refreshed yet (0 in Buffer), so the test answer is pending until the 12:37 PM run.
 - Improvement: ideas re-ranked (snowman → NFL → walking → ball drop in late Dec). "Do less: dim openers" added to insights. Today's pipeline improvements were already made in the subscriber push (end card, crossfade).
 - No failed posts.
+
+### Previous video critique · #017 billion-dollar stack (written before #018)
+- Weakest: (1) the small "A BILLION $1 BILLS" label vanished over the bright sun flare; (2) the last fact (1,000 tonnes) was weaker than the space reveal, so energy dropped before the end; (3) the end card was a static dark screen for about 6 s (found in #018's first render too).
+- Keep: footage crossfades (smooth, no blank frames).
+- Fixes for #018: (1) PIPELINE dark outline on all big-number scene text (label, value, line below), readable over any footage; (2) RULE the last fact must be the most picture-able twist: "a full bathtub when it melts"; (3) the end card gets soft footage behind it and a shorter spoken line (#018: 6.5 s → 5 s, moving background).
+- QA #018: 34/35 (hook 4: the opener shows small snowmen in a Christmas village, not one big snowman; Pixabay had no better clip). The other categories are 5, equal to #017. Re-rendered once (end card). 22.5 s.
+- Note: worker restarts delayed this run by about 5 h (fired 06:37Z, scheduled 11:28Z). The queue cushion covered it.

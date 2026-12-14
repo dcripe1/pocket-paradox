@@ -18,7 +18,7 @@
 - [x used #015] How much hair does your head grow in a lifetime? (~1,200 km combined; 35 m a day)
 
 ## Ranked for the next runs (2026-12-13 EOD)
-1. #018 snowman weight (promised in #017's end card; see state/next_up.md)
+1. [x used #018] snowman weight
 2. NFL receiver distance per game (evergreen + football season; tease it at the end of #018)
 3. How far will you walk in your life? (about 4 times around the Earth; check in Python)
 4. Times Square ball weight: hold for Dec 29–30

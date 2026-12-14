@@ -100,6 +100,8 @@ From Dec 14 to Jan 1, about 2 of every 7 episodes tie into the holidays or New Y
 - YouTube description: after "What did you guess? Tell us in the comments." add `New "Guess the Number" every day: subscribe so you don't miss one.`
 - TikTok caption: the question plus "Comment your guess 👇" and 3 hashtags at most.
 - Duration may run to 27 s because of the end card; keep the rest of the script tight.
+- Give the end card soft, on-topic footage behind it (never a static dark screen) and keep its spoken line short ("Next up: <topic>. Subscribe so you don't miss it.").
+- The last fact before the end card must be the most picture-able twist (e.g. "a full bathtub when it melts"), never a weaker number.
 
 ## Popularity checklist (owner request 2026-12-10): every video must aim to be as popular as #007
 Goal: every video pulls views like billion seconds (~1,000 YT views), WHATEVER the topic. Topics stay varied; never copy a topic or its math.

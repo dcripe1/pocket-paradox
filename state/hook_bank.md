@@ -12,3 +12,4 @@ Alternative hooks not used, kept for future tests. Format: episode, then hook.
 - 0005: Two pizzas is NOT more pizza.
 - #016 losers: "Santa has one night. Could he really do it?" / "Every chimney on Earth before sunrise. Possible?"
 - #017 losers: "A billion dollars, in ones. Would it fit in your room?" / "If you stacked a billion dollars, where would it end?"
+- #018 losers: "You've built one. But how heavy was it?" / "Could you lift a snowman?"

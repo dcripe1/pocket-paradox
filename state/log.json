@@ -472,7 +472,8 @@
     "youtube": "6b1d9776e4127730e179ac2b",
     "tiktok": "6b1d977ee4127730e179ae12"
    },
-   "qa": 35
+   "qa": 35,
+   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0015-v3.mp4"
   },
   {
    "id": "0016",
@@ -490,7 +491,7 @@
     "youtube": "6b1e3f172efac0defcfeccbc",
     "tiktok": "6b1e3f1974fb133409378b0a"
    },
-   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0016.mp4"
+   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0016-v3.mp4"
   },
   {
    "id": "0017",
@@ -508,7 +509,25 @@
     "youtube": "6b1f6e66bee0e9daae1fb7ac",
     "tiktok": "6b1f6e6e4e5641fbcc02364e"
    },
-   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0017.mp4"
+   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0017-v3.mp4"
+  },
+  {
+   "id": "0018",
+   "slug": "snowman-weight",
+   "title": "How Heavy Is a Snowman?",
+   "category": "holiday",
+   "hook_type": "how-heavy question",
+   "status": "scheduled",
+   "due": "2026-12-15T16:00:00-06:00",
+   "due_youtube": "2026-12-15T17:00:00-06:00",
+   "pop_score": 9,
+   "qa": 34,
+   "duration": 22.52,
+   "buffer": {
+    "youtube": "6b1fd2b0e6111571e424ece9",
+    "tiktok": "6b1fd2c60b459dc07eec06cd"
+   },
+   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0018.mp4"
   }
  ],
  "buffer": {

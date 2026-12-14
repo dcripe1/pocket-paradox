@@ -1,0 +1,110 @@
+{
+ "id": "0018",
+ "slug": "snowman-weight",
+ "category": "holiday",
+ "hook_type": "how-heavy question",
+ "pop_score": 9,
+ "title": "How Heavy Is a Snowman?",
+ "tiktok_caption": "How heavy is a normal snowman? Comment your guess 👇 #snowman #winter #mindblown",
+ "description": "How heavy is a life-size snowman? Over 200 kilograms (about 450 pounds): heavier than two grown men.\n\nThree packed snowballs about 90, 60 and 40 cm across add up to roughly 0.53 cubic meters of snow. Packed snow weighs about 400 kg per cubic meter (wet snow even more), so that's about 210 kg. When it melts, that's over 200 liters of water: about a full bathtub. Exact numbers depend on the snow.\n\nWhat did you guess? Tell us in the comments. New \"Guess the Number\" every day: subscribe so you don't miss one.\n\n#Shorts #snowman #winter #mindblown #funfacts\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": [
+  "snowman",
+  "how heavy is a snowman",
+  "snow facts",
+  "winter facts",
+  "fun facts",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "say": "How heavy is a normal snowman?",
+   "visual": {
+    "type": "title",
+    "text": "How heavy is a *snowman?*"
+   },
+   "footage": [
+    "snowman christmas"
+   ]
+  },
+  {
+   "say": "Twenty kilos? Eighty? Or over two hundred?",
+   "visual": {
+    "type": "options",
+    "question": "A life-size snowman weighs...",
+    "options": [
+     "About 20 kg",
+     "About 80 kg",
+     "Over 200 kg"
+    ]
+   },
+   "footage": [
+    "snowball fight"
+   ]
+  },
+  {
+   "say": "Lock it in.",
+   "visual": {
+    "type": "countdown",
+    "seconds": 3
+   },
+   "pause_after": 0.05,
+   "footage": [
+    "snowfall"
+   ]
+  },
+  {
+   "say": "Over two hundred kilos. Heavier than two grown men.",
+   "reveal": true,
+   "visual": {
+    "type": "big",
+    "above": "a life-size snowman",
+    "value": "200+ kg",
+    "below": "*heavier than two grown men.*"
+   },
+   "footage": [
+    "rolling snowball"
+   ]
+  },
+  {
+   "say": "That's about four hundred and fifty pounds of packed snow.",
+   "visual": {
+    "type": "big",
+    "above": "in pounds",
+    "value": "450 lb",
+    "below": "three balls of *packed snow*"
+   },
+   "footage": [
+    "winter snow field"
+   ]
+  },
+  {
+   "say": "And when it melts? A full bathtub of water.",
+   "visual": {
+    "type": "big",
+    "above": "when it melts",
+    "value": "1 bathtub",
+    "below": "over *200 liters* of water"
+   },
+   "footage": [
+    "bathtub water"
+   ]
+  },
+  {
+   "say": "Did you say twenty? Next up: how far NFL players run. Subscribe so you don't miss it.",
+   "visual": {
+    "type": "comment",
+    "text": "Did you say *twenty?*",
+    "options": [
+     "20 kg",
+     "80 kg",
+     "200+ kg"
+    ],
+    "answer": 2,
+    "next": "How far does an *NFL player* run?"
+   },
+   "footage": [
+    "snowman winter"
+   ]
+  }
+ ]
+}
