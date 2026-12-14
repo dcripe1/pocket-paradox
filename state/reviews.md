@@ -167,3 +167,8 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Rules: CHANNEL.md "Subscribe end card"; DAILY.md step 3 reads state/next_up.md (#018 = snowman, promised at the end of #017).
 - Measure: subscribers gained per 1,000 YouTube views, before (#001–#014) vs after (#015+). Check in the Dec 20 weekly review.
 - 2026-12-14 (later): owner asked that it not be crowded. The end card is cut to 3 items (no answer chips, short SUBSCRIBE pill) and the header to one line. Queued videos re-rendered as v3 and swapped into all 6 Buffer posts.
+
+## 2026-12-13 · End of day (age 6)
+- Today's pair: #013 heart (TT 81 views, 2.8 s avg watch) vs #014 gold (TT 3 views at about 2 h). YouTube numbers not refreshed yet (0 in Buffer), so the test answer is pending until the 12:37 PM run.
+- Improvement: ideas re-ranked (snowman → NFL → walking → ball drop in late Dec). "Do less: dim openers" added to insights. Today's pipeline improvements were already made in the subscriber push (end card, crossfade).
+- No failed posts.

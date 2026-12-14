@@ -1,3 +1,9 @@
+## 2026-12-13 EOD
+- Buffer's YouTube numbers for today's two (#013 heart, #014 gold) still read 0. Buffer refreshes metrics about daily, so judge them at the 12:37 PM run. #012 and #011 have not moved since yesterday either (stale, not stalled).
+- TikTok: heart got 81 views but only 2.8 s average watch (lowest yet; its opener was the dim grey clip). Gold got 3 views at about 2 h. The countdown-footage and crossfade fixes (#016/#017) target exactly this.
+- Do less: dim or grey openers (heart 2.8 s on TikTok vs 4.6–5.8 s for colourful ones).
+- Test next: the subscribe end card (#015+). Measure subscribers per 1,000 YouTube views from Dec 14.
+
 ## NEXT WEEK PLAN (week 2, Dec 14–20) · written 2026-12-13 weekly review
 - **Week 1 ranking (YouTube views):** billion seconds 1,027 · soda can 576 · ants 551 (13 h) · penny 475 · paper fold 471 · Earths in Sun 429 (7 h) · pizza 367 · rope 170 · card shuffle 130 · birthday 86 · 12 days 61 · checkout line 7. Median ≈ 400.
 - **Lanes:** a physical thing you can picture plus a huge number wins (8 of the top 8). Abstract counting and no-number topics are the bottom 4. The checklist is working: every episode since #010 scored 8+ and landed at or above the median within a day.

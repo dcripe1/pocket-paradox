@@ -73,7 +73,7 @@
      "views": 61
     }
    },
-   "metrics_updated": "2026-12-13"
+   "metrics_updated": "2026-12-14"
   },
   {
    "id": "0004",
@@ -112,7 +112,7 @@
      "views": 475
     }
    },
-   "metrics_updated": "2026-12-13"
+   "metrics_updated": "2026-12-14"
   },
   {
    "id": "0005",
@@ -136,12 +136,12 @@
     "tiktok": {
      "reactions": 2,
      "comments": 1,
-     "engagementRate": 1.65,
-     "views": 182,
+     "engagementRate": 1.64,
+     "views": 183,
      "shares": 0,
      "reach": 180,
-     "totalTimeWatched": 24.1,
-     "averageTimeWatched": 7.23
+     "totalTimeWatched": 24.13,
+     "averageTimeWatched": 7.2
     },
     "youtube": {
      "reactions": 1,
@@ -150,7 +150,7 @@
      "views": 367
     }
    },
-   "metrics_updated": "2026-12-13"
+   "metrics_updated": "2026-12-14"
   },
   {
    "id": "0006",
@@ -186,7 +186,7 @@
      "views": 7
     }
    },
-   "metrics_updated": "2026-12-13"
+   "metrics_updated": "2026-12-14"
   },
   {
    "id": "0007",
@@ -211,7 +211,7 @@
      "engagementRate": 0,
      "views": 121,
      "shares": 0,
-     "reach": 112,
+     "reach": 115,
      "totalTimeWatched": 13.18,
      "averageTimeWatched": 5.95
     },
@@ -222,7 +222,7 @@
      "views": 1027
     }
    },
-   "metrics_updated": "2026-12-13"
+   "metrics_updated": "2026-12-14"
   },
   {
    "id": "0008",
@@ -247,7 +247,7 @@
      "engagementRate": 0,
      "views": 104,
      "shares": 0,
-     "reach": 101,
+     "reach": 102,
      "totalTimeWatched": 10.57,
      "averageTimeWatched": 5.62
     },
@@ -258,7 +258,7 @@
      "views": 471
     }
    },
-   "metrics_updated": "2026-12-13"
+   "metrics_updated": "2026-12-14"
   },
   {
    "id": "0009",
@@ -278,7 +278,7 @@
      "engagementRate": 0,
      "views": 97,
      "shares": 0,
-     "reach": 84,
+     "reach": 95,
      "totalTimeWatched": 9.78,
      "averageTimeWatched": 5.76
     },
@@ -289,7 +289,7 @@
      "views": 130
     }
    },
-   "metrics_updated": "2026-12-13"
+   "metrics_updated": "2026-12-14"
   },
   {
    "id": "0010",
@@ -318,12 +318,12 @@
      "engagementRate": 0.93,
      "views": 107,
      "shares": 0,
-     "reach": 88,
+     "reach": 94,
      "totalTimeWatched": 9.1,
      "averageTimeWatched": 5.06
     }
    },
-   "metrics_updated": "2026-12-13"
+   "metrics_updated": "2026-12-14"
   },
   {
    "id": "0011",
@@ -350,14 +350,14 @@
      "reactions": 0,
      "comments": 0,
      "engagementRate": 0,
-     "views": 38,
+     "views": 47,
      "shares": 0,
-     "reach": 0,
-     "totalTimeWatched": 2.33,
-     "averageTimeWatched": 3.26
+     "reach": 38,
+     "totalTimeWatched": 4.92,
+     "averageTimeWatched": 5.57
     }
    },
-   "metrics_updated": "2026-12-13"
+   "metrics_updated": "2026-12-14"
   },
   {
    "id": "0012",
@@ -380,17 +380,17 @@
      "views": 429
     },
     "tiktok": {
-     "reactions": 0,
+     "reactions": 1,
      "comments": 0,
-     "engagementRate": 0,
-     "views": 27,
+     "engagementRate": 0.86,
+     "views": 116,
      "shares": 0,
-     "reach": 0,
-     "totalTimeWatched": 2.25,
-     "averageTimeWatched": 5.42
+     "reach": 47,
+     "totalTimeWatched": 9.57,
+     "averageTimeWatched": 4.59
     }
    },
-   "metrics_updated": "2026-12-13"
+   "metrics_updated": "2026-12-14"
   },
   {
    "id": "0013",
@@ -406,13 +406,32 @@
    "qa": 35,
    "due_youtube": "2026-12-13T10:30:00-06:00",
    "youtube": "https://www.youtube.com/shorts/zVfxZTdAOa4",
-   "tiktok": "https://tiktok.com/@pocketparadoxx/video/7718819910486412558"
+   "tiktok": "https://tiktok.com/@pocketparadoxx/video/7718819910486412558",
+   "metrics": {
+    "youtube": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 0
+    },
+    "tiktok": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 81,
+     "shares": 0,
+     "reach": 0,
+     "totalTimeWatched": 4.07,
+     "averageTimeWatched": 2.84
+    }
+   },
+   "metrics_updated": "2026-12-14"
   },
   {
    "id": "0014",
    "slug": "all-the-gold",
    "title": "How Big Is All the Gold Ever Mined?",
-   "status": "scheduled",
+   "status": "published",
    "due": "2026-12-13T16:00:00-06:00",
    "due_youtube": "2026-12-13T16:30:00-06:00",
    "pop_score": 10,
@@ -420,7 +439,26 @@
     "youtube": "6b1d50536424bceeb21d21be",
     "tiktok": "6b1d59a2f30f22d706cf34b2"
    },
-   "qa": 35
+   "qa": 35,
+   "metrics": {
+    "youtube": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 0
+    },
+    "tiktok": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 3,
+     "shares": 0,
+     "reach": 0,
+     "totalTimeWatched": 0.08,
+     "averageTimeWatched": 1.77
+    }
+   },
+   "metrics_updated": "2026-12-14"
   },
   {
    "id": "0015",
