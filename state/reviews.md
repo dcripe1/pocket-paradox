@@ -153,3 +153,10 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Keep: big real numbers with a picture-able comparison (NY→Chicago, 10 floors).
 - Fixes for #016: (1) PIPELINE minimum clip brightness raised from 45 to 58; (2) PIPELINE countdown circle has a dark disc, so the countdown can now sit over footage (#016 uses a lit-up Christmas street); (3) RULE the opener clip must show the subject itself: Santa in frame 1.
 - QA #016: 35/35 (hook 5, variety 5, captions 5, pacing 5, payoff 5, title 5, trend 5); no category lower than #015. 26.0 s. First holiday-tied episode (seasonal test) and the first TikTok caption with 3 hashtags (reach test).
+
+### Previous video critique · #016 Santa speed (written before #017)
+- Weakest: (1) 26.0 s, over the 20–25 s loop target; (2) the rocket clip was a blurry close-up that didn't read as a rocket; (3) the "2 billion" snowy-village clip was grey and flat.
+- Keep: footage under the countdown (no dead 3 s).
+- Fixes for #017: (1) PIPELINE warns when a render is over 25.5 s (#017 is 20.9 s, 52 spoken words); (2) RULE the preview strip now shows 2 frames per clip (0.5 s and 3 s), which catches blurry or flat clips; (3) PIPELINE real crossfade between footage scenes: the outgoing clip keeps running until the next has faded in. QA caught a blank frame between the 109 km and Everest scenes; fixed and re-rendered.
+- QA #017: 35/35 (no category lower than #016), 20.9 s.
+- Note: this run started about 10 h late after worker restarts (scheduled 18:37Z, posts made 04:19Z). The queue cushion meant no slot was missed.

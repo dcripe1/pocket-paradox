@@ -646,12 +646,15 @@ def build(script_path):
         t = fi / FPS
         frame = bg.copy()
         for idx, (a, b, sc) in enumerate(timeline):
-            if a <= t < b and idx in footage:
+            # crossfade: a clip keeps running until the next scene's clip has faded in (no dip to the empty background)
+            nxt_footage = idx + 1 < len(timeline) and (idx + 1) in footage
+            b2 = timeline[idx + 1][0] + 0.22 if nxt_footage else b
+            if a <= t < b2 and idx in footage:
                 if idx not in readers:
                     readers[idx] = FootageReader(footage[idx])
                 fr = readers[idx].frame()
                 if fr is not None:
-                    edge = min(1.0, (t - a) / 0.22 if a > 0 else 1.0, (b - t) / 0.18)
+                    edge = min(1.0, (t - a) / 0.22 if a > 0 else 1.0, 1.0 if nxt_footage else (b - t) / 0.18)
                     frame = frame * (1 - edge) + fr * edge
         for idx, (a, b, sc) in enumerate(timeline):
             if not (a <= t < b):
@@ -714,6 +717,8 @@ def build(script_path):
                     "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-ac", "2",
                     "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(final)], check=True)
     tmp_video.unlink(); wav_path.unlink()
+    if total > 25.5:  # the 20-25 s loop target (Popularity checklist item 5): trim the script, not the edit
+        print(f"WARNING: {total:.1f} s is over the 25 s target; cut a sentence before shipping", file=sys.stderr)
     print(json.dumps({"video": str(final), "seconds": round(total, 2), "captions": len(caps)}))
 
 
