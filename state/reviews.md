@@ -204,3 +204,9 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Fixes for #020: (1) previewed 3 opener alternatives and rejected an empty beach for "walking feet"; the opener is now a close-up of shoes on a street, so it reads as "steps" at once; (2) shorter title card text (one idea, not 4 lines); (3) PIPELINE end-card bubble default size 72 so YES/NO fits on one line; shorter end line ("Next up: a trillion seconds").
 - QA #020: 35/35 (opener now shows shoes walking; clean end card). 24.9 s.
 - Note: #017's YouTube post failed ("daily posting limit"): YouTube now allows 1 post per 24 h. Moved to 1 YouTube a day at 17:45 CT; TikTok stays 2 a day. #019 YT moved to Dec 16 17:30. TikTok AI label turned off (owner request).
+
+### Previous video critique · #020 lifetime walk (written before #021)
+- Weakest: (1) "you" topic (capped at 1 in 4); (2) the globe clip shows kids at a desk globe, not Earth from space; (3) the calendar-style step-count scene had no motion.
+- Keep: shoes-walking opener (reads as "steps" at once); compact YES/NO bubble.
+- Fixes for #021: (1) winner-style time-span topic with a physical payoff (Ice Age, glacier footage); (2) RULE: reject footage that shows a blank or generic object for a number line (rejected a blank notebook "calendar"; used birthday gifts for "32 years"); (3) PIPELINE preview script saved (scratchpad prev.py: 2 frames per clip, avoids used ids) and used for all 7 queries before rendering; rejected a blurry clock.
+- QA #021: 35/35. 25.5 s. YouTube moved to mornings (owner: 5 PM too late): #019 Thu 10:00, #020 Fri 10:10, #021 Sat 10:25 CT; Dec 16 has no YouTube post (gap day needed to move from evening to morning under the 1-per-24 h cap).

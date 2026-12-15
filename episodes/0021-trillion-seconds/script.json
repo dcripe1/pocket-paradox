@@ -1,0 +1,103 @@
+{
+ "id": "0021",
+ "slug": "trillion-seconds",
+ "category": "time",
+ "hook_type": "how-long question",
+ "hook_style": "A",
+ "pop_score": 9,
+ "title": "How Long Is a Trillion Seconds?",
+ "tiktok_caption": "How long is a trillion seconds? Guess before the countdown 👇 #mindblown #funfacts #history #didyouknow",
+ "description": "How long is a trillion seconds? About 31,700 years.\n\nA year is about 31.56 million seconds (365.25 days × 86,400 s). 1,000,000,000,000 ÷ 31,557,600 ≈ 31,688 years. For scale: a million seconds is about 11.6 days and a billion seconds is about 31.7 years. A trillion seconds ago was the last Ice Age: woolly mammoths still roamed, and the Egyptian pyramids (about 4,500 years old) were still about 27,000 years in the future.\n\nGot it right? Comment yes or no. Next up: how many soda cans would fill an Olympic pool? Subscribe so you don't miss it.\n\n#Shorts #mindblown #funfacts #history #didyouknow\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": [
+  "how long is a trillion seconds",
+  "trillion seconds",
+  "million billion trillion",
+  "fun facts",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "say": "How long is a trillion seconds?",
+   "visual": {
+    "type": "title",
+    "text": "How long is a *trillion seconds?*"
+   },
+   "footage": [
+    "wall clock"
+   ]
+  },
+  {
+   "say": "A hundred years? Three thousand? Or thirty thousand years?",
+   "visual": {
+    "type": "options",
+    "question": "A trillion seconds is...",
+    "options": [
+     "About 100 years",
+     "About 3,000 years",
+     "About 30,000 years"
+    ]
+   },
+   "footage": [
+    "hourglass sand"
+   ]
+  },
+  {
+   "say": "Lock it in.",
+   "visual": {
+    "type": "countdown",
+    "seconds": 3
+   },
+   "pause_after": 0.05,
+   "footage": [
+    "time lapse clouds"
+   ]
+  },
+  {
+   "say": "About thirty-one thousand, seven hundred years.",
+   "reveal": true,
+   "visual": {
+    "type": "big",
+    "above": "a trillion seconds",
+    "value": "31,700 years",
+    "below": "*longer than all written history*"
+   },
+   "footage": [
+    "starry sky time lapse"
+   ]
+  },
+  {
+   "say": "A million seconds is just eleven days. A billion is thirty-two years.",
+   "visual": {
+    "type": "big",
+    "above": "a billion seconds",
+    "value": "32 years",
+    "below": "a million is just *11 days*"
+   },
+   "footage": [
+    "birthday candles"
+   ]
+  },
+  {
+   "say": "A trillion seconds ago, woolly mammoths still walked the Earth.",
+   "visual": {
+    "type": "big",
+    "above": "a trillion seconds ago",
+    "value": "Ice Age",
+    "below": "*woolly mammoths still walked the Earth*"
+   },
+   "footage": [
+    "glacier ice"
+   ]
+  },
+  {
+   "say": "Got it right? Comment yes or no. Next up: soda cans in a pool. Subscribe so you don't miss it.",
+   "visual": {
+    "type": "comment",
+    "next": "How many *soda cans* fill a pool?"
+   },
+   "footage": [
+    "swimming pool"
+   ]
+  }
+ ]
+}
