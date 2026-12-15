@@ -29,3 +29,11 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 - [x] 2026-12-08 · from #003: real stock footage behind scenes (Pixabay, filmed clips only, auto-darkened, skips fade-in).
 - [x] 2026-12-07 · from #003: natural Kokoro narrator, hook banner, word-by-word gold captions, slow camera push, reveal zoom-pop + flash, tighter pacing (~37 s vs 43 s).
 - [x] 2026-12-06 · #001: clean scene transitions (no ghosting), compare layout fixed, music guard.
+
+## Growth plan (2026-12-15, owner: "do everything")
+- [x] Weekly compilation tool `pipeline/compile_week.py` (16:9, end cards trimmed, intro and outro, tested on #015–#017, 69.6 s). First real one: Sun Dec 20, 16:00 (TikTok 19:00).
+- [x] Winner-style topic list in ideas.md (trillion seconds, soda cans in a pool, counting to a million, ...).
+- [x] Opener A/B rule (odd ids = question, even ids = setup line + question); log `hook_style`.
+- [x] Default end-card question: "Got it right? Comment YES or NO" (an easy one-word comment).
+- [x] TikTok time test Dec 16–22: second slot moved to 19:00 CT.
+- [x] Scheduled-run instructions updated to follow all of the above.

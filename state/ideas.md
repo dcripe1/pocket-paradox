@@ -17,6 +17,14 @@
 
 - [x used #015] How much hair does your head grow in a lifetime? (~1,200 km combined; 35 m a day)
 
+## Winner-style (physical thing or time span + huge number; check numbers in Python)
+- How long is a trillion seconds? (about 31,700 years: before the pyramids, before farming)
+- How many soda cans would fill an Olympic pool? (2.5 million L ÷ 0.355 L ≈ 7 million cans)
+- How long would it take to count to a million? (1 a second nonstop ≈ 11.6 days; realistically weeks)
+- How many basketballs fit in a school bus? (measure the volume; packing about 64%)
+- How tall is a stack of every Lego brick ever made? (needs a sourced brick count; verify first)
+- How many Earths would fit in the biggest known star? (needs sourced radii; verify first)
+
 ## Ranked for the next runs (2026-12-13 EOD)
 1. [x used #018] snowman weight
 2. [x used #019] NFL distance per game

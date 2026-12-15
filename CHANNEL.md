@@ -98,13 +98,21 @@ From Dec 14 to Jan 1, about 2 of every 7 episodes tie into the holidays or New Y
 ## Subscribe end card (owner request 2026-12-14: more subscribers and engagement)
 - Every episode ends with the comment scene plus `"next": "<next episode question>"` (from `state/next_up.md`) and a small red SUBSCRIBE pill (on by default in the pipeline).
 - **Keep it uncluttered (owner 2026-12-14):** the end card has only 3 things: question bubble, NEXT UP line, SUBSCRIBE pill (no answer chips). The header is one quiet line. Never add stickers, arrows, extra text or anything over the footage scenes; the video itself is the focus.
-- Spoken ending: "Did you say <wrong guess>? Next up: <next question>? Subscribe so you don't miss it." No "So, quick question" loop line any more.
+- Spoken ending: "Got it right? Comment yes or no. Next up: <next topic>. Subscribe so you don't miss it."
 - The header is one small line: "GUESS THE NUMBER #NNN".
 - YouTube description: after "What did you guess? Tell us in the comments." add `New "Guess the Number" every day: subscribe so you don't miss one.`
 - TikTok caption: the question plus "Comment your guess 👇" and 3 hashtags at most.
 - Duration may run to 27 s because of the end card; keep the rest of the script tight.
 - Give the end card soft, on-topic footage behind it (never a static dark screen) and keep its spoken line short ("Next up: <topic>. Subscribe so you don't miss it.").
 - The last fact before the end card must be the most picture-able twist (e.g. "a full bathtub when it melts"), never a weaker number.
+
+## Growth plan (owner: "do everything", 2026-12-15)
+1. **Winner-style topics first.** Most episodes star a physical thing or time span with a huge number, like the top performers (#007 billion seconds, #010 soda can, #011 ants, #017 billion-dollar stack). Always a NEW fact, never a remake. See "Winner-style" in ideas.md.
+2. **Opener A/B test.** Odd episode ids use opener A (a direct question: "How heavy is a snowman?"); even ids use opener B (a setup line, then the question: "Every hair on your head, added up. How long is it?"). Log `hook_style` A/B in log.json; compare 24 h YouTube views in each Sunday review and keep the winner.
+3. **Easy comments.** The end-card bubble asks something anyone can answer in one word: "Got it right? Comment YES or NO." It replaces "Did you say X?".
+4. **Weekly compilation (Sundays).** The Sunday 16:00 slot on BOTH platforms is the week's compilation (`pipeline/compile_week.py`: 16:9, all of the week's Shorts without their end cards, intro "pause and guess", outro "tell me your score + SUBSCRIBE"). YouTube: metadata type `regularVideo`, title "Guess the Number: Week N (Can You Get All 7?)". The owner approved this re-use of our own videos; it is the one exception to "never repost".
+5. **TikTok time test (Dec 16–22).** The TikTok second slot moves from 16:00 to 19:00 CT for one week (the first slot stays at 10:00). Compare in the Dec 27 review; if neither slot reaches 100 views, cut TikTok effort to the minimum (keep cross-posting, no TikTok-specific work).
+6. **Owner checklist** (remind once a week until done): channel picture + banner, description, one "All Guess the Number" playlist, reply to comments, report the subscriber count (state/subscribers.md).
 
 ## Popularity checklist (owner request 2026-12-10): every video must aim to be as popular as #007
 Goal: every video pulls views like billion seconds (~1,000 YT views), WHATEVER the topic. Topics stay varied; never copy a topic or its math.
