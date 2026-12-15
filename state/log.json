@@ -518,7 +518,8 @@
     "youtube": "6b1f6e66bee0e9daae1fb7ac",
     "tiktok": "6b1f6e6e4e5641fbcc02364e"
    },
-   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0017-v3.mp4"
+   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0017-v3.mp4",
+   "youtube": "failed: daily posting limit (YouTube now 1/day); TikTok-only, in week-1 compilation"
   },
   {
    "id": "0018",
@@ -546,7 +547,7 @@
    "hook_type": "how-far question",
    "status": "scheduled",
    "due": "2026-12-16T10:00:00-06:00",
-   "due_youtube": "2026-12-16T11:15:00-06:00",
+   "due_youtube": "2026-12-16T17:30:00-06:00",
    "pop_score": 9,
    "qa": 34,
    "duration": 24.36,
@@ -555,6 +556,21 @@
     "tiktok": "6b20606693f8a271d93accb7"
    },
    "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0019.mp4"
+  },
+  {
+   "id": "0020",
+   "slug": "lifetime-walk",
+   "title": "How Far Will You Walk in Your Life?",
+   "status": "scheduled",
+   "hook_style": "B",
+   "pop_score": 9,
+   "due_tiktok": "2026-12-16T19:00:00-06:00",
+   "due_youtube": "2026-12-17T17:45:00-06:00",
+   "buffer_tiktok": "6b2173a1f6b535b60798e21a",
+   "buffer_youtube": "6b21748d8bfa8ca86d502b03",
+   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0020.mp4",
+   "seconds": 24.86,
+   "qa": 35
   }
  ],
  "buffer": {

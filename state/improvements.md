@@ -37,3 +37,8 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 - [x] Default end-card question: "Got it right? Comment YES or NO" (an easy one-word comment).
 - [x] TikTok time test Dec 16–22: second slot moved to 19:00 CT.
 - [x] Scheduled-run instructions updated to follow all of the above.
+
+## 2026-12-15 midday
+- [x] YouTube 1/day (platform limit); A/B episode split in DAILY.md "Slots".
+- [x] TikTok isAiGenerated false (owner request).
+- [x] End-card bubble size 72 (YES/NO fits on one line).

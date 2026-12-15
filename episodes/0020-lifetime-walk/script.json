@@ -1,0 +1,103 @@
+{
+ "id": "0020",
+ "slug": "lifetime-walk",
+ "category": "you + planet",
+ "hook_type": "how-far question",
+ "hook_style": "B",
+ "pop_score": 9,
+ "title": "How Far Will You Walk in Your Life?",
+ "tiktok_caption": "Every step you'll ever take, added up. How far is it? Comment your guess 👇 #walking #mindblown #funfacts",
+ "description": "Every step you'll ever take, added up. How far is it? About 100,000 km: nearly 3 times around the Earth.\n\nStudies of phone step-counter data put the average person at roughly 5,000 steps a day. At about 0.75 m a step, that's about 3.75 km a day, and over 80 years about 110,000 km. Earth is about 40,000 km around, so that's nearly 3 laps, and more than a quarter of the way to the Moon (384,400 km). Active people can walk twice as far.\n\nGot it right? Comment yes or no. New \"Guess the Number\" every day: subscribe so you don't miss one.\n\n#Shorts #walking #mindblown #funfacts #didyouknow\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": [
+  "how far will you walk in your life",
+  "lifetime steps",
+  "walking facts",
+  "fun facts",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "say": "Every step you'll ever take. How far is it?",
+   "visual": {
+    "type": "title",
+    "text": "How far will you *walk* in your life?"
+   },
+   "footage": [
+    "shoes walking street"
+   ]
+  },
+  {
+   "say": "Across the country? Once around Earth? Or nearly three times?",
+   "visual": {
+    "type": "options",
+    "question": "A lifetime of walking...",
+    "options": [
+     "Across the country",
+     "Once around Earth",
+     "Nearly 3 laps"
+    ]
+   },
+   "footage": [
+    "people walking city"
+   ]
+  },
+  {
+   "say": "Lock it in.",
+   "visual": {
+    "type": "countdown",
+    "seconds": 3
+   },
+   "pause_after": 0.05,
+   "footage": [
+    "hiking trail"
+   ]
+  },
+  {
+   "say": "About a hundred thousand kilometers. Nearly three times around the Earth.",
+   "reveal": true,
+   "visual": {
+    "type": "big",
+    "above": "a lifetime of steps",
+    "value": "100,000 km",
+    "below": "*nearly 3 times around Earth.*"
+   },
+   "footage": [
+    "earth globe rotating"
+   ]
+  },
+  {
+   "say": "From just five thousand steps a day, for eighty years.",
+   "visual": {
+    "type": "big",
+    "above": "the average person",
+    "value": "5,000",
+    "below": "steps a day, *for 80 years*"
+   },
+   "footage": [
+    "sunset walking"
+   ]
+  },
+  {
+   "say": "That's more than a quarter of the way to the Moon.",
+   "visual": {
+    "type": "big",
+    "above": "that's more than",
+    "value": "1/4",
+    "below": "of the way *to the Moon*"
+   },
+   "footage": [
+    "full moon"
+   ]
+  },
+  {
+   "say": "Got it right? Comment yes or no. Next up: a trillion seconds. Subscribe so you don't miss it.",
+   "visual": {
+    "type": "comment",
+    "next": "How long is a *trillion seconds?*"
+   },
+   "footage": [
+    "city street walking"
+   ]
+  }
+ ]
+}

@@ -197,3 +197,10 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Today's pair (#015 hair, #016 Santa, first with the subscribe end card): no refreshed metrics yet.
 - Improvement: ranking rule. "You/body" topics are capped at 1 in 4 and need a physical payoff; winner-style ideas ranked first; #020 walking reframed around "times around the Earth".
 - No failed posts. Subscribers (owner): 4.
+
+### Previous video critique · #019 NFL distance (written before #020)
+- Weakest: (1) no players in the opener (stock gap); (2) the "11 minutes of action" line played over a couch clip that didn't match; (3) the end-card bubble text "Comment YES or NO" wrapped badly at size 88.
+- Keep: honest range for disputed numbers; outlined numbers; footage crossfades.
+- Fixes for #020: (1) previewed 3 opener alternatives and rejected an empty beach for "walking feet"; the opener is now a close-up of shoes on a street, so it reads as "steps" at once; (2) shorter title card text (one idea, not 4 lines); (3) PIPELINE end-card bubble default size 72 so YES/NO fits on one line; shorter end line ("Next up: a trillion seconds").
+- QA #020: 35/35 (opener now shows shoes walking; clean end card). 24.9 s.
+- Note: #017's YouTube post failed ("daily posting limit"): YouTube now allows 1 post per 24 h. Moved to 1 YouTube a day at 17:45 CT; TikTok stays 2 a day. #019 YT moved to Dec 16 17:30. TikTok AI label turned off (owner request).

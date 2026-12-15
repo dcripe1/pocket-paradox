@@ -263,7 +263,7 @@ def v_comment(p, stage):
     bx0, by0, bx1, by1 = 110, 520 - (40 if up else 0), W - 110, 900 - (120 if up else 0)
     d.rounded_rectangle((bx0, by0, bx1, by1), 60, fill=(255, 255, 255, 235))
     d.polygon([(W / 2 - 60, by1 - 2), (W / 2 + 40, by1 - 2), (W / 2 - 90, by1 + 110)], fill=(255, 255, 255, 235))
-    text_block(d, p.get("text", "Got it right? Comment *YES* or *NO*" if up else "What did you guess?"), (by0 + by1) / 2 - 10, size=p.get("size", 88), color=(20, 20, 40), max_w=760, accent=(200, 40, 70))
+    text_block(d, p.get("text", "Got it right? Comment *YES* or *NO*" if up else "What did you guess?"), (by0 + by1) / 2 - 10, size=p.get("size", 72 if up else 88), color=(20, 20, 40), max_w=760, accent=(200, 40, 70))
     opts = [] if up else p.get("options", [])  # end card stays simple: question, next up, subscribe
     if opts:
         n = len(opts)

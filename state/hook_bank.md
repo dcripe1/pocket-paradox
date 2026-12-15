@@ -14,3 +14,4 @@ Alternative hooks not used, kept for future tests. Format: episode, then hook.
 - #017 losers: "A billion dollars, in ones. Would it fit in your room?" / "If you stacked a billion dollars, where would it end?"
 - #018 losers: "You've built one. But how heavy was it?" / "Could you lift a snowman?"
 - #019 losers: "NFL players are athletes. So how far do they actually run?" / "Guess how many miles in one NFL game."
+- #020 losers: "How many times around the Earth will your feet carry you?" / "Guess how far you'll walk before you're 80."
