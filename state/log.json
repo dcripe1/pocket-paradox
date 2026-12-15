@@ -341,10 +341,10 @@
    "youtube": "https://www.youtube.com/shorts/3hVEC2kOZ2A",
    "metrics": {
     "youtube": {
-     "reactions": 7,
+     "reactions": 8,
      "comments": 0,
      "engagementRate": 1.27,
-     "views": 551
+     "views": 578
     },
     "tiktok": {
      "reactions": 0,
@@ -357,7 +357,7 @@
      "averageTimeWatched": 5.57
     }
    },
-   "metrics_updated": "2026-12-14"
+   "metrics_updated": "2026-12-15"
   },
   {
    "id": "0012",
@@ -374,23 +374,23 @@
    "due_youtube": "2026-12-12T16:15:00-06:00",
    "metrics": {
     "youtube": {
-     "reactions": 5,
+     "reactions": 7,
      "comments": 0,
      "engagementRate": 1.17,
-     "views": 429
+     "views": 580
     },
     "tiktok": {
      "reactions": 1,
      "comments": 0,
      "engagementRate": 0.86,
-     "views": 116,
+     "views": 117,
      "shares": 0,
      "reach": 47,
      "totalTimeWatched": 9.57,
-     "averageTimeWatched": 4.59
+     "averageTimeWatched": 4.55
     }
    },
-   "metrics_updated": "2026-12-14"
+   "metrics_updated": "2026-12-15"
   },
   {
    "id": "0013",
@@ -409,23 +409,23 @@
    "tiktok": "https://tiktok.com/@pocketparadoxx/video/7718819910486412558",
    "metrics": {
     "youtube": {
-     "reactions": 0,
+     "reactions": 2,
      "comments": 0,
      "engagementRate": 0,
-     "views": 0
+     "views": 262
     },
     "tiktok": {
      "reactions": 0,
      "comments": 0,
      "engagementRate": 0,
-     "views": 81,
+     "views": 83,
      "shares": 0,
      "reach": 0,
      "totalTimeWatched": 4.07,
-     "averageTimeWatched": 2.84
+     "averageTimeWatched": 3.03
     }
    },
-   "metrics_updated": "2026-12-14"
+   "metrics_updated": "2026-12-15"
   },
   {
    "id": "0014",
@@ -442,23 +442,23 @@
    "qa": 35,
    "metrics": {
     "youtube": {
-     "reactions": 0,
+     "reactions": 6,
      "comments": 0,
      "engagementRate": 0,
-     "views": 0
+     "views": 563
     },
     "tiktok": {
      "reactions": 0,
      "comments": 0,
      "engagementRate": 0,
-     "views": 3,
+     "views": 113,
      "shares": 0,
      "reach": 0,
      "totalTimeWatched": 0.08,
-     "averageTimeWatched": 1.77
+     "averageTimeWatched": 6.21
     }
    },
-   "metrics_updated": "2026-12-14"
+   "metrics_updated": "2026-12-15"
   },
   {
    "id": "0015",
@@ -475,7 +475,14 @@
    "qa": 35,
    "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0015-v3.mp4",
    "youtube": "https://www.youtube.com/shorts/I7ClpmKaVTA",
-   "tiktok": "https://tiktok.com/@pocketparadoxx/video/7719191159872048397"
+   "tiktok": "https://tiktok.com/@pocketparadoxx/video/7719191159872048397",
+   "metrics": {
+    "tiktok": {
+     "views": 96,
+     "averageTimeWatched": 3.5
+    }
+   },
+   "metrics_updated": "2026-12-15"
   },
   {
    "id": "0016",
@@ -483,7 +490,7 @@
    "title": "How Fast Would Santa Have to Go?",
    "category": "holiday",
    "hook_type": "how-fast question",
-   "status": "scheduled",
+   "status": "published",
    "due": "2026-12-14T16:00:00-06:00",
    "due_youtube": "2026-12-14T16:45:00-06:00",
    "pop_score": 10,

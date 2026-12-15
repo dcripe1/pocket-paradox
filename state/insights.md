@@ -1,3 +1,8 @@
+## 2026-12-14 EOD
+- Physical objects keep winning on YouTube: gold 563 views by about 8 h (with Earths in the Sun 580 and ants 578, now the top 4 after billion seconds). The "you/body" topic heart got only 262; on TikTok, heart (3.0 s) and hair (3.5 s) have the lowest average watch times.
+- Rule: "you" topics only when the payoff is a physical picture (e.g. walking → "4 times around the Earth"), and at most 1 in 4 episodes.
+- Hair and Santa (first with the end card): Buffer metrics not refreshed yet; judge at the next run.
+
 ## 2026-12-13 EOD
 - Buffer's YouTube numbers for today's two (#013 heart, #014 gold) still read 0. Buffer refreshes metrics about daily, so judge them at the 12:37 PM run. #012 and #011 have not moved since yesterday either (stale, not stalled).
 - TikTok: heart got 81 views but only 2.8 s average watch (lowest yet; its opener was the dim grey clip). Gold got 3 views at about 2 h. The countdown-footage and crossfade fixes (#016/#017) target exactly this.

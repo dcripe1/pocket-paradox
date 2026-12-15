@@ -17,7 +17,7 @@
 
 - [x used #015] How much hair does your head grow in a lifetime? (~1,200 km combined; 35 m a day)
 
-## Winner-style (physical thing or time span + huge number; check numbers in Python)
+## Winner-style (rank these ABOVE "you/body" topics; data 2026-12-14: gold 563 vs heart 262) (physical thing or time span + huge number; check numbers in Python)
 - How long is a trillion seconds? (about 31,700 years: before the pyramids, before farming)
 - How many soda cans would fill an Olympic pool? (2.5 million L ÷ 0.355 L ≈ 7 million cans)
 - How long would it take to count to a million? (1 a second nonstop ≈ 11.6 days; realistically weeks)

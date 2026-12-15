@@ -191,3 +191,9 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - QA #019: 34/35 (hook 4: no players in the opener; Pixabay has no NFL game footage). Same as #018, no category lower. 24.4 s.
 - Fact sources: receiver distance estimates 1.25–2.7 mi/game (secondary sources and tracking analyses disagree); soccer about 7 mi (SI); about 11 min of live action (WSJ analysis, widely cited).
 - Note: worker restarts delayed scheduling to 21:32Z; the queue cushion covered it.
+
+## 2026-12-14 · End of day (age 7)
+- Yesterday's pair, now measurable: #014 gold 563 YouTube views in about 8 h vs #013 heart 262 in 14 h. The physical object clearly wins. TikTok: gold 113 (6.2 s avg watch) vs heart 83 (3.0 s).
+- Today's pair (#015 hair, #016 Santa, first with the subscribe end card): no refreshed metrics yet.
+- Improvement: ranking rule. "You/body" topics are capped at 1 in 4 and need a physical payoff; winner-style ideas ranked first; #020 walking reframed around "times around the Earth".
+- No failed posts. Subscribers (owner): 4.
