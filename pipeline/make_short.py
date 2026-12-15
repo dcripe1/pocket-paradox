@@ -548,6 +548,17 @@ def build(script_path):
     out_dir = script_path.parent
     ep_num = int(ep["id"])
 
+    # Answer-position rule (owner, 2026-12-15: "the answer is always C, the biggest number"):
+    # the correct option rotates A/B/C by episode id, and from #020 on it must be marked with "correct".
+    if ep_num >= 20:
+        want = {0: 1, 1: 2, 2: 0}[ep_num % 3]          # #020 A, #021 B, #022 C, #023 A, ...
+        for sc in ep["scenes"]:
+            v = sc["visual"]
+            if v["type"] == "options" and len(v["options"]) == 3:
+                if v.get("correct") != want:
+                    sys.exit(f"ANSWER RULE: #{ep_num:03d} needs the correct answer at {'ABC'[want]} "
+                             f"(options[{want}]); set visual.correct and reorder or add a decoy (CHANNEL.md).")
+
     # 1) narration + timeline
     voice = []          # list of float32 arrays @SR
     cursor = 0.15       # small lead-in

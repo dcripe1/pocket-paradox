@@ -27,15 +27,16 @@
    ]
   },
   {
-   "say": "Across the country? Once around Earth? Or nearly three times?",
+   "say": "Nearly three times around the Earth? Ten times? Or to the Moon and back?",
    "visual": {
     "type": "options",
     "question": "A lifetime of walking...",
     "options": [
-     "Across the country",
-     "Once around Earth",
-     "Nearly 3 laps"
-    ]
+     "Nearly 3 laps of Earth",
+     "About 10 laps",
+     "To the Moon and back"
+    ],
+    "correct": 0
    },
    "footage": [
     "people walking city"

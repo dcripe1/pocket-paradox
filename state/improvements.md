@@ -42,3 +42,4 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 - [x] YouTube 1/day (platform limit); A/B episode split in DAILY.md "Slots".
 - [x] TikTok isAiGenerated false (owner request).
 - [x] End-card bubble size 72 (YES/NO fits on one line).
+- [x] Answer-position rule (owner): correct option rotates A/B/C by id, enforced in make_short.py; bigger decoys. #020 (answer A) and #021 (answer B) re-rendered as v2 and swapped into all 4 queued posts.

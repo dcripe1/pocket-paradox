@@ -27,15 +27,16 @@
    ]
   },
   {
-   "say": "A hundred years? Three thousand? Or thirty thousand years?",
+   "say": "Three thousand years? Thirty thousand? Or three million years?",
    "visual": {
     "type": "options",
     "question": "A trillion seconds is...",
     "options": [
-     "About 100 years",
      "About 3,000 years",
-     "About 30,000 years"
-    ]
+     "About 30,000 years",
+     "About 3 million years"
+    ],
+    "correct": 1
    },
    "footage": [
     "hourglass sand"

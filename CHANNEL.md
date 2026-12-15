@@ -124,3 +124,8 @@ Before picking an idea, score it 0–2 on each, and only make ideas scoring 8+ o
 4. **Title pull:** ≤ 7 words, a big familiar word, answer NOT in the title.
 5. **Short + loop:** fits in 20–25 s with the last line flowing back into the first.
 Log the score next to the idea in state/log.json ("pop_score"). After 3 days, compare pop_score with real views and adjust the checklist.
+
+## Answer-position rule (owner, 2026-12-15: "the answer is almost always C, the biggest number; that defeats the purpose")
+- The correct option ROTATES by episode id: id % 3 == 2 → A, == 0 → B, == 1 → C (#020 A, #021 B, #022 C, #023 A, ...). The options visual must carry `"correct": <index>`; make_short.py refuses to render if it doesn't match.
+- The true answer must NOT be the biggest option most of the time. Use at least one decoy that is bigger than the truth (e.g. "to the Moon and back", "3 million years"), and on A days the truth is the smallest option (the "it's less than you think" twist, like the NFL episode).
+- Decoys must be plausible and still in order of size, so the guess is a real choice. Never mark the answer before the reveal (`correct`, not `answer`, which highlights it).
