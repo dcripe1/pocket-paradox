@@ -102,6 +102,12 @@ def v_text(p, stage):
 
 def v_big(p, stage):
     img, d = layer()
+    if p.get("answer_letter"):  # reveal chip: guessers can check A/B/C at a glance (answer rotates, #022 rule)
+        txt = f"ANSWER  {p['answer_letter']}"
+        f = font(48, "ExtraBold")
+        w = d.textlength(txt, font=f)
+        d.rounded_rectangle((W / 2 - w / 2 - 34, 430, W / 2 + w / 2 + 34, 505), 38, fill=ACCENT)
+        centered(d, (W / 2, 446), txt, f, (20, 20, 40))
     if p.get("above"):
         centered(d, (W / 2, 560), p["above"].upper(), font(50, "Bold"), (225, 225, 240), stroke=4)  # dark outline: readable over bright footage (#017 sun flare)
     # auto-fit: value never wider than 860 px, so it can't touch the edges or hide the footage subject
@@ -558,6 +564,13 @@ def build(script_path):
                 if v.get("correct") != want:
                     sys.exit(f"ANSWER RULE: #{ep_num:03d} needs the correct answer at {'ABC'[want]} "
                              f"(options[{want}]); set visual.correct and reorder or add a decoy (CHANNEL.md).")
+
+    # put the answer letter on the reveal scene
+    corr = next((sc["visual"].get("correct") for sc in ep["scenes"] if sc["visual"]["type"] == "options"), None)
+    if corr is not None:
+        for sc in ep["scenes"]:
+            if sc.get("reveal") and sc["visual"]["type"] == "big":
+                sc["visual"].setdefault("answer_letter", "ABC"[corr])
 
     # 1) narration + timeline
     voice = []          # list of float32 arrays @SR
