@@ -17,6 +17,13 @@
 
 - [x used #015] How much hair does your head grow in a lifetime? (~1,200 km combined; 35 m a day)
 
+## SEASONAL / TREND bank for the TikTok-only "B" episode (until Dec 25; Santa got 5× normal TikTok views)
+- If you stacked every real Christmas tree Americans buy in a year, how high would it reach? (~25–30 million trees × ~2 m ≈ 54,000 km: past the satellites, and 1.3× around the Earth laid flat; check sources, use a range)
+- How many cookies would Santa eat in one night? (one per home with kids... use a range; ~calories → years of eating)
+- How long would it take to wrap one present for everyone on Earth? (8 billion × ~2 min, one person nonstop ≈ 30,000 years; or all elves)
+- How many Christmas lights to wrap around the Earth? (40,075 km ÷ ~10 cm per bulb ≈ 400 million bulbs)
+- How heavy is Santa's sleigh with one toy for every kid? (~2 billion kids? check; × 1 kg each ≈ 2 million tonnes: about 20 aircraft carriers)
+
 ## BROAD & UNIQUE bank (owner 2026-12-15: "make questions more unique and broad, these are lame") — rank these FIRST
 Bar: a question anyone would ask out loud, with an answer they'd repeat at dinner. No "how many X fill Y" or "in your life" two episodes running; vary the format (how much / how long would it take / which is bigger / how many right now).
 - How much does a cloud weigh? (1 km³ cumulus × ~0.5 g/m³ water ≈ 500 tonnes, about 100 elephants, floating over your head)

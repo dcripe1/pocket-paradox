@@ -210,3 +210,10 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Keep: shoes-walking opener (reads as "steps" at once); compact YES/NO bubble.
 - Fixes for #021: (1) winner-style time-span topic with a physical payoff (Ice Age, glacier footage); (2) RULE: reject footage that shows a blank or generic object for a number line (rejected a blank notebook "calendar"; used birthday gifts for "32 years"); (3) PIPELINE preview script saved (scratchpad prev.py: 2 frames per clip, avoids used ids) and used for all 7 queries before rendering; rejected a blurry clock.
 - QA #021: 35/35. 25.5 s. YouTube moved to mornings (owner: 5 PM too late): #019 Thu 10:00, #020 Fri 10:10, #021 Sat 10:25 CT; Dec 16 has no YouTube post (gap day needed to move from evening to morning under the 1-per-24 h cap).
+
+## 2026-12-15 · End of day (age 8)
+- Breakout: #016 Santa on TikTok 629 views, 27 likes, 7.3 s avg watch (about 5× our TikTok average of about 100, the best watch time yet). YouTube Santa 249 in about 9 h; hair 358 in 15 h. Gold (592), Earths (590) and ants (585) YouTube are flat now (long tail ended).
+- Today: #017 billion stack TikTok 80 views in 4 h, 4.1 s avg; its YouTube post failed (new 1-per-day limit). #018 snowman posted on both (no metrics yet).
+- Reading: on TikTok, timely/seasonal topics break out; evergreen number topics sit at about 100. On YouTube the evergreen "physical" topics do steadily (about 590).
+- Improvement: the daily TikTok-only "B" episode is now a SEASONAL/TREND topic until Dec 25 (TikTok rewards it, and it costs no YouTube slot); the YouTube "A" episode stays broad and evergreen. Rule in CHANNEL.md; holiday ideas added to ideas.md.
+- Owner today: phone-verified YouTube; asked for morning YouTube posts, rotating answer letters, broader topics, no TikTok AI label (all done). Still to do: refresh the YouTube connection in Buffer.

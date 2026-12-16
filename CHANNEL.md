@@ -133,3 +133,6 @@ Log the score next to the idea in state/log.json ("pop_score"). After 3 days, co
 ## Topic bar (owner, 2026-12-15: "make questions more unique and broad, these are lame")
 - Pick from the BROAD & UNIQUE bank in ideas.md first. Must pass: (1) anyone would ask it out loud; (2) the answer is surprising enough to repeat at dinner; (3) it's not niche (no single sport, holiday or body stat twice in a week).
 - Vary the question FORMAT: never two "how many X fill/stack Y" or "in your life" episodes in a row; rotate how much / how long would it take / which is bigger / how many right now.
+
+## Seasonal split (EOD 2026-12-15 data: Santa = 629 TikTok views vs ~100 typical)
+- Until Dec 25, the daily TikTok-only "B" episode is a seasonal/trend topic from the SEASONAL / TREND bank (ideas.md); the YouTube "A" episode stays broad and evergreen. B episodes still follow the topic bar and answer rule, and tease next_up.md.
