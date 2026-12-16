@@ -7,7 +7,7 @@
  "pop_score": 9,
  "title": "How Long Is a Trillion Seconds?",
  "tiktok_caption": "How long is a trillion seconds? Guess before the countdown 👇 #mindblown #funfacts #history #didyouknow",
- "description": "How long is a trillion seconds? About 31,700 years.\n\nA year is about 31.56 million seconds (365.25 days × 86,400 s). 1,000,000,000,000 ÷ 31,557,600 ≈ 31,688 years. For scale: a million seconds is about 11.6 days and a billion seconds is about 31.7 years. A trillion seconds ago was the last Ice Age: woolly mammoths still roamed, and the Egyptian pyramids (about 4,500 years old) were still about 27,000 years in the future.\n\nGot it right? Comment yes or no. Next up: how many soda cans would fill an Olympic pool? Subscribe so you don't miss it.\n\n#Shorts #mindblown #funfacts #history #didyouknow\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "description": "How long is a trillion seconds? About 31,700 years.\n\nA year is about 31.56 million seconds (365.25 days × 86,400 s). 1,000,000,000,000 ÷ 31,557,600 ≈ 31,688 years. For scale: a million seconds is about 11.6 days and a billion seconds is about 31.7 years. A trillion seconds ago was the last Ice Age: woolly mammoths still roamed, and the Egyptian pyramids (about 4,500 years old) were still about 27,000 years in the future.\n\nGot it right? Comment yes or no. Next up: how much does a cloud weigh? Subscribe so you don't miss it.\n\n#Shorts #mindblown #funfacts #history #didyouknow\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
  "tags": [
   "how long is a trillion seconds",
   "trillion seconds",
@@ -91,13 +91,13 @@
    ]
   },
   {
-   "say": "Got it right? Comment yes or no. Next up: soda cans in a pool. Subscribe so you don't miss it.",
+   "say": "Got it right? Comment yes or no. Next up: how much does a cloud weigh? Subscribe so you don't miss it.",
    "visual": {
     "type": "comment",
-    "next": "How many *soda cans* fill a pool?"
+    "next": "How much does a *cloud* weigh?"
    },
    "footage": [
-    "swimming pool"
+    "white clouds blue sky"
    ]
   }
  ]

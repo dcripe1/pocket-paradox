@@ -129,3 +129,7 @@ Log the score next to the idea in state/log.json ("pop_score"). After 3 days, co
 - The correct option ROTATES by episode id: id % 3 == 2 → A, == 0 → B, == 1 → C (#020 A, #021 B, #022 C, #023 A, ...). The options visual must carry `"correct": <index>`; make_short.py refuses to render if it doesn't match.
 - The true answer must NOT be the biggest option most of the time. Use at least one decoy that is bigger than the truth (e.g. "to the Moon and back", "3 million years"), and on A days the truth is the smallest option (the "it's less than you think" twist, like the NFL episode).
 - Decoys must be plausible and still in order of size, so the guess is a real choice. Never mark the answer before the reveal (`correct`, not `answer`, which highlights it).
+
+## Topic bar (owner, 2026-12-15: "make questions more unique and broad, these are lame")
+- Pick from the BROAD & UNIQUE bank in ideas.md first. Must pass: (1) anyone would ask it out loud; (2) the answer is surprising enough to repeat at dinner; (3) it's not niche (no single sport, holiday or body stat twice in a week).
+- Vary the question FORMAT: never two "how many X fill/stack Y" or "in your life" episodes in a row; rotate how much / how long would it take / which is bigger / how many right now.

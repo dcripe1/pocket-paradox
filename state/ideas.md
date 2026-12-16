@@ -17,6 +17,23 @@
 
 - [x used #015] How much hair does your head grow in a lifetime? (~1,200 km combined; 35 m a day)
 
+## BROAD & UNIQUE bank (owner 2026-12-15: "make questions more unique and broad, these are lame") — rank these FIRST
+Bar: a question anyone would ask out loud, with an answer they'd repeat at dinner. No "how many X fill Y" or "in your life" two episodes running; vary the format (how much / how long would it take / which is bigger / how many right now).
+- How much does a cloud weigh? (1 km³ cumulus × ~0.5 g/m³ water ≈ 500 tonnes, about 100 elephants, floating over your head)
+- If you jumped into a tunnel through the Earth, how long until you pop out the other side? (~42 minutes, gravity-train result)
+- Which is more: trees on Earth or stars in the Milky Way? (~3 trillion trees vs 100–400 billion stars: trees win, Nature 2015)
+- How many people are up in the sky on planes right now? (roughly 500,000–1 million at busy times; use a range)
+- How many people have EVER lived? (~117 billion, Population Reference Bureau; today's 8 billion ≈ 7%)
+- How long would it take to drive to the Sun at highway speed? (100 km/h → ~170 years)
+- How long would it take to walk to the Moon? (5 km/h nonstop → ~8.8 years)
+- How hot is a lightning bolt? (~30,000 K, about 5× the Sun's surface)
+- How deep is the deepest hole ever dug? (Kola Superdeep Borehole, 12.2 km, about 23 cm wide)
+- How many babies are born every minute? (~250; ~132 million a year)
+- How fast are you spinning right now, sitting still? (up to ~1,670 km/h at the equator; ~1,100 km/h in the US)
+- How old is the oldest living tree? (Great Basin bristlecone "Methuselah", ~4,850 years: older than the pyramids)
+- How many lightning strikes hit Earth every second? (~40–50, NASA)
+- How much of the ocean floor is mapped in detail? (about 25%, Seabed 2030; less detail than the Moon's surface)
+
 ## Winner-style (rank these ABOVE "you/body" topics; data 2026-12-14: gold 563 vs heart 262) (physical thing or time span + huge number; check numbers in Python)
 - How many soda cans would fill an Olympic pool? (2.5 million L ÷ 0.355 L ≈ 7 million cans)
 - How long would it take to count to a million? (1 a second nonstop ≈ 11.6 days; realistically weeks)

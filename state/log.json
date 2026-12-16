@@ -586,10 +586,11 @@
    "due_youtube": "2026-12-19T10:25:00-06:00",
    "buffer_tiktok": "6b21c473cb7ccd93779c4799",
    "buffer_youtube": "6b21c47ecb7ccd93779c47c9",
-   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0021-v2.mp4",
+   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0021-v3.mp4",
    "seconds": 25.47,
    "qa": 35,
-   "answer_pos": "B"
+   "answer_pos": "B",
+   "next": "cloud weight"
   }
  ],
  "buffer": {
