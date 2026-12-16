@@ -104,10 +104,10 @@ def v_big(p, stage):
     img, d = layer()
     if p.get("answer_letter"):  # reveal chip: guessers can check A/B/C at a glance (answer rotates, #022 rule)
         txt = f"ANSWER  {p['answer_letter']}"
-        f = font(48, "ExtraBold")
+        f = font(62, "ExtraBold")
         w = d.textlength(txt, font=f)
-        d.rounded_rectangle((W / 2 - w / 2 - 34, 430, W / 2 + w / 2 + 34, 505), 38, fill=ACCENT)
-        centered(d, (W / 2, 446), txt, f, (20, 20, 40))
+        d.rounded_rectangle((W / 2 - w / 2 - 40, 410, W / 2 + w / 2 + 40, 505), 46, fill=ACCENT)
+        centered(d, (W / 2, 422), txt, f, (20, 20, 40))
     if p.get("above"):
         centered(d, (W / 2, 560), p["above"].upper(), font(50, "Bold"), (225, 225, 240), stroke=4)  # dark outline: readable over bright footage (#017 sun flare)
     # auto-fit: value never wider than 860 px, so it can't touch the edges or hide the footage subject

@@ -217,3 +217,9 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Reading: on TikTok, timely/seasonal topics break out; evergreen number topics sit at about 100. On YouTube the evergreen "physical" topics do steadily (about 590).
 - Improvement: the daily TikTok-only "B" episode is now a SEASONAL/TREND topic until Dec 25 (TikTok rewards it, and it costs no YouTube slot); the YouTube "A" episode stays broad and evergreen. Rule in CHANNEL.md; holiday ideas added to ideas.md.
 - Owner today: phone-verified YouTube; asked for morning YouTube posts, rotating answer letters, broader topics, no TikTok AI label (all done). Still to do: refresh the YouTube connection in Buffer.
+
+### Previous video critique · #021 trillion seconds (written before #022)
+- Weakest: (1) 25.6 s, over target; (2) the "32 years" clip (birthday gifts) only loosely matched; (3) the reveal didn't show WHICH letter was right, so with the new rotating answers a viewer has to match it up in their head.
+- Keep: Ice Age twist as the last fact; rotating answer position.
+- Fixes for #022: (1) PIPELINE: "ANSWER C" gold chip on the reveal (auto from `correct`); (2) every line trimmed to one beat: 27.0 s first render → 23.7 s; (3) every clip literal: clouds for clouds, an elephant herd for "100 elephants", a storm with a funnel for "storm cloud". Pixabay rate-limited the first try (429); retried 30 min later.
+- QA #022: 35/35. 23.7 s. Topic from the new BROAD & UNIQUE bank; the next one switches format ("which is more").

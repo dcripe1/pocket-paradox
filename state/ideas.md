@@ -26,9 +26,7 @@
 
 ## BROAD & UNIQUE bank (owner 2026-12-15: "make questions more unique and broad, these are lame") — rank these FIRST
 Bar: a question anyone would ask out loud, with an answer they'd repeat at dinner. No "how many X fill Y" or "in your life" two episodes running; vary the format (how much / how long would it take / which is bigger / how many right now).
-- How much does a cloud weigh? (1 km³ cumulus × ~0.5 g/m³ water ≈ 500 tonnes, about 100 elephants, floating over your head)
 - If you jumped into a tunnel through the Earth, how long until you pop out the other side? (~42 minutes, gravity-train result)
-- Which is more: trees on Earth or stars in the Milky Way? (~3 trillion trees vs 100–400 billion stars: trees win, Nature 2015)
 - How many people are up in the sky on planes right now? (roughly 500,000–1 million at busy times; use a range)
 - How many people have EVER lived? (~117 billion, Population Reference Bureau; today's 8 billion ≈ 7%)
 - How long would it take to drive to the Sun at highway speed? (100 km/h → ~170 years)
@@ -90,3 +88,5 @@ The daily run picks from here or invents something better, then deletes the line
 - [everyday math] Is 0.999... equal to 1? (yes)
 
 - [x used #021] How long is a trillion seconds?
+- [x used #022] How much does a cloud weigh?
+- [x promised #023] Trees on Earth vs stars in the Milky Way

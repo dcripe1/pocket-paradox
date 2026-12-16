@@ -1,16 +1,104 @@
 {
- "id": "0022", "slug": "cloud-weight", "category": "nature + sky", "hook_type": "how-much question", "hook_style": "B", "pop_score": 9,
+ "id": "0022",
+ "slug": "cloud-weight",
+ "category": "nature + sky",
+ "hook_type": "how-much question",
+ "hook_style": "B",
+ "pop_score": 9,
  "title": "How Much Does a Cloud Weigh?",
  "tiktok_caption": "That fluffy cloud over your head... how much does it weigh? Guess before the countdown 👇 #clouds #mindblown #funfacts #didyouknow",
  "description": "That fluffy cloud drifting over your head. How much does it weigh? About 500 tonnes: as heavy as 100 elephants.\n\nA typical fair-weather cumulus cloud fills about 1 cubic kilometer, and holds roughly 0.5 grams of liquid water per cubic meter (USGS and NCAR estimates). 1,000,000,000 m³ × 0.5 g ≈ 500 tonnes. It floats because the water is split into trillions of tiny droplets spread through air that weighs far more, held up by rising warm air. A big thunderstorm cloud can hold about a million tonnes of water. Numbers vary a lot from cloud to cloud.\n\nGot it right? Comment yes or no. Next up: are there more trees on Earth or stars in our galaxy? Subscribe so you don't miss it.\n\n#Shorts #clouds #mindblown #funfacts #didyouknow\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
- "tags": ["how much does a cloud weigh", "cloud weight", "weather facts", "fun facts", "shorts"],
+ "tags": [
+  "how much does a cloud weigh",
+  "cloud weight",
+  "weather facts",
+  "fun facts",
+  "shorts"
+ ],
  "scenes": [
-  {"say": "That fluffy cloud over your head. How much does it weigh?", "visual": {"type": "title", "text": "How much does a *cloud* weigh?"}, "footage": ["white clouds time lapse"]},
-  {"say": "As much as a cat? A car? Or a hundred elephants?", "visual": {"type": "options", "question": "One fluffy cloud weighs...", "options": ["A cat (5 kg)", "A car (1 tonne)", "100 elephants"], "correct": 2}, "footage": ["cumulus clouds"]},
-  {"say": "Lock it in.", "visual": {"type": "countdown", "seconds": 3}, "pause_after": 0.05, "footage": ["clouds blue sky"]},
-  {"say": "About five hundred tonnes. As heavy as a hundred elephants.", "reveal": true, "visual": {"type": "big", "above": "one fluffy cloud", "value": "500 tonnes", "below": "*as heavy as 100 elephants*"}, "footage": ["elephants walking"]},
-  {"say": "It floats because the water is split into trillions of tiny droplets.", "visual": {"type": "big", "above": "it floats as", "value": "tiny drops", "below": "spread through *a cubic kilometer of air*"}, "footage": ["fog mist"]},
-  {"say": "And one big storm cloud? About a million tonnes.", "visual": {"type": "big", "above": "one storm cloud", "value": "1,000,000 t", "below": "*heavier than 10 aircraft carriers*"}, "footage": ["storm clouds lightning"]},
-  {"say": "Got it right? Comment yes or no. Next up: trees on Earth, or stars in our galaxy? Subscribe so you don't miss it.", "visual": {"type": "comment", "next": "More *trees* on Earth or *stars* in our galaxy?"}, "footage": ["forest aerial"]}
+  {
+   "say": "That fluffy cloud over your head. How much does it weigh?",
+   "visual": {
+    "type": "title",
+    "text": "How much does a *cloud* weigh?"
+   },
+   "footage": [
+    "white clouds time lapse"
+   ]
+  },
+  {
+   "say": "A cat? A car? Or a hundred elephants?",
+   "visual": {
+    "type": "options",
+    "question": "One fluffy cloud weighs...",
+    "options": [
+     "A cat (5 kg)",
+     "A car (1 tonne)",
+     "100 elephants"
+    ],
+    "correct": 2
+   },
+   "footage": [
+    "cumulus clouds"
+   ]
+  },
+  {
+   "say": "Lock it in.",
+   "visual": {
+    "type": "countdown",
+    "seconds": 3
+   },
+   "pause_after": 0.05,
+   "footage": [
+    "clouds blue sky"
+   ]
+  },
+  {
+   "say": "About five hundred tonnes. As heavy as a hundred elephants.",
+   "reveal": true,
+   "visual": {
+    "type": "big",
+    "above": "one fluffy cloud",
+    "value": "500 tonnes",
+    "below": "*as heavy as 100 elephants*"
+   },
+   "footage": [
+    "elephants walking"
+   ]
+  },
+  {
+   "say": "It floats as trillions of tiny droplets.",
+   "visual": {
+    "type": "big",
+    "above": "it floats as",
+    "value": "tiny drops",
+    "below": "spread through *a cubic kilometer of air*"
+   },
+   "footage": [
+    "fog mist"
+   ]
+  },
+  {
+   "say": "A storm cloud? About a million tonnes.",
+   "visual": {
+    "type": "big",
+    "above": "one storm cloud",
+    "value": "1,000,000 t",
+    "below": "*heavier than 10 aircraft carriers*"
+   },
+   "footage": [
+    "thunderstorm clouds"
+   ]
+  },
+  {
+   "say": "Got it right? Comment yes or no. Next up: trees versus stars. Subscribe so you don't miss it.",
+   "visual": {
+    "type": "comment",
+    "next": "*Trees* on Earth or *stars* in our galaxy?"
+   },
+   "footage": [
+    "forest aerial"
+   ]
+  }
  ]
 }

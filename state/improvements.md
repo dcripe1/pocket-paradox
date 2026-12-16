@@ -45,3 +45,4 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 - [x] Answer-position rule (owner): correct option rotates A/B/C by id, enforced in make_short.py; bigger decoys. #020 (answer A) and #021 (answer B) re-rendered as v2 and swapped into all 4 queued posts.
 - [x] Topic bar + BROAD & UNIQUE bank (owner: questions were lame). #021 v3 now teases 'How much does a cloud weigh?' instead of soda cans; end card over clouds.
 - [x] EOD 12-15: seasonal split (TikTok B = holiday/trend until Dec 25) + seasonal idea bank.
+- [x] ANSWER-letter chip on reveals (make_short.py). Pixabay 429 → wait and retry (send_later 30 min) instead of failing the run.

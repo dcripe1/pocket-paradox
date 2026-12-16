@@ -591,6 +591,22 @@
    "qa": 35,
    "answer_pos": "B",
    "next": "cloud weight"
+  },
+  {
+   "id": "0022",
+   "slug": "cloud-weight",
+   "title": "How Much Does a Cloud Weigh?",
+   "status": "scheduled",
+   "hook_style": "B",
+   "answer_pos": "C",
+   "pop_score": 9,
+   "due_tiktok": "2026-12-17T19:00:00-06:00",
+   "due_youtube": "2026-12-21T10:55:00-06:00",
+   "buffer_tiktok": "6b22e52673b7df8d089491a5",
+   "buffer_youtube": "6b22e52f73b7df8d089496fb",
+   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0022.mp4",
+   "seconds": 23.68,
+   "qa": 35
   }
  ],
  "buffer": {
