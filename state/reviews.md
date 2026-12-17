@@ -230,3 +230,10 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Reading: snowman lost both platforms, and its opener was the stock-gap shot (small Christmas-village snowmen, hook QA 4/5). NFL's honest "less than you think" answer held viewers longer.
 - Improvement: RULE "no weak opener": if Pixabay has no clear, close shot of the exact subject for the first 1.5 s, change the topic instead of shipping a 4/5 hook (CHANNEL.md).
 - RESOLVED (owner: "I posted a video of my cat"): two posts appeared on the channels that the pipeline did not make (Buffer shows them "via network", posted straight on the platform): (1) YouTube Short p_SFruBQO5A at 22:28 CT; (2) a TikTok photo post asking for donations (GoFundMe link) for a cat's eye surgery at 22:35 CT on @pocketparadoxx. If the owner didn't post these, the accounts may be compromised. Also: a manual YouTube upload may count toward the 1-per-24 h limit, so #019's YouTube post (Thu 10:00 CT) could fail; the next run checks and reposts it if so.
+
+### Previous video critique · #022 cloud weight (written before #023)
+- Weakest: (1) the "tiny drops" scene had a flat grey fog clip (low energy); (2) the end-card next-up text wrapped to 2 lines; (3) the storm clip was a tornado, close but not literally a storm cloud.
+- Keep: ANSWER chip; 23.7 s pace; literal clip matching.
+- Fixes for #023: (1) new FORMAT "which is more" (topic bar: rotate formats); (2) shorter next-up text ("Fall through the Earth: how long?") fits on one line; (3) rejected a "boat on water" clip for "earth from space" in preview and used a rotating-Earth clip.
+- QA #023: 35/35. 25.4 s. Answer A (the "trees, by far" surprise).
+- Incident: while hosting #023 I removed pocket-paradox-0019.mp4 although #019's YouTube post (Thu 10:00) still used it. Restored within minutes (sha256 checked). RULE added to DAILY.md: before `git rm` on the media branch, list scheduled Buffer posts and keep every file a scheduled post still references.

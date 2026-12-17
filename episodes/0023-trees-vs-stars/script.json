@@ -1,0 +1,16 @@
+{
+ "id": "0023", "slug": "trees-vs-stars", "category": "nature + space", "hook_type": "which-is-more question", "hook_style": "A", "pop_score": 9,
+ "title": "More Trees on Earth or Stars in Our Galaxy?",
+ "tiktok_caption": "More trees on Earth or stars in our galaxy? Guess before the countdown 👇 #space #trees #mindblown #funfacts",
+ "description": "Are there more trees on Earth or stars in the Milky Way? Trees, by far: about 3 trillion.\n\nA 2015 study in Nature (Crowther et al.) counted roughly 3.04 trillion trees on Earth. NASA estimates our galaxy holds about 100 to 400 billion stars, so trees outnumber them about 8 to 30 times. That's around 375 trees for every person alive. About 15 billion trees are cut down every year, and the total has fallen by almost half since humans started farming.\n\nGot it right? Comment yes or no. Next up: if you fell through a tunnel through the Earth, how long until you came out the other side? Subscribe so you don't miss it.\n\n#Shorts #space #trees #mindblown #funfacts\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": ["more trees than stars", "how many trees on earth", "stars in the milky way", "fun facts", "shorts"],
+ "scenes": [
+  {"say": "Are there more trees on Earth, or stars in our galaxy?", "visual": {"type": "title", "text": "More *trees* on Earth, or *stars* in our galaxy?"}, "footage": ["forest aerial drone"]},
+  {"say": "Trees by far? About the same? Or stars by far?", "visual": {"type": "options", "question": "Which is more?", "options": ["Trees, by far", "About the same", "Stars, by far"], "correct": 0}, "footage": ["milky way night sky"]},
+  {"say": "Lock it in.", "visual": {"type": "countdown", "seconds": 3}, "pause_after": 0.05, "footage": ["starry sky time lapse"]},
+  {"say": "Trees, by far. About three trillion of them.", "reveal": true, "visual": {"type": "big", "above": "trees on Earth", "value": "3 trillion", "below": "*up to 30× more than our galaxy's stars*"}, "footage": ["pine forest"]},
+  {"say": "Our galaxy has maybe one to four hundred billion stars.", "visual": {"type": "big", "above": "stars in the Milky Way", "value": "100–400 billion", "below": "*NASA estimate*"}, "footage": ["galaxy"]},
+  {"say": "That's about four hundred trees for every person alive.", "visual": {"type": "big", "above": "for every person alive", "value": "~400 trees", "below": "*and we cut down 15 billion a year*"}, "footage": ["giant redwood tree"]},
+  {"say": "Got it right? Comment yes or no. Next up: falling through the Earth. Subscribe so you don't miss it.", "visual": {"type": "comment", "next": "Fall through the *Earth*: how long?"}, "footage": ["planet earth rotating space"]}
+ ]
+}
