@@ -237,3 +237,10 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Fixes for #023: (1) new FORMAT "which is more" (topic bar: rotate formats); (2) shorter next-up text ("Fall through the Earth: how long?") fits on one line; (3) rejected a "boat on water" clip for "earth from space" in preview and used a rotating-Earth clip.
 - QA #023: 35/35. 25.4 s. Answer A (the "trees, by far" surprise).
 - Incident: while hosting #023 I removed pocket-paradox-0019.mp4 although #019's YouTube post (Thu 10:00) still used it. Restored within minutes (sha256 checked). RULE added to DAILY.md: before `git rm` on the media branch, list scheduled Buffer posts and keep every file a scheduled post still references.
+
+### Previous video critique · #023 trees vs stars (written before #024)
+- Weakest: (1) 25.4 s, right at the limit; (2) the "which is more" options were text-only words with no number, so the reveal had less of a "number" punch; (3) the end-card clip (crowd/shoes) didn't match its own next-up topic.
+- Keep: rotating-Earth opener; the "about 400 trees per person" twist; the one-line next-up text.
+- Fixes for #024: (1) back to a hard-number format ("how long") with a single big number reveal (42 minutes); (2) first render was 26.3 s, so 4 lines were cut to one beat each → 25.0 s; (3) the opener is a real Earth-from-space shot (the "no weak opener" rule), and the answer chip shows B.
+- QA #024: 34/35 (−1: the "freefall" clip is an indoor wind tunnel, not a real skydive). Facts checked in Python: π√(R/g) = 42.2 min; √(gR) = 7.9 km/s = 28,460 km/h ≈ 23× the speed of sound.
+- Scheduled: TikTok Fri Dec 18 19:00 CT (6b242e59e9232525cb4fe06d); YouTube Wed Dec 23 11:15 CT (6b242e5b390dd77b15fc4576).

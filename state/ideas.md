@@ -10,7 +10,7 @@
 - [x used #011] How many ants are there for every person? (~2.5 million; ~20 quadrillion ants, 2022 study)
 - How many years of your life do you spend asleep? (~26 of 80 at 8 h a night)
 - [x used #012] How many Earths fit inside the Sun? (~1.3 million)
-- How many people have ever lived? (~117 billion estimate; today's 8 billion ≈ 7%)
+- [x promised #025] How many people have ever lived? (~117 billion estimate; today's 8 billion ≈ 7%)
 - Rice on a chessboard (see below)
 
 - [x used #014] How big is all the gold ever mined? (one 22 m cube, ~216,000 t; fits under the Eiffel Tower)
@@ -27,7 +27,7 @@
 ## BROAD & UNIQUE bank (owner 2026-12-15: "make questions more unique and broad, these are lame") — rank these FIRST
 Bar: a question anyone would ask out loud, with an answer they'd repeat at dinner. No "how many X fill Y" or "in your life" two episodes running; vary the format (how much / how long would it take / which is bigger / how many right now).
 - How many people are up in the sky on planes right now? (roughly 500,000–1 million at busy times; use a range)
-- How many people have EVER lived? (~117 billion, Population Reference Bureau; today's 8 billion ≈ 7%)
+- [x promised #025] How many people have EVER lived? (~117 billion, Population Reference Bureau; today's 8 billion ≈ 7%)
 - How long would it take to drive to the Sun at highway speed? (100 km/h → ~170 years)
 - How long would it take to walk to the Moon? (5 km/h nonstop → ~8.8 years)
 - How hot is a lightning bolt? (~30,000 K, about 5× the Sun's surface)
@@ -90,4 +90,4 @@ The daily run picks from here or invents something better, then deletes the line
 - [x used #022] How much does a cloud weigh?
 - [x promised #023] Trees on Earth vs stars in the Milky Way
 - [x used #023] Trees vs stars
-- [x promised #024] Fall through the Earth
+- [x used #024] Fall through the Earth

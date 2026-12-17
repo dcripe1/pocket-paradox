@@ -1,0 +1,104 @@
+{
+ "id": "0024",
+ "slug": "fall-through-earth",
+ "category": "physics + planet",
+ "hook_type": "how-long-would-it-take",
+ "hook_style": "B",
+ "pop_score": 9,
+ "title": "How Long to Fall Through the Earth?",
+ "tiktok_caption": "Dig a tunnel straight through the Earth and jump in. How long until you come out the other side? 👇 #physics #space #mindblown #funfacts",
+ "description": "Dig a tunnel straight through the Earth and jump in. How long until you pop out the other side? About 42 minutes.\n\nIn the classic physics thought experiment (no air, a non-spinning Earth of even density), gravity pulls you toward the center, you shoot through it at about 28,000 km/h (roughly 23 times the speed of sound), and you slow to a stop exactly at the far side: π × √(R/g) ≈ 42 minutes. Using Earth's real, denser core it's closer to 38 minutes (Klotz, 2015). The strange part: ANY straight tunnel between two places on Earth takes the same 42 minutes, short or long. Just a thought experiment: the core is about as hot as the surface of the Sun.\n\nGot it right? Comment yes or no. Next up: how many people have ever lived? Subscribe so you don't miss it.\n\n#Shorts #physics #space #mindblown #funfacts\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": [
+  "fall through the earth",
+  "tunnel through the earth",
+  "gravity train",
+  "physics facts",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "say": "Dig a tunnel through the Earth and jump in. How long until you pop out?",
+   "visual": {
+    "type": "title",
+    "text": "Fall through the *Earth*: how long?"
+   },
+   "footage": [
+    "earth globe space"
+   ]
+  },
+  {
+   "say": "Five minutes? Forty minutes? Or a whole day?",
+   "visual": {
+    "type": "options",
+    "question": "Falling all the way through...",
+    "options": [
+     "About 5 minutes",
+     "About 40 minutes",
+     "About a whole day"
+    ],
+    "correct": 1
+   },
+   "footage": [
+    "skydiving freefall"
+   ]
+  },
+  {
+   "say": "Lock it in.",
+   "visual": {
+    "type": "countdown",
+    "seconds": 3
+   },
+   "pause_after": 0.05,
+   "footage": [
+    "dark tunnel"
+   ]
+  },
+  {
+   "say": "About forty-two minutes. Shorter than a commute.",
+   "reveal": true,
+   "visual": {
+    "type": "big",
+    "above": "straight through the Earth",
+    "value": "42 minutes",
+    "below": "*with no air to slow you down*"
+   },
+   "footage": [
+    "traffic jam"
+   ]
+  },
+  {
+   "say": "In the middle, you'd hit twenty-eight thousand kilometers an hour.",
+   "visual": {
+    "type": "big",
+    "above": "at the center",
+    "value": "28,000 km/h",
+    "below": "*23 times the speed of sound*"
+   },
+   "footage": [
+    "rocket launch"
+   ]
+  },
+  {
+   "say": "Any straight tunnel between two cities? Same forty-two minutes.",
+   "visual": {
+    "type": "big",
+    "above": "any straight tunnel",
+    "value": "42 min",
+    "below": "*short or long, always the same*"
+   },
+   "footage": [
+    "city skyline night"
+   ]
+  },
+  {
+   "say": "Got it right? Comment yes or no. Next: how many people have ever lived? Subscribe.",
+   "visual": {
+    "type": "comment",
+    "next": "How many people have *ever* lived?"
+   },
+   "footage": [
+    "crowd of people"
+   ]
+  }
+ ]
+}

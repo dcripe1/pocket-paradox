@@ -1,636 +1,658 @@
 {
- "channel": "Pocket Paradox",
- "publish_time": "17:00 America/New_York",
- "episodes": [
-  {
-   "id": "0001",
-   "slug": "rope-around-earth",
-   "category": "geometry",
-   "hook_type": "impossible-sounding question",
-   "title": "Add 1 Meter of Rope Around Earth. How High Does It Lift?",
-   "status": "published",
-   "created": "2026-12-06",
-   "publish_at": "2026-12-07T00:20:00-05:00",
-   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0001.mp4",
-   "metrics": {},
-   "buffer_post_ids": {
-    "youtube": "6b163e4d78e96a263b90b25e",
-    "tiktok": "6b163ece1c7bb424031a0208"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=AwLXDZY_AFE"
-  },
-  {
-   "id": "0002",
-   "slug": "birthday-paradox",
-   "category": "probability",
-   "hook_type": "how-many question",
-   "title": "How Many People Until Two Share a Birthday?",
-   "status": "published",
-   "created": "2026-12-07",
-   "publish_at": "2026-12-07T11:00:00-05:00",
-   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0002.mp4",
-   "buffer_post_ids": {
-    "youtube": "6b1647da12d16c2e39a3e7b5",
-    "tiktok": "6b1647dda5bed0ae3e3e9a16"
-   },
-   "metrics": {},
-   "published_at": "2026-12-07T16:02:27Z"
-  },
-  {
-   "id": "0003",
-   "slug": "twelve-days-gifts",
-   "title": "How Many Gifts Are in the 12 Days of Christmas?",
-   "category": "seasonal",
-   "hook_type": "how-many question",
-   "status": "published",
-   "scheduled_for": null,
-   "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0003.mp4",
-   "buffer": {
-    "youtube": "6b18427a59adf582947b3d85",
-    "tiktok": "6b18427dd65b41a0ca9c901a"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=12pF3wFZl1A",
-   "qa_total": 31,
-   "seconds": 31.9,
-   "published_at": "2026-12-08T17:47:15Z",
-   "note": "Posted now (11:47 AM CT) at owner request after the 10 AM slot was missed.",
-   "tiktok_url": "https://tiktok.com/@pocketparadoxx/video/7716991218709810446",
-   "metrics": {
-    "tiktok": {
-     "reactions": 0,
-     "comments": 0,
-     "engagementRate": 0,
-     "views": 89,
-     "shares": 0,
-     "reach": 87,
-     "totalTimeWatched": 6.2,
-     "averageTimeWatched": 3.72
+  "channel": "Pocket Paradox",
+  "publish_time": "17:00 America/New_York",
+  "episodes": [
+    {
+      "id": "0001",
+      "slug": "rope-around-earth",
+      "category": "geometry",
+      "hook_type": "impossible-sounding question",
+      "title": "Add 1 Meter of Rope Around Earth. How High Does It Lift?",
+      "status": "published",
+      "created": "2026-12-06",
+      "publish_at": "2026-12-07T00:20:00-05:00",
+      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0001.mp4",
+      "metrics": {},
+      "buffer_post_ids": {
+        "youtube": "6b163e4d78e96a263b90b25e",
+        "tiktok": "6b163ece1c7bb424031a0208"
+      },
+      "youtube_url": "https://www.youtube.com/watch?v=AwLXDZY_AFE"
     },
-    "youtube": {
-     "reactions": 0,
-     "comments": 0,
-     "engagementRate": 0,
-     "views": 61
-    }
-   },
-   "metrics_updated": "2026-12-14"
-  },
-  {
-   "id": "0004",
-   "slug": "doubling-penny",
-   "title": "$1 Million Now or a Penny That Doubles for 30 Days?",
-   "category": "money",
-   "hook_type": "would-you-rather",
-   "status": "published",
-   "scheduled_for": null,
-   "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0004.mp4",
-   "buffer": {
-    "youtube": "6b18b23d9deff8d778d513e0",
-    "tiktok": "6b18b23f9deff8d778d51448"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=_G5y0mX4j9s",
-   "qa_total": 33,
-   "seconds": 27.6,
-   "note": "Missed 4 PM Dec 8 (worker restart); posted at 7:44 PM CT at owner request.",
-   "published_at": "2026-12-09T01:44:10Z",
-   "tiktok_url": "https://tiktok.com/@pocketparadoxx/video/7717114076832288014",
-   "metrics": {
-    "tiktok": {
-     "reactions": 0,
-     "comments": 0,
-     "engagementRate": 0,
-     "views": 90,
-     "shares": 0,
-     "reach": 89,
-     "totalTimeWatched": 7.53,
-     "averageTimeWatched": 4.52
+    {
+      "id": "0002",
+      "slug": "birthday-paradox",
+      "category": "probability",
+      "hook_type": "how-many question",
+      "title": "How Many People Until Two Share a Birthday?",
+      "status": "published",
+      "created": "2026-12-07",
+      "publish_at": "2026-12-07T11:00:00-05:00",
+      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0002.mp4",
+      "buffer_post_ids": {
+        "youtube": "6b1647da12d16c2e39a3e7b5",
+        "tiktok": "6b1647dda5bed0ae3e3e9a16"
+      },
+      "metrics": {},
+      "published_at": "2026-12-07T16:02:27Z"
     },
-    "youtube": {
-     "reactions": 4,
-     "comments": 0,
-     "engagementRate": 0.84,
-     "views": 475
-    }
-   },
-   "metrics_updated": "2026-12-14"
-  },
-  {
-   "id": "0005",
-   "slug": "pizza-sizes",
-   "title": "One 18-Inch Pizza or Two 12-Inch Pizzas?",
-   "category": "food",
-   "hook_type": "this-or-that",
-   "status": "published",
-   "scheduled_for": null,
-   "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0005.mp4",
-   "buffer": {
-    "youtube": "6b19907bb9f97bfff03db014",
-    "tiktok": "6b1990890029786dd2b85283"
-   },
-   "youtube_url": "https://www.youtube.com/watch?v=86yclWreatg",
-   "qa_total": 34,
-   "seconds": 21.3,
-   "published_at": "2026-12-09T17:35:03Z",
-   "note": "Posted now (11:35 AM CT) at owner request after the 10 AM slot was missed.",
-   "metrics": {
-    "tiktok": {
-     "reactions": 2,
-     "comments": 1,
-     "engagementRate": 1.64,
-     "views": 183,
-     "shares": 0,
-     "reach": 180,
-     "totalTimeWatched": 24.13,
-     "averageTimeWatched": 7.2
+    {
+      "id": "0003",
+      "slug": "twelve-days-gifts",
+      "title": "How Many Gifts Are in the 12 Days of Christmas?",
+      "category": "seasonal",
+      "hook_type": "how-many question",
+      "status": "published",
+      "scheduled_for": null,
+      "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0003.mp4",
+      "buffer": {
+        "youtube": "6b18427a59adf582947b3d85",
+        "tiktok": "6b18427dd65b41a0ca9c901a"
+      },
+      "youtube_url": "https://www.youtube.com/watch?v=12pF3wFZl1A",
+      "qa_total": 31,
+      "seconds": 31.9,
+      "published_at": "2026-12-08T17:47:15Z",
+      "note": "Posted now (11:47 AM CT) at owner request after the 10 AM slot was missed.",
+      "tiktok_url": "https://tiktok.com/@pocketparadoxx/video/7716991218709810446",
+      "metrics": {
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 89,
+          "shares": 0,
+          "reach": 87,
+          "totalTimeWatched": 6.2,
+          "averageTimeWatched": 3.72
+        },
+        "youtube": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 61
+        }
+      },
+      "metrics_updated": "2026-12-14"
     },
-    "youtube": {
-     "reactions": 1,
-     "comments": 2,
-     "engagementRate": 0.82,
-     "views": 367
-    }
-   },
-   "metrics_updated": "2026-12-14"
-  },
-  {
-   "id": "0006",
-   "slug": "checkout-line",
-   "title": "Why Is the Other Checkout Line Always Faster?",
-   "category": "everyday",
-   "hook_type": "why question",
-   "status": "published",
-   "published_at": "2026-12-09T23:32:28Z",
-   "youtube_url": "https://www.youtube.com/watch?v=Trc0p4D3Pgo",
-   "buffer": {
-    "youtube": "6b19e50ae63d8e6a1bcb8e4e",
-    "tiktok": "6b19e513e0c82bff34fa410e"
-   },
-   "qa_total": 34,
-   "seconds": 24.1,
-   "note": "Meant for 4 PM CT; worker restart delayed it to 5:32 PM CT (posted immediately). Buffer accepted a 3rd post within 24 h, so the 2/24h limit is not strict.",
-   "metrics": {
-    "tiktok": {
-     "reactions": 0,
-     "comments": 0,
-     "engagementRate": 0,
-     "views": 121,
-     "shares": 0,
-     "reach": 121,
-     "totalTimeWatched": 14.43,
-     "averageTimeWatched": 6.56
+    {
+      "id": "0004",
+      "slug": "doubling-penny",
+      "title": "$1 Million Now or a Penny That Doubles for 30 Days?",
+      "category": "money",
+      "hook_type": "would-you-rather",
+      "status": "published",
+      "scheduled_for": null,
+      "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0004.mp4",
+      "buffer": {
+        "youtube": "6b18b23d9deff8d778d513e0",
+        "tiktok": "6b18b23f9deff8d778d51448"
+      },
+      "youtube_url": "https://www.youtube.com/watch?v=_G5y0mX4j9s",
+      "qa_total": 33,
+      "seconds": 27.6,
+      "note": "Missed 4 PM Dec 8 (worker restart); posted at 7:44 PM CT at owner request.",
+      "published_at": "2026-12-09T01:44:10Z",
+      "tiktok_url": "https://tiktok.com/@pocketparadoxx/video/7717114076832288014",
+      "metrics": {
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 90,
+          "shares": 0,
+          "reach": 89,
+          "totalTimeWatched": 7.53,
+          "averageTimeWatched": 4.52
+        },
+        "youtube": {
+          "reactions": 4,
+          "comments": 0,
+          "engagementRate": 0.84,
+          "views": 475
+        }
+      },
+      "metrics_updated": "2026-12-14"
     },
-    "youtube": {
-     "reactions": 0,
-     "comments": 0,
-     "engagementRate": 0,
-     "views": 7
-    }
-   },
-   "metrics_updated": "2026-12-14"
-  },
-  {
-   "id": "0007",
-   "slug": "billion-seconds",
-   "title": "How Long Is a Billion Seconds?",
-   "category": "huge numbers",
-   "hook_type": "how-long question",
-   "status": "published",
-   "scheduled_for": "2026-12-10T10:00:00-06:00",
-   "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0007.mp4",
-   "buffer": {
-    "youtube": "6b1a56f8263843d08b4a2ce0",
-    "tiktok": "6b1a56fadaef79825d8638a1"
-   },
-   "youtube_url": null,
-   "qa_total": 34,
-   "seconds": 23.2,
-   "metrics": {
-    "tiktok": {
-     "reactions": 0,
-     "comments": 0,
-     "engagementRate": 0,
-     "views": 121,
-     "shares": 0,
-     "reach": 115,
-     "totalTimeWatched": 13.18,
-     "averageTimeWatched": 5.95
+    {
+      "id": "0005",
+      "slug": "pizza-sizes",
+      "title": "One 18-Inch Pizza or Two 12-Inch Pizzas?",
+      "category": "food",
+      "hook_type": "this-or-that",
+      "status": "published",
+      "scheduled_for": null,
+      "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0005.mp4",
+      "buffer": {
+        "youtube": "6b19907bb9f97bfff03db014",
+        "tiktok": "6b1990890029786dd2b85283"
+      },
+      "youtube_url": "https://www.youtube.com/watch?v=86yclWreatg",
+      "qa_total": 34,
+      "seconds": 21.3,
+      "published_at": "2026-12-09T17:35:03Z",
+      "note": "Posted now (11:35 AM CT) at owner request after the 10 AM slot was missed.",
+      "metrics": {
+        "tiktok": {
+          "reactions": 2,
+          "comments": 1,
+          "engagementRate": 1.64,
+          "views": 183,
+          "shares": 0,
+          "reach": 180,
+          "totalTimeWatched": 24.13,
+          "averageTimeWatched": 7.2
+        },
+        "youtube": {
+          "reactions": 1,
+          "comments": 2,
+          "engagementRate": 0.82,
+          "views": 367
+        }
+      },
+      "metrics_updated": "2026-12-14"
     },
-    "youtube": {
-     "reactions": 10,
-     "comments": 0,
-     "engagementRate": 0.97,
-     "views": 1027
-    }
-   },
-   "metrics_updated": "2026-12-14"
-  },
-  {
-   "id": "0008",
-   "slug": "paper-fold-moon",
-   "title": "Fold Paper 42 Times. How Thick Is It?",
-   "category": "huge numbers",
-   "hook_type": "how-thick question",
-   "status": "published",
-   "scheduled_for": "2026-12-10T16:00:00-06:00",
-   "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0008.mp4",
-   "buffer": {
-    "youtube": "6b1a58a4563a660e27a5e99f",
-    "tiktok": "6b1a58a6eaf8fcd7acb0991b"
-   },
-   "youtube_url": null,
-   "qa_total": 35,
-   "seconds": 24.5,
-   "metrics": {
-    "tiktok": {
-     "reactions": 0,
-     "comments": 0,
-     "engagementRate": 0,
-     "views": 104,
-     "shares": 0,
-     "reach": 102,
-     "totalTimeWatched": 10.57,
-     "averageTimeWatched": 5.62
+    {
+      "id": "0006",
+      "slug": "checkout-line",
+      "title": "Why Is the Other Checkout Line Always Faster?",
+      "category": "everyday",
+      "hook_type": "why question",
+      "status": "published",
+      "published_at": "2026-12-09T23:32:28Z",
+      "youtube_url": "https://www.youtube.com/watch?v=Trc0p4D3Pgo",
+      "buffer": {
+        "youtube": "6b19e50ae63d8e6a1bcb8e4e",
+        "tiktok": "6b19e513e0c82bff34fa410e"
+      },
+      "qa_total": 34,
+      "seconds": 24.1,
+      "note": "Meant for 4 PM CT; worker restart delayed it to 5:32 PM CT (posted immediately). Buffer accepted a 3rd post within 24 h, so the 2/24h limit is not strict.",
+      "metrics": {
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 121,
+          "shares": 0,
+          "reach": 121,
+          "totalTimeWatched": 14.43,
+          "averageTimeWatched": 6.56
+        },
+        "youtube": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 7
+        }
+      },
+      "metrics_updated": "2026-12-14"
     },
-    "youtube": {
-     "reactions": 7,
-     "comments": 0,
-     "engagementRate": 1.49,
-     "views": 471
-    }
-   },
-   "metrics_updated": "2026-12-14"
-  },
-  {
-   "id": "0009",
-   "slug": "deck-shuffle",
-   "title": "Has Your Card Shuffle Ever Happened Before?",
-   "status": "published",
-   "due": "2026-12-11T10:00:00-06:00",
-   "buffer": {
-    "youtube": "6b1b48c80b61813c3cb1ec79",
-    "tiktok": "6b1b48cd9b8eb9c2dd06091f"
-   },
-   "qa": 35,
-   "metrics": {
-    "tiktok": {
-     "reactions": 0,
-     "comments": 0,
-     "engagementRate": 0,
-     "views": 97,
-     "shares": 0,
-     "reach": 95,
-     "totalTimeWatched": 9.78,
-     "averageTimeWatched": 5.76
+    {
+      "id": "0007",
+      "slug": "billion-seconds",
+      "title": "How Long Is a Billion Seconds?",
+      "category": "huge numbers",
+      "hook_type": "how-long question",
+      "status": "published",
+      "scheduled_for": "2026-12-10T10:00:00-06:00",
+      "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0007.mp4",
+      "buffer": {
+        "youtube": "6b1a56f8263843d08b4a2ce0",
+        "tiktok": "6b1a56fadaef79825d8638a1"
+      },
+      "youtube_url": null,
+      "qa_total": 34,
+      "seconds": 23.2,
+      "metrics": {
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 121,
+          "shares": 0,
+          "reach": 115,
+          "totalTimeWatched": 13.18,
+          "averageTimeWatched": 5.95
+        },
+        "youtube": {
+          "reactions": 10,
+          "comments": 0,
+          "engagementRate": 0.97,
+          "views": 1027
+        }
+      },
+      "metrics_updated": "2026-12-14"
     },
-    "youtube": {
-     "reactions": 1,
-     "comments": 0,
-     "engagementRate": 0.77,
-     "views": 130
-    }
-   },
-   "metrics_updated": "2026-12-14"
-  },
-  {
-   "id": "0010",
-   "slug": "soda-can",
-   "title": "Soda Can: Is It Taller or Longer Around?",
-   "status": "published",
-   "due": "2026-12-11T16:00:00-06:00",
-   "buffer": {
-    "youtube": "6b1b4b4ca46e408d20936a34",
-    "tiktok": "6b1b4b50a46e408d20936a67"
-   },
-   "qa": 35,
-   "youtube": "https://www.youtube.com/watch?v=Lm1bgMQUjgc",
-   "tiktok": "https://tiktok.com/@pocketparadoxx/video/7718169909422771470",
-   "note": "YouTube hit Buffer 2-per-24h limit at 16:00; re-posted 16:02 CT",
-   "metrics": {
-    "youtube": {
-     "reactions": 4,
-     "comments": 0,
-     "engagementRate": 0.69,
-     "views": 576
+    {
+      "id": "0008",
+      "slug": "paper-fold-moon",
+      "title": "Fold Paper 42 Times. How Thick Is It?",
+      "category": "huge numbers",
+      "hook_type": "how-thick question",
+      "status": "published",
+      "scheduled_for": "2026-12-10T16:00:00-06:00",
+      "media_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0008.mp4",
+      "buffer": {
+        "youtube": "6b1a58a4563a660e27a5e99f",
+        "tiktok": "6b1a58a6eaf8fcd7acb0991b"
+      },
+      "youtube_url": null,
+      "qa_total": 35,
+      "seconds": 24.5,
+      "metrics": {
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 104,
+          "shares": 0,
+          "reach": 102,
+          "totalTimeWatched": 10.57,
+          "averageTimeWatched": 5.62
+        },
+        "youtube": {
+          "reactions": 7,
+          "comments": 0,
+          "engagementRate": 1.49,
+          "views": 471
+        }
+      },
+      "metrics_updated": "2026-12-14"
     },
-    "tiktok": {
-     "reactions": 1,
-     "comments": 0,
-     "engagementRate": 0.93,
-     "views": 107,
-     "shares": 0,
-     "reach": 94,
-     "totalTimeWatched": 9.1,
-     "averageTimeWatched": 5.06
-    }
-   },
-   "metrics_updated": "2026-12-14"
-  },
-  {
-   "id": "0011",
-   "slug": "ants-per-person",
-   "title": "How Many Ants Are There Per Person?",
-   "status": "published",
-   "due": "2026-12-12T10:00:00-06:00",
-   "pop_score": 9,
-   "buffer": {
-    "youtube": "6b1b9717d26164b7b9eddfbf",
-    "tiktok": "6b1b9720623bb285404f1a00"
-   },
-   "qa": 35,
-   "due_youtube": "2026-12-12T10:15:00-06:00",
-   "youtube": "https://www.youtube.com/shorts/3hVEC2kOZ2A",
-   "metrics": {
-    "youtube": {
-     "reactions": 8,
-     "comments": 0,
-     "engagementRate": 1.27,
-     "views": 578
+    {
+      "id": "0009",
+      "slug": "deck-shuffle",
+      "title": "Has Your Card Shuffle Ever Happened Before?",
+      "status": "published",
+      "due": "2026-12-11T10:00:00-06:00",
+      "buffer": {
+        "youtube": "6b1b48c80b61813c3cb1ec79",
+        "tiktok": "6b1b48cd9b8eb9c2dd06091f"
+      },
+      "qa": 35,
+      "metrics": {
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 97,
+          "shares": 0,
+          "reach": 95,
+          "totalTimeWatched": 9.78,
+          "averageTimeWatched": 5.76
+        },
+        "youtube": {
+          "reactions": 1,
+          "comments": 0,
+          "engagementRate": 0.77,
+          "views": 130
+        }
+      },
+      "metrics_updated": "2026-12-14"
     },
-    "tiktok": {
-     "reactions": 0,
-     "comments": 0,
-     "engagementRate": 0,
-     "views": 47,
-     "shares": 0,
-     "reach": 38,
-     "totalTimeWatched": 4.92,
-     "averageTimeWatched": 5.57
-    }
-   },
-   "metrics_updated": "2026-12-15"
-  },
-  {
-   "id": "0012",
-   "slug": "earths-in-sun",
-   "title": "How Many Earths Fit Inside the Sun?",
-   "status": "published",
-   "due": "2026-12-12T16:00:00-06:00",
-   "pop_score": 10,
-   "buffer": {
-    "youtube": "6b1b9727f8a960ad80f060ce",
-    "tiktok": "6b1b972c8bef3245b35e5041"
-   },
-   "qa": 35,
-   "due_youtube": "2026-12-12T16:15:00-06:00",
-   "metrics": {
-    "youtube": {
-     "reactions": 7,
-     "comments": 0,
-     "engagementRate": 1.17,
-     "views": 580
+    {
+      "id": "0010",
+      "slug": "soda-can",
+      "title": "Soda Can: Is It Taller or Longer Around?",
+      "status": "published",
+      "due": "2026-12-11T16:00:00-06:00",
+      "buffer": {
+        "youtube": "6b1b4b4ca46e408d20936a34",
+        "tiktok": "6b1b4b50a46e408d20936a67"
+      },
+      "qa": 35,
+      "youtube": "https://www.youtube.com/watch?v=Lm1bgMQUjgc",
+      "tiktok": "https://tiktok.com/@pocketparadoxx/video/7718169909422771470",
+      "note": "YouTube hit Buffer 2-per-24h limit at 16:00; re-posted 16:02 CT",
+      "metrics": {
+        "youtube": {
+          "reactions": 4,
+          "comments": 0,
+          "engagementRate": 0.69,
+          "views": 576
+        },
+        "tiktok": {
+          "reactions": 1,
+          "comments": 0,
+          "engagementRate": 0.93,
+          "views": 107,
+          "shares": 0,
+          "reach": 94,
+          "totalTimeWatched": 9.1,
+          "averageTimeWatched": 5.06
+        }
+      },
+      "metrics_updated": "2026-12-14"
     },
-    "tiktok": {
-     "reactions": 1,
-     "comments": 0,
-     "engagementRate": 0.86,
-     "views": 117,
-     "shares": 0,
-     "reach": 47,
-     "totalTimeWatched": 9.57,
-     "averageTimeWatched": 4.55
-    }
-   },
-   "metrics_updated": "2026-12-15"
-  },
-  {
-   "id": "0013",
-   "slug": "heartbeats",
-   "title": "How Many Times Will Your Heart Beat?",
-   "status": "published",
-   "due": "2026-12-13T10:00:00-06:00",
-   "pop_score": 10,
-   "buffer": {
-    "youtube": "6b1c4b16493a6639d48e97f4",
-    "tiktok": "6b1c4b1d8f298016c65a1460"
-   },
-   "qa": 35,
-   "due_youtube": "2026-12-13T10:30:00-06:00",
-   "youtube": "https://www.youtube.com/shorts/zVfxZTdAOa4",
-   "tiktok": "https://tiktok.com/@pocketparadoxx/video/7718819910486412558",
-   "metrics": {
-    "youtube": {
-     "reactions": 2,
-     "comments": 0,
-     "engagementRate": 0,
-     "views": 262
+    {
+      "id": "0011",
+      "slug": "ants-per-person",
+      "title": "How Many Ants Are There Per Person?",
+      "status": "published",
+      "due": "2026-12-12T10:00:00-06:00",
+      "pop_score": 9,
+      "buffer": {
+        "youtube": "6b1b9717d26164b7b9eddfbf",
+        "tiktok": "6b1b9720623bb285404f1a00"
+      },
+      "qa": 35,
+      "due_youtube": "2026-12-12T10:15:00-06:00",
+      "youtube": "https://www.youtube.com/shorts/3hVEC2kOZ2A",
+      "metrics": {
+        "youtube": {
+          "reactions": 8,
+          "comments": 0,
+          "engagementRate": 1.27,
+          "views": 578
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 47,
+          "shares": 0,
+          "reach": 38,
+          "totalTimeWatched": 4.92,
+          "averageTimeWatched": 5.57
+        }
+      },
+      "metrics_updated": "2026-12-15"
     },
-    "tiktok": {
-     "reactions": 0,
-     "comments": 0,
-     "engagementRate": 0,
-     "views": 83,
-     "shares": 0,
-     "reach": 0,
-     "totalTimeWatched": 4.07,
-     "averageTimeWatched": 3.03
-    }
-   },
-   "metrics_updated": "2026-12-15"
-  },
-  {
-   "id": "0014",
-   "slug": "all-the-gold",
-   "title": "How Big Is All the Gold Ever Mined?",
-   "status": "published",
-   "due": "2026-12-13T16:00:00-06:00",
-   "due_youtube": "2026-12-13T16:30:00-06:00",
-   "pop_score": 10,
-   "buffer": {
-    "youtube": "6b1d50536424bceeb21d21be",
-    "tiktok": "6b1d59a2f30f22d706cf34b2"
-   },
-   "qa": 35,
-   "metrics": {
-    "youtube": {
-     "reactions": 6,
-     "comments": 0,
-     "engagementRate": 0,
-     "views": 563
+    {
+      "id": "0012",
+      "slug": "earths-in-sun",
+      "title": "How Many Earths Fit Inside the Sun?",
+      "status": "published",
+      "due": "2026-12-12T16:00:00-06:00",
+      "pop_score": 10,
+      "buffer": {
+        "youtube": "6b1b9727f8a960ad80f060ce",
+        "tiktok": "6b1b972c8bef3245b35e5041"
+      },
+      "qa": 35,
+      "due_youtube": "2026-12-12T16:15:00-06:00",
+      "metrics": {
+        "youtube": {
+          "reactions": 7,
+          "comments": 0,
+          "engagementRate": 1.17,
+          "views": 580
+        },
+        "tiktok": {
+          "reactions": 1,
+          "comments": 0,
+          "engagementRate": 0.86,
+          "views": 117,
+          "shares": 0,
+          "reach": 47,
+          "totalTimeWatched": 9.57,
+          "averageTimeWatched": 4.55
+        }
+      },
+      "metrics_updated": "2026-12-15"
     },
-    "tiktok": {
-     "reactions": 0,
-     "comments": 0,
-     "engagementRate": 0,
-     "views": 113,
-     "shares": 0,
-     "reach": 0,
-     "totalTimeWatched": 0.08,
-     "averageTimeWatched": 6.21
+    {
+      "id": "0013",
+      "slug": "heartbeats",
+      "title": "How Many Times Will Your Heart Beat?",
+      "status": "published",
+      "due": "2026-12-13T10:00:00-06:00",
+      "pop_score": 10,
+      "buffer": {
+        "youtube": "6b1c4b16493a6639d48e97f4",
+        "tiktok": "6b1c4b1d8f298016c65a1460"
+      },
+      "qa": 35,
+      "due_youtube": "2026-12-13T10:30:00-06:00",
+      "youtube": "https://www.youtube.com/shorts/zVfxZTdAOa4",
+      "tiktok": "https://tiktok.com/@pocketparadoxx/video/7718819910486412558",
+      "metrics": {
+        "youtube": {
+          "reactions": 2,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 262
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 83,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 4.07,
+          "averageTimeWatched": 3.03
+        }
+      },
+      "metrics_updated": "2026-12-15"
+    },
+    {
+      "id": "0014",
+      "slug": "all-the-gold",
+      "title": "How Big Is All the Gold Ever Mined?",
+      "status": "published",
+      "due": "2026-12-13T16:00:00-06:00",
+      "due_youtube": "2026-12-13T16:30:00-06:00",
+      "pop_score": 10,
+      "buffer": {
+        "youtube": "6b1d50536424bceeb21d21be",
+        "tiktok": "6b1d59a2f30f22d706cf34b2"
+      },
+      "qa": 35,
+      "metrics": {
+        "youtube": {
+          "reactions": 6,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 563
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 113,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0.08,
+          "averageTimeWatched": 6.21
+        }
+      },
+      "metrics_updated": "2026-12-15"
+    },
+    {
+      "id": "0015",
+      "slug": "lifetime-hair",
+      "title": "How Much Hair Will You Grow in Your Life?",
+      "status": "published",
+      "due": "2026-12-14T10:00:00-06:00",
+      "due_youtube": "2026-12-14T10:45:00-06:00",
+      "pop_score": 10,
+      "buffer": {
+        "youtube": "6b1d9776e4127730e179ac2b",
+        "tiktok": "6b1d977ee4127730e179ae12"
+      },
+      "qa": 35,
+      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0015-v3.mp4",
+      "youtube": "https://www.youtube.com/shorts/I7ClpmKaVTA",
+      "tiktok": "https://tiktok.com/@pocketparadoxx/video/7719191159872048397",
+      "metrics": {
+        "tiktok": {
+          "views": 96,
+          "averageTimeWatched": 3.5
+        }
+      },
+      "metrics_updated": "2026-12-15"
+    },
+    {
+      "id": "0016",
+      "slug": "santa-speed",
+      "title": "How Fast Would Santa Have to Go?",
+      "category": "holiday",
+      "hook_type": "how-fast question",
+      "status": "published",
+      "due": "2026-12-14T16:00:00-06:00",
+      "due_youtube": "2026-12-14T16:45:00-06:00",
+      "pop_score": 10,
+      "qa": 35,
+      "duration": 25.98,
+      "buffer": {
+        "youtube": "6b1e3f172efac0defcfeccbc",
+        "tiktok": "6b1e3f1974fb133409378b0a"
+      },
+      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0016-v3.mp4"
+    },
+    {
+      "id": "0017",
+      "slug": "billion-dollar-stack",
+      "title": "How Tall Is a Billion Dollar Stack?",
+      "category": "money",
+      "hook_type": "how-tall question",
+      "status": "scheduled",
+      "due": "2026-12-15T10:00:00-06:00",
+      "due_youtube": "2026-12-15T11:00:00-06:00",
+      "pop_score": 10,
+      "qa": 35,
+      "duration": 20.92,
+      "buffer": {
+        "youtube": "6b1f6e66bee0e9daae1fb7ac",
+        "tiktok": "6b1f6e6e4e5641fbcc02364e"
+      },
+      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0017-v3.mp4",
+      "youtube": "failed: daily posting limit (YouTube now 1/day); TikTok-only, in week-1 compilation"
+    },
+    {
+      "id": "0018",
+      "slug": "snowman-weight",
+      "title": "How Heavy Is a Snowman?",
+      "category": "holiday",
+      "hook_type": "how-heavy question",
+      "status": "scheduled",
+      "due": "2026-12-15T16:00:00-06:00",
+      "due_youtube": "2026-12-15T17:00:00-06:00",
+      "pop_score": 9,
+      "qa": 34,
+      "duration": 22.52,
+      "buffer": {
+        "youtube": "6b1fd2b0e6111571e424ece9",
+        "tiktok": "6b1fd2c60b459dc07eec06cd"
+      },
+      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0018.mp4",
+      "youtube": "https://www.youtube.com/shorts/oGrNyRPofcY",
+      "sent_youtube": "2026-12-15T22:52:59Z"
+    },
+    {
+      "id": "0019",
+      "slug": "nfl-distance",
+      "title": "How Far Does an NFL Player Run?",
+      "category": "sports",
+      "hook_type": "how-far question",
+      "status": "scheduled",
+      "due": "2026-12-16T10:00:00-06:00",
+      "due_youtube": "2026-12-17T10:00:00-06:00",
+      "pop_score": 9,
+      "qa": 34,
+      "duration": 24.36,
+      "buffer": {
+        "youtube": "6b20605e95f1294aacdcfba2",
+        "tiktok": "6b20606693f8a271d93accb7"
+      },
+      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0019.mp4"
+    },
+    {
+      "id": "0020",
+      "slug": "lifetime-walk",
+      "title": "How Far Will You Walk in Your Life?",
+      "status": "scheduled",
+      "hook_style": "B",
+      "pop_score": 9,
+      "due_tiktok": "2026-12-16T19:00:00-06:00",
+      "due_youtube": "2026-12-18T10:10:00-06:00",
+      "buffer_tiktok": "6b2173a1f6b535b60798e21a",
+      "buffer_youtube": "6b21748d8bfa8ca86d502b03",
+      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0020-v2.mp4",
+      "seconds": 24.86,
+      "qa": 35,
+      "answer_pos": "A"
+    },
+    {
+      "id": "0021",
+      "slug": "trillion-seconds",
+      "title": "How Long Is a Trillion Seconds?",
+      "status": "scheduled",
+      "hook_style": "A",
+      "pop_score": 9,
+      "due_tiktok": "2026-12-17T10:00:00-06:00",
+      "due_youtube": "2026-12-19T10:25:00-06:00",
+      "buffer_tiktok": "6b21c473cb7ccd93779c4799",
+      "buffer_youtube": "6b21c47ecb7ccd93779c47c9",
+      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0021-v3.mp4",
+      "seconds": 25.47,
+      "qa": 35,
+      "answer_pos": "B",
+      "next": "cloud weight"
+    },
+    {
+      "id": "0022",
+      "slug": "cloud-weight",
+      "title": "How Much Does a Cloud Weigh?",
+      "status": "scheduled",
+      "hook_style": "B",
+      "answer_pos": "C",
+      "pop_score": 9,
+      "due_tiktok": "2026-12-17T19:00:00-06:00",
+      "due_youtube": "2026-12-21T10:55:00-06:00",
+      "buffer_tiktok": "6b22e52673b7df8d089491a5",
+      "buffer_youtube": "6b22e52f73b7df8d089496fb",
+      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0022.mp4",
+      "seconds": 23.68,
+      "qa": 35
+    },
+    {
+      "id": "0023",
+      "slug": "trees-vs-stars",
+      "title": "More Trees on Earth or Stars in Our Galaxy?",
+      "status": "scheduled",
+      "hook_style": "A",
+      "answer_pos": "A",
+      "pop_score": 9,
+      "due_tiktok": "2026-12-18T10:00:00-06:00",
+      "due_youtube": "2026-12-22T11:05:00-06:00",
+      "buffer_tiktok": "6b238b014de1011d29047fd1",
+      "buffer_youtube": "6b238b0a9e2b71323a2154b2",
+      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0023.mp4",
+      "seconds": 25.44,
+      "qa": 35
+    },
+    {
+      "id": "0024",
+      "slug": "fall-through-earth",
+      "category": "physics + planet",
+      "hook_type": "how-long-would-it-take",
+      "hook_style": "B",
+      "answer_pos": "B",
+      "title": "How Long to Fall Through the Earth?",
+      "status": "scheduled",
+      "created": "2026-12-17",
+      "seconds": 25.0,
+      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0024.mp4",
+      "buffer_post_ids": {
+        "tiktok": "6b242e59e9232525cb4fe06d",
+        "youtube": "6b242e5b390dd77b15fc4576"
+      },
+      "schedule": {
+        "tiktok": "2026-12-18T19:00:00-06:00",
+        "youtube": "2026-12-23T11:15:00-06:00"
+      },
+      "metrics": {}
     }
-   },
-   "metrics_updated": "2026-12-15"
-  },
-  {
-   "id": "0015",
-   "slug": "lifetime-hair",
-   "title": "How Much Hair Will You Grow in Your Life?",
-   "status": "published",
-   "due": "2026-12-14T10:00:00-06:00",
-   "due_youtube": "2026-12-14T10:45:00-06:00",
-   "pop_score": 10,
-   "buffer": {
-    "youtube": "6b1d9776e4127730e179ac2b",
-    "tiktok": "6b1d977ee4127730e179ae12"
-   },
-   "qa": 35,
-   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0015-v3.mp4",
-   "youtube": "https://www.youtube.com/shorts/I7ClpmKaVTA",
-   "tiktok": "https://tiktok.com/@pocketparadoxx/video/7719191159872048397",
-   "metrics": {
-    "tiktok": {
-     "views": 96,
-     "averageTimeWatched": 3.5
+  ],
+  "buffer": {
+    "organization_id": "6b157a18e16413a1c11a402c",
+    "account_timezone": "America/Chicago",
+    "channels": {
+      "youtube": "6b157a505ead0a865d335859",
+      "tiktok": "6b163ea55ead0a865d3ed267"
     }
-   },
-   "metrics_updated": "2026-12-15"
-  },
-  {
-   "id": "0016",
-   "slug": "santa-speed",
-   "title": "How Fast Would Santa Have to Go?",
-   "category": "holiday",
-   "hook_type": "how-fast question",
-   "status": "published",
-   "due": "2026-12-14T16:00:00-06:00",
-   "due_youtube": "2026-12-14T16:45:00-06:00",
-   "pop_score": 10,
-   "qa": 35,
-   "duration": 25.98,
-   "buffer": {
-    "youtube": "6b1e3f172efac0defcfeccbc",
-    "tiktok": "6b1e3f1974fb133409378b0a"
-   },
-   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0016-v3.mp4"
-  },
-  {
-   "id": "0017",
-   "slug": "billion-dollar-stack",
-   "title": "How Tall Is a Billion Dollar Stack?",
-   "category": "money",
-   "hook_type": "how-tall question",
-   "status": "scheduled",
-   "due": "2026-12-15T10:00:00-06:00",
-   "due_youtube": "2026-12-15T11:00:00-06:00",
-   "pop_score": 10,
-   "qa": 35,
-   "duration": 20.92,
-   "buffer": {
-    "youtube": "6b1f6e66bee0e9daae1fb7ac",
-    "tiktok": "6b1f6e6e4e5641fbcc02364e"
-   },
-   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0017-v3.mp4",
-   "youtube": "failed: daily posting limit (YouTube now 1/day); TikTok-only, in week-1 compilation"
-  },
-  {
-   "id": "0018",
-   "slug": "snowman-weight",
-   "title": "How Heavy Is a Snowman?",
-   "category": "holiday",
-   "hook_type": "how-heavy question",
-   "status": "scheduled",
-   "due": "2026-12-15T16:00:00-06:00",
-   "due_youtube": "2026-12-15T17:00:00-06:00",
-   "pop_score": 9,
-   "qa": 34,
-   "duration": 22.52,
-   "buffer": {
-    "youtube": "6b1fd2b0e6111571e424ece9",
-    "tiktok": "6b1fd2c60b459dc07eec06cd"
-   },
-   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0018.mp4",
-   "youtube": "https://www.youtube.com/shorts/oGrNyRPofcY",
-   "sent_youtube": "2026-12-15T22:52:59Z"
-  },
-  {
-   "id": "0019",
-   "slug": "nfl-distance",
-   "title": "How Far Does an NFL Player Run?",
-   "category": "sports",
-   "hook_type": "how-far question",
-   "status": "scheduled",
-   "due": "2026-12-16T10:00:00-06:00",
-   "due_youtube": "2026-12-17T10:00:00-06:00",
-   "pop_score": 9,
-   "qa": 34,
-   "duration": 24.36,
-   "buffer": {
-    "youtube": "6b20605e95f1294aacdcfba2",
-    "tiktok": "6b20606693f8a271d93accb7"
-   },
-   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0019.mp4"
-  },
-  {
-   "id": "0020",
-   "slug": "lifetime-walk",
-   "title": "How Far Will You Walk in Your Life?",
-   "status": "scheduled",
-   "hook_style": "B",
-   "pop_score": 9,
-   "due_tiktok": "2026-12-16T19:00:00-06:00",
-   "due_youtube": "2026-12-18T10:10:00-06:00",
-   "buffer_tiktok": "6b2173a1f6b535b60798e21a",
-   "buffer_youtube": "6b21748d8bfa8ca86d502b03",
-   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0020-v2.mp4",
-   "seconds": 24.86,
-   "qa": 35,
-   "answer_pos": "A"
-  },
-  {
-   "id": "0021",
-   "slug": "trillion-seconds",
-   "title": "How Long Is a Trillion Seconds?",
-   "status": "scheduled",
-   "hook_style": "A",
-   "pop_score": 9,
-   "due_tiktok": "2026-12-17T10:00:00-06:00",
-   "due_youtube": "2026-12-19T10:25:00-06:00",
-   "buffer_tiktok": "6b21c473cb7ccd93779c4799",
-   "buffer_youtube": "6b21c47ecb7ccd93779c47c9",
-   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0021-v3.mp4",
-   "seconds": 25.47,
-   "qa": 35,
-   "answer_pos": "B",
-   "next": "cloud weight"
-  },
-  {
-   "id": "0022",
-   "slug": "cloud-weight",
-   "title": "How Much Does a Cloud Weigh?",
-   "status": "scheduled",
-   "hook_style": "B",
-   "answer_pos": "C",
-   "pop_score": 9,
-   "due_tiktok": "2026-12-17T19:00:00-06:00",
-   "due_youtube": "2026-12-21T10:55:00-06:00",
-   "buffer_tiktok": "6b22e52673b7df8d089491a5",
-   "buffer_youtube": "6b22e52f73b7df8d089496fb",
-   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0022.mp4",
-   "seconds": 23.68,
-   "qa": 35
-  },
-  {
-   "id": "0023",
-   "slug": "trees-vs-stars",
-   "title": "More Trees on Earth or Stars in Our Galaxy?",
-   "status": "scheduled",
-   "hook_style": "A",
-   "answer_pos": "A",
-   "pop_score": 9,
-   "due_tiktok": "2026-12-18T10:00:00-06:00",
-   "due_youtube": "2026-12-22T11:05:00-06:00",
-   "buffer_tiktok": "6b238b014de1011d29047fd1",
-   "buffer_youtube": "6b238b0a9e2b71323a2154b2",
-   "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0023.mp4",
-   "seconds": 25.44,
-   "qa": 35
   }
- ],
- "buffer": {
-  "organization_id": "6b157a18e16413a1c11a402c",
-  "account_timezone": "America/Chicago",
-  "channels": {
-   "youtube": "6b157a505ead0a865d335859",
-   "tiktok": "6b163ea55ead0a865d3ed267"
-  }
- }
 }
