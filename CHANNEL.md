@@ -136,3 +136,6 @@ Log the score next to the idea in state/log.json ("pop_score"). After 3 days, co
 
 ## Seasonal split (EOD 2026-12-15 data: Santa = 629 TikTok views vs ~100 typical)
 - Until Dec 25, the daily TikTok-only "B" episode is a seasonal/trend topic from the SEASONAL / TREND bank (ideas.md); the YouTube "A" episode stays broad and evergreen. B episodes still follow the topic bar and answer rule, and tease next_up.md.
+
+## No weak opener (EOD 2026-12-16: snowman, hook 4/5 → 2.6 s avg watch, worst of the week)
+- The first 1.5 s must show the exact subject, close and clear. If the footage preview has no such clip, pick another topic from the bank; never ship a hook scored 4/5 because of a stock gap.

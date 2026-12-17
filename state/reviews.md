@@ -223,3 +223,10 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Keep: Ice Age twist as the last fact; rotating answer position.
 - Fixes for #022: (1) PIPELINE: "ANSWER C" gold chip on the reveal (auto from `correct`); (2) every line trimmed to one beat: 27.0 s first render → 23.7 s; (3) every clip literal: clouds for clouds, an elephant herd for "100 elephants", a storm with a funnel for "storm cloud". Pixabay rate-limited the first try (429); retried 30 min later.
 - QA #022: 35/35. 23.7 s. Topic from the new BROAD & UNIQUE bank; the next one switches format ("which is more").
+
+## 2026-12-16 · End of day (age 9)
+- TikTok: #019 NFL 139 views, 5.6 s avg (best evergreen TikTok watch time since gold); #018 snowman 84 views, 2.6 s (weakest hold); #017 billion stack 85, 4.2 s; #020 walking posted 19:03 CT (no data yet). Santa still leads at 633 / 7.3 s.
+- YouTube: #018 snowman 76 in about 12 h (weak); Santa 400, hair 465 (still climbing slowly). No Buffer YouTube post today (planned gap day for the morning move).
+- Reading: snowman lost both platforms, and its opener was the stock-gap shot (small Christmas-village snowmen, hook QA 4/5). NFL's honest "less than you think" answer held viewers longer.
+- Improvement: RULE "no weak opener": if Pixabay has no clear, close shot of the exact subject for the first 1.5 s, change the topic instead of shipping a 4/5 hook (CHANNEL.md).
+- ALERT for owner: two posts appeared on the channels that we did NOT make (Buffer shows them "via network", posted straight on the platform): (1) YouTube Short p_SFruBQO5A at 22:28 CT; (2) a TikTok photo post asking for donations (GoFundMe link) for a cat's eye surgery at 22:35 CT on @pocketparadoxx. If the owner didn't post these, the accounts may be compromised. Also: a manual YouTube upload may count toward the 1-per-24 h limit, so #019's YouTube post (Thu 10:00 CT) could fail; the next run checks and reposts it if so.

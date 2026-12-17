@@ -56,3 +56,4 @@ Written by the Sunday run. Newest first.
 _No data yet. The first review happens on the first Sunday after 7 episodes have been public for at least 48 hours._
 
 - 2026-12-15: TikTok breakout = seasonal/trend (Santa 629 views, 7.3 s, 27 likes vs ~100 typical). YouTube evergreen physical topics plateau around 590. Split: TikTok-only B episode = seasonal/trend, YouTube A = broad evergreen.
+- 2026-12-16: weak opener = weak hold on both platforms (snowman 2.6 s TikTok, 76 YT). Honest 'less than you think' answers (NFL) hold well (5.6 s).

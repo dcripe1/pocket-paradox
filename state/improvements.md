@@ -46,3 +46,4 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 - [x] Topic bar + BROAD & UNIQUE bank (owner: questions were lame). #021 v3 now teases 'How much does a cloud weigh?' instead of soda cans; end card over clouds.
 - [x] EOD 12-15: seasonal split (TikTok B = holiday/trend until Dec 25) + seasonal idea bank.
 - [x] ANSWER-letter chip on reveals (make_short.py). Pixabay 429 → wait and retry (send_later 30 min) instead of failing the run.
+- [x] EOD 12-16: 'no weak opener' rule (change topic rather than ship a stock-gap hook).
