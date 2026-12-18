@@ -1,3 +1,10 @@
+## 2026-12-17 EOD (age 10)
+- NEW #1 ON TIKTOK: #019 NFL "how far does a player run" = 716 views, 9.4 s avg watch (best ever), 72 likes (10% engagement). It passed Santa (637, 7.3 s, 28 likes). Both breakouts star a famous real-world figure (an NFL player, Santa) doing something you can picture, with a "less/more than you think" twist. Evergreen number topics sit at 70–120.
+- Today: #021 trillion seconds TikTok 19 views at about 13 h (5.1 s avg); #022 cloud (19:00) and #019 NFL YouTube: no data yet (Buffer refreshes daily).
+- TikTok time test (10:00 vs 19:00): so far 10:00 wins (NFL 716 / Santa 637 posted 16:06Z/22:04Z vs walking 71 at 19:03). Only 1 clean pair; keep testing to Dec 22.
+- YouTube: snowman 124, hair 492, Santa 427; gold 620, soda 623 still lead the evergreen ones.
+- Do more: SPORTS & FAMOUS-FIGURE topics on TikTok (NFL, Santa). Do less: abstract time spans (trillion seconds 19 views so far, walking 71). Test next: a sports B episode (Dec 18–19) vs a seasonal one.
+
 ## 2026-12-14 EOD
 - Physical objects keep winning on YouTube: gold 563 views by about 8 h (with Earths in the Sun 580 and ants 578, now the top 4 after billion seconds). The "you/body" topic heart got only 262; on TikTok, heart (3.0 s) and hair (3.5 s) have the lowest average watch times.
 - Rule: "you" topics only when the payoff is a physical picture (e.g. walking → "4 times around the Earth"), and at most 1 in 4 episodes.

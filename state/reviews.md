@@ -244,3 +244,10 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Fixes for #024: (1) back to a hard-number format ("how long") with a single big number reveal (42 minutes); (2) first render was 26.3 s, so 4 lines were cut to one beat each → 25.0 s; (3) the opener is a real Earth-from-space shot (the "no weak opener" rule), and the answer chip shows B.
 - QA #024: 34/35 (−1: the "freefall" clip is an indoor wind tunnel, not a real skydive). Facts checked in Python: π√(R/g) = 42.2 min; √(gR) = 7.9 km/s = 28,460 km/h ≈ 23× the speed of sound.
 - Scheduled: TikTok Fri Dec 18 19:00 CT (6b242e59e9232525cb4fe06d); YouTube Wed Dec 23 11:15 CT (6b242e5b390dd77b15fc4576).
+
+## 2026-12-17 · End of day (age 10)
+- Today: #019 NFL YouTube (sent 10:06 CT) and #021 trillion seconds TikTok (10:06), #022 cloud TikTok (19:02). Buffer metrics: trillion seconds TikTok 19 views, 5.1 s avg at about 13 h; the other two have no data yet. No failed posts.
+- Breakout: #019 NFL TikTok (posted yesterday 10:06) climbed to 716 views, 9.4 s avg watch, 72 likes: the best TikTok so far (Santa 637 / 7.3 s). #020 walking (19:00 slot) 71 views / 4.3 s.
+- Did today's test answer? Seasonal-vs-evergreen B: NFL (evergreen sports) beat the seasonal snowman 716 vs 88, so "seasonal" alone isn't the driver; a famous real-world figure with a picture-able action is. Time test: 10:00 ahead so far (1 pair); continue to Dec 22.
+- Improvement: CHANNEL.md "Sports & famous-figure lane" (TikTok B alternates seasonal / sports) + a SPORTS bank of 6 checked ideas in ideas.md, ranked first for B. insights.md Do more / Do less / Test next updated.
+- Owner's own posts (not pipeline): the cat YouTube Short is at 1,072 views / 102 likes, the TikTok photo at 129 views. Metrics written to log.json for 34 posts.

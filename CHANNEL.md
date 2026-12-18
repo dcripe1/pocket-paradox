@@ -139,3 +139,8 @@ Log the score next to the idea in state/log.json ("pop_score"). After 3 days, co
 
 ## No weak opener (EOD 2026-12-16: snowman, hook 4/5 → 2.6 s avg watch, worst of the week)
 - The first 1.5 s must show the exact subject, close and clear. If the footage preview has no such clip, pick another topic from the bank; never ship a hook scored 4/5 because of a stock gap.
+
+## Sports & famous-figure lane (EOD 2026-12-17: NFL 716 TikTok views / 9.4 s avg, Santa 637 / 7.3 s; everything else 70–120)
+- On TikTok, the TikTok-only "B" episode alternates: seasonal (until Dec 25) one day, SPORTS / famous-figure the next (an athlete, a game, a famous person or character doing something you can picture). Keep the "less/more than you think" twist that made NFL work.
+- YouTube "A" stays on the BROAD & UNIQUE bank. A sports topic may take the A slot if it scores higher on the popularity checklist.
+- Check every sports number against an official or widely cited source (league tracking data, WSJ study); say "about" and give the source in the YouTube description.

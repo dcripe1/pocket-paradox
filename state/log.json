@@ -56,24 +56,96 @@
       "note": "Posted now (11:47 AM CT) at owner request after the 10 AM slot was missed.",
       "tiktok_url": "https://tiktok.com/@pocketparadoxx/video/7716991218709810446",
       "metrics": {
-        "tiktok": {
-          "reactions": 0,
-          "comments": 0,
-          "engagementRate": 0,
-          "views": 89,
-          "shares": 0,
-          "reach": 87,
-          "totalTimeWatched": 6.2,
-          "averageTimeWatched": 3.72
-        },
-        "youtube": {
-          "reactions": 0,
-          "comments": 0,
-          "engagementRate": 0,
-          "views": 61
-        }
+        "tiktok": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 0,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 89,
+            "unit": "count"
+          },
+          {
+            "type": "shares",
+            "name": "Shares",
+            "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "reach",
+            "name": "Reach",
+            "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+            "value": 87,
+            "unit": "count"
+          },
+          {
+            "type": "totalTimeWatched",
+            "name": "Watch Time (min)",
+            "description": "The total time people spent watching your video, added up over every view.",
+            "value": 5.47,
+            "unit": "count"
+          },
+          {
+            "type": "averageTimeWatched",
+            "name": "Avg. Watch Time (sec)",
+            "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+            "value": 3.28,
+            "unit": "count"
+          }
+        ],
+        "youtube": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 0,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 65,
+            "unit": "count"
+          }
+        ]
       },
-      "metrics_updated": "2026-12-14"
+      "metrics_updated": "2026-12-17"
     },
     {
       "id": "0004",
@@ -95,24 +167,96 @@
       "published_at": "2026-12-09T01:44:10Z",
       "tiktok_url": "https://tiktok.com/@pocketparadoxx/video/7717114076832288014",
       "metrics": {
-        "tiktok": {
-          "reactions": 0,
-          "comments": 0,
-          "engagementRate": 0,
-          "views": 90,
-          "shares": 0,
-          "reach": 89,
-          "totalTimeWatched": 7.53,
-          "averageTimeWatched": 4.52
-        },
-        "youtube": {
-          "reactions": 4,
-          "comments": 0,
-          "engagementRate": 0.84,
-          "views": 475
-        }
+        "tiktok": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 0,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 92,
+            "unit": "count"
+          },
+          {
+            "type": "shares",
+            "name": "Shares",
+            "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "reach",
+            "name": "Reach",
+            "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+            "value": 91,
+            "unit": "count"
+          },
+          {
+            "type": "totalTimeWatched",
+            "name": "Watch Time (min)",
+            "description": "The total time people spent watching your video, added up over every view.",
+            "value": 7.58,
+            "unit": "count"
+          },
+          {
+            "type": "averageTimeWatched",
+            "name": "Avg. Watch Time (sec)",
+            "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+            "value": 4.46,
+            "unit": "count"
+          }
+        ],
+        "youtube": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+            "value": 4,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 0.84,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 475,
+            "unit": "count"
+          }
+        ]
       },
-      "metrics_updated": "2026-12-14"
+      "metrics_updated": "2026-12-17"
     },
     {
       "id": "0005",
@@ -133,24 +277,96 @@
       "published_at": "2026-12-09T17:35:03Z",
       "note": "Posted now (11:35 AM CT) at owner request after the 10 AM slot was missed.",
       "metrics": {
-        "tiktok": {
-          "reactions": 2,
-          "comments": 1,
-          "engagementRate": 1.64,
-          "views": 183,
-          "shares": 0,
-          "reach": 180,
-          "totalTimeWatched": 24.13,
-          "averageTimeWatched": 7.2
-        },
-        "youtube": {
-          "reactions": 1,
-          "comments": 2,
-          "engagementRate": 0.82,
-          "views": 367
-        }
+        "tiktok": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+            "value": 2,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 1,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 1.63,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 184,
+            "unit": "count"
+          },
+          {
+            "type": "shares",
+            "name": "Shares",
+            "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "reach",
+            "name": "Reach",
+            "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+            "value": 180,
+            "unit": "count"
+          },
+          {
+            "type": "totalTimeWatched",
+            "name": "Watch Time (min)",
+            "description": "The total time people spent watching your video, added up over every view.",
+            "value": 24.13,
+            "unit": "count"
+          },
+          {
+            "type": "averageTimeWatched",
+            "name": "Avg. Watch Time (sec)",
+            "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+            "value": 7.2,
+            "unit": "count"
+          }
+        ],
+        "youtube": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+            "value": 1,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 2,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 0.82,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 368,
+            "unit": "count"
+          }
+        ]
       },
-      "metrics_updated": "2026-12-14"
+      "metrics_updated": "2026-12-17"
     },
     {
       "id": "0006",
@@ -169,24 +385,96 @@
       "seconds": 24.1,
       "note": "Meant for 4 PM CT; worker restart delayed it to 5:32 PM CT (posted immediately). Buffer accepted a 3rd post within 24 h, so the 2/24h limit is not strict.",
       "metrics": {
-        "tiktok": {
-          "reactions": 0,
-          "comments": 0,
-          "engagementRate": 0,
-          "views": 121,
-          "shares": 0,
-          "reach": 121,
-          "totalTimeWatched": 14.43,
-          "averageTimeWatched": 6.56
-        },
-        "youtube": {
-          "reactions": 0,
-          "comments": 0,
-          "engagementRate": 0,
-          "views": 7
-        }
+        "tiktok": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 0,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 122,
+            "unit": "count"
+          },
+          {
+            "type": "shares",
+            "name": "Shares",
+            "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "reach",
+            "name": "Reach",
+            "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+            "value": 121,
+            "unit": "count"
+          },
+          {
+            "type": "totalTimeWatched",
+            "name": "Watch Time (min)",
+            "description": "The total time people spent watching your video, added up over every view.",
+            "value": 14.43,
+            "unit": "count"
+          },
+          {
+            "type": "averageTimeWatched",
+            "name": "Avg. Watch Time (sec)",
+            "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+            "value": 6.56,
+            "unit": "count"
+          }
+        ],
+        "youtube": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 0,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 8,
+            "unit": "count"
+          }
+        ]
       },
-      "metrics_updated": "2026-12-14"
+      "metrics_updated": "2026-12-17"
     },
     {
       "id": "0007",
@@ -205,24 +493,96 @@
       "qa_total": 34,
       "seconds": 23.2,
       "metrics": {
-        "tiktok": {
-          "reactions": 0,
-          "comments": 0,
-          "engagementRate": 0,
-          "views": 121,
-          "shares": 0,
-          "reach": 115,
-          "totalTimeWatched": 13.18,
-          "averageTimeWatched": 5.95
-        },
-        "youtube": {
-          "reactions": 10,
-          "comments": 0,
-          "engagementRate": 0.97,
-          "views": 1027
-        }
+        "tiktok": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+            "value": 1,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 0.82,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 122,
+            "unit": "count"
+          },
+          {
+            "type": "shares",
+            "name": "Shares",
+            "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "reach",
+            "name": "Reach",
+            "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+            "value": 115,
+            "unit": "count"
+          },
+          {
+            "type": "totalTimeWatched",
+            "name": "Watch Time (min)",
+            "description": "The total time people spent watching your video, added up over every view.",
+            "value": 13.35,
+            "unit": "count"
+          },
+          {
+            "type": "averageTimeWatched",
+            "name": "Avg. Watch Time (sec)",
+            "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+            "value": 5.98,
+            "unit": "count"
+          }
+        ],
+        "youtube": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+            "value": 10,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 0.97,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 1031,
+            "unit": "count"
+          }
+        ]
       },
-      "metrics_updated": "2026-12-14"
+      "metrics_updated": "2026-12-17"
     },
     {
       "id": "0008",
@@ -241,24 +601,96 @@
       "qa_total": 35,
       "seconds": 24.5,
       "metrics": {
-        "tiktok": {
-          "reactions": 0,
-          "comments": 0,
-          "engagementRate": 0,
-          "views": 104,
-          "shares": 0,
-          "reach": 102,
-          "totalTimeWatched": 10.57,
-          "averageTimeWatched": 5.62
-        },
-        "youtube": {
-          "reactions": 7,
-          "comments": 0,
-          "engagementRate": 1.49,
-          "views": 471
-        }
+        "tiktok": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 0,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 105,
+            "unit": "count"
+          },
+          {
+            "type": "shares",
+            "name": "Shares",
+            "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "reach",
+            "name": "Reach",
+            "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+            "value": 102,
+            "unit": "count"
+          },
+          {
+            "type": "totalTimeWatched",
+            "name": "Watch Time (min)",
+            "description": "The total time people spent watching your video, added up over every view.",
+            "value": 10.6,
+            "unit": "count"
+          },
+          {
+            "type": "averageTimeWatched",
+            "name": "Avg. Watch Time (sec)",
+            "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+            "value": 5.58,
+            "unit": "count"
+          }
+        ],
+        "youtube": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+            "value": 7,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 1.47,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 475,
+            "unit": "count"
+          }
+        ]
       },
-      "metrics_updated": "2026-12-14"
+      "metrics_updated": "2026-12-17"
     },
     {
       "id": "0009",
@@ -272,24 +704,96 @@
       },
       "qa": 35,
       "metrics": {
-        "tiktok": {
-          "reactions": 0,
-          "comments": 0,
-          "engagementRate": 0,
-          "views": 97,
-          "shares": 0,
-          "reach": 95,
-          "totalTimeWatched": 9.78,
-          "averageTimeWatched": 5.76
-        },
-        "youtube": {
-          "reactions": 1,
-          "comments": 0,
-          "engagementRate": 0.77,
-          "views": 130
-        }
+        "tiktok": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 0,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 98,
+            "unit": "count"
+          },
+          {
+            "type": "shares",
+            "name": "Shares",
+            "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "reach",
+            "name": "Reach",
+            "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+            "value": 96,
+            "unit": "count"
+          },
+          {
+            "type": "totalTimeWatched",
+            "name": "Watch Time (min)",
+            "description": "The total time people spent watching your video, added up over every view.",
+            "value": 9.83,
+            "unit": "count"
+          },
+          {
+            "type": "averageTimeWatched",
+            "name": "Avg. Watch Time (sec)",
+            "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+            "value": 5.68,
+            "unit": "count"
+          }
+        ],
+        "youtube": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+            "value": 1,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 0.67,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 150,
+            "unit": "count"
+          }
+        ]
       },
-      "metrics_updated": "2026-12-14"
+      "metrics_updated": "2026-12-17"
     },
     {
       "id": "0010",
@@ -306,24 +810,96 @@
       "tiktok": "https://tiktok.com/@pocketparadoxx/video/7718169909422771470",
       "note": "YouTube hit Buffer 2-per-24h limit at 16:00; re-posted 16:02 CT",
       "metrics": {
-        "youtube": {
-          "reactions": 4,
-          "comments": 0,
-          "engagementRate": 0.69,
-          "views": 576
-        },
-        "tiktok": {
-          "reactions": 1,
-          "comments": 0,
-          "engagementRate": 0.93,
-          "views": 107,
-          "shares": 0,
-          "reach": 94,
-          "totalTimeWatched": 9.1,
-          "averageTimeWatched": 5.06
-        }
+        "youtube": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+            "value": 4,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 0.64,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 623,
+            "unit": "count"
+          }
+        ],
+        "tiktok": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+            "value": 2,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 1.85,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 108,
+            "unit": "count"
+          },
+          {
+            "type": "shares",
+            "name": "Shares",
+            "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "reach",
+            "name": "Reach",
+            "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+            "value": 94,
+            "unit": "count"
+          },
+          {
+            "type": "totalTimeWatched",
+            "name": "Watch Time (min)",
+            "description": "The total time people spent watching your video, added up over every view.",
+            "value": 9.15,
+            "unit": "count"
+          },
+          {
+            "type": "averageTimeWatched",
+            "name": "Avg. Watch Time (sec)",
+            "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+            "value": 5.04,
+            "unit": "count"
+          }
+        ]
       },
-      "metrics_updated": "2026-12-14"
+      "metrics_updated": "2026-12-17"
     },
     {
       "id": "0011",
@@ -340,24 +916,96 @@
       "due_youtube": "2026-12-12T10:15:00-06:00",
       "youtube": "https://www.youtube.com/shorts/3hVEC2kOZ2A",
       "metrics": {
-        "youtube": {
-          "reactions": 8,
-          "comments": 0,
-          "engagementRate": 1.27,
-          "views": 578
-        },
-        "tiktok": {
-          "reactions": 0,
-          "comments": 0,
-          "engagementRate": 0,
-          "views": 47,
-          "shares": 0,
-          "reach": 38,
-          "totalTimeWatched": 4.92,
-          "averageTimeWatched": 5.57
-        }
+        "youtube": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+            "value": 8,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 1.36,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 587,
+            "unit": "count"
+          }
+        ],
+        "tiktok": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+            "value": 1,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 2.04,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 49,
+            "unit": "count"
+          },
+          {
+            "type": "shares",
+            "name": "Shares",
+            "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "reach",
+            "name": "Reach",
+            "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+            "value": 47,
+            "unit": "count"
+          },
+          {
+            "type": "totalTimeWatched",
+            "name": "Watch Time (min)",
+            "description": "The total time people spent watching your video, added up over every view.",
+            "value": 5.22,
+            "unit": "count"
+          },
+          {
+            "type": "averageTimeWatched",
+            "name": "Avg. Watch Time (sec)",
+            "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+            "value": 5.7,
+            "unit": "count"
+          }
+        ]
       },
-      "metrics_updated": "2026-12-15"
+      "metrics_updated": "2026-12-17"
     },
     {
       "id": "0012",
@@ -373,24 +1021,96 @@
       "qa": 35,
       "due_youtube": "2026-12-12T16:15:00-06:00",
       "metrics": {
-        "youtube": {
-          "reactions": 7,
-          "comments": 0,
-          "engagementRate": 1.17,
-          "views": 580
-        },
-        "tiktok": {
-          "reactions": 1,
-          "comments": 0,
-          "engagementRate": 0.86,
-          "views": 117,
-          "shares": 0,
-          "reach": 47,
-          "totalTimeWatched": 9.57,
-          "averageTimeWatched": 4.55
-        }
+        "youtube": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+            "value": 7,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 1.18,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 591,
+            "unit": "count"
+          }
+        ],
+        "tiktok": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+            "value": 2,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 1.68,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 119,
+            "unit": "count"
+          },
+          {
+            "type": "shares",
+            "name": "Shares",
+            "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "reach",
+            "name": "Reach",
+            "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+            "value": 114,
+            "unit": "count"
+          },
+          {
+            "type": "totalTimeWatched",
+            "name": "Watch Time (min)",
+            "description": "The total time people spent watching your video, added up over every view.",
+            "value": 9.88,
+            "unit": "count"
+          },
+          {
+            "type": "averageTimeWatched",
+            "name": "Avg. Watch Time (sec)",
+            "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+            "value": 4.57,
+            "unit": "count"
+          }
+        ]
       },
-      "metrics_updated": "2026-12-15"
+      "metrics_updated": "2026-12-17"
     },
     {
       "id": "0013",
@@ -408,24 +1128,96 @@
       "youtube": "https://www.youtube.com/shorts/zVfxZTdAOa4",
       "tiktok": "https://tiktok.com/@pocketparadoxx/video/7718819910486412558",
       "metrics": {
-        "youtube": {
-          "reactions": 2,
-          "comments": 0,
-          "engagementRate": 0,
-          "views": 262
-        },
-        "tiktok": {
-          "reactions": 0,
-          "comments": 0,
-          "engagementRate": 0,
-          "views": 83,
-          "shares": 0,
-          "reach": 0,
-          "totalTimeWatched": 4.07,
-          "averageTimeWatched": 3.03
-        }
+        "youtube": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+            "value": 2,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 0.68,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 293,
+            "unit": "count"
+          }
+        ],
+        "tiktok": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+            "value": 1,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 1.18,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 85,
+            "unit": "count"
+          },
+          {
+            "type": "shares",
+            "name": "Shares",
+            "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "reach",
+            "name": "Reach",
+            "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+            "value": 83,
+            "unit": "count"
+          },
+          {
+            "type": "totalTimeWatched",
+            "name": "Watch Time (min)",
+            "description": "The total time people spent watching your video, added up over every view.",
+            "value": 4.72,
+            "unit": "count"
+          },
+          {
+            "type": "averageTimeWatched",
+            "name": "Avg. Watch Time (sec)",
+            "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+            "value": 3.15,
+            "unit": "count"
+          }
+        ]
       },
-      "metrics_updated": "2026-12-15"
+      "metrics_updated": "2026-12-17"
     },
     {
       "id": "0014",
@@ -441,24 +1233,96 @@
       },
       "qa": 35,
       "metrics": {
-        "youtube": {
-          "reactions": 6,
-          "comments": 0,
-          "engagementRate": 0,
-          "views": 563
-        },
-        "tiktok": {
-          "reactions": 0,
-          "comments": 0,
-          "engagementRate": 0,
-          "views": 113,
-          "shares": 0,
-          "reach": 0,
-          "totalTimeWatched": 0.08,
-          "averageTimeWatched": 6.21
-        }
+        "youtube": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+            "value": 7,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 1.13,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 620,
+            "unit": "count"
+          }
+        ],
+        "tiktok": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+            "value": 1,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 0.87,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 115,
+            "unit": "count"
+          },
+          {
+            "type": "shares",
+            "name": "Shares",
+            "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "reach",
+            "name": "Reach",
+            "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+            "value": 113,
+            "unit": "count"
+          },
+          {
+            "type": "totalTimeWatched",
+            "name": "Watch Time (min)",
+            "description": "The total time people spent watching your video, added up over every view.",
+            "value": 12.23,
+            "unit": "count"
+          },
+          {
+            "type": "averageTimeWatched",
+            "name": "Avg. Watch Time (sec)",
+            "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+            "value": 6.07,
+            "unit": "count"
+          }
+        ]
       },
-      "metrics_updated": "2026-12-15"
+      "metrics_updated": "2026-12-17"
     },
     {
       "id": "0015",
@@ -477,12 +1341,96 @@
       "youtube": "https://www.youtube.com/shorts/I7ClpmKaVTA",
       "tiktok": "https://tiktok.com/@pocketparadoxx/video/7719191159872048397",
       "metrics": {
-        "tiktok": {
-          "views": 96,
-          "averageTimeWatched": 3.5
-        }
+        "tiktok": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+            "value": 1,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 0.87,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 115,
+            "unit": "count"
+          },
+          {
+            "type": "shares",
+            "name": "Shares",
+            "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "reach",
+            "name": "Reach",
+            "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+            "value": 106,
+            "unit": "count"
+          },
+          {
+            "type": "totalTimeWatched",
+            "name": "Watch Time (min)",
+            "description": "The total time people spent watching your video, added up over every view.",
+            "value": 7.92,
+            "unit": "count"
+          },
+          {
+            "type": "averageTimeWatched",
+            "name": "Avg. Watch Time (sec)",
+            "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+            "value": 3.87,
+            "unit": "count"
+          }
+        ],
+        "youtube": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+            "value": 3,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 0.61,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 492,
+            "unit": "count"
+          }
+        ]
       },
-      "metrics_updated": "2026-12-15"
+      "metrics_updated": "2026-12-17"
     },
     {
       "id": "0016",
@@ -500,7 +1448,98 @@
         "youtube": "6b1e3f172efac0defcfeccbc",
         "tiktok": "6b1e3f1974fb133409378b0a"
       },
-      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0016-v3.mp4"
+      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0016-v3.mp4",
+      "metrics": {
+        "youtube": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+            "value": 3,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 0.7,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 427,
+            "unit": "count"
+          }
+        ],
+        "tiktok": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+            "value": 28,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 4.4,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 637,
+            "unit": "count"
+          },
+          {
+            "type": "shares",
+            "name": "Shares",
+            "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "reach",
+            "name": "Reach",
+            "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+            "value": 584,
+            "unit": "count"
+          },
+          {
+            "type": "totalTimeWatched",
+            "name": "Watch Time (min)",
+            "description": "The total time people spent watching your video, added up over every view.",
+            "value": 83.45,
+            "unit": "count"
+          },
+          {
+            "type": "averageTimeWatched",
+            "name": "Avg. Watch Time (sec)",
+            "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+            "value": 7.26,
+            "unit": "count"
+          }
+        ]
+      },
+      "metrics_updated": "2026-12-17"
     },
     {
       "id": "0017",
@@ -519,7 +1558,98 @@
         "tiktok": "6b1f6e6e4e5641fbcc02364e"
       },
       "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0017-v3.mp4",
-      "youtube": "failed: daily posting limit (YouTube now 1/day); TikTok-only, in week-1 compilation"
+      "youtube": "failed: daily posting limit (YouTube now 1/day); TikTok-only, in week-1 compilation",
+      "metrics": {
+        "youtube": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 0,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 0,
+            "unit": "count"
+          }
+        ],
+        "tiktok": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 0,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 86,
+            "unit": "count"
+          },
+          {
+            "type": "shares",
+            "name": "Shares",
+            "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "reach",
+            "name": "Reach",
+            "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+            "value": 80,
+            "unit": "count"
+          },
+          {
+            "type": "totalTimeWatched",
+            "name": "Watch Time (min)",
+            "description": "The total time people spent watching your video, added up over every view.",
+            "value": 7.05,
+            "unit": "count"
+          },
+          {
+            "type": "averageTimeWatched",
+            "name": "Avg. Watch Time (sec)",
+            "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+            "value": 4.36,
+            "unit": "count"
+          }
+        ]
+      },
+      "metrics_updated": "2026-12-17"
     },
     {
       "id": "0018",
@@ -539,7 +1669,98 @@
       },
       "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0018.mp4",
       "youtube": "https://www.youtube.com/shorts/oGrNyRPofcY",
-      "sent_youtube": "2026-12-15T22:52:59Z"
+      "sent_youtube": "2026-12-15T22:52:59Z",
+      "metrics": {
+        "youtube": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 0,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 124,
+            "unit": "count"
+          }
+        ],
+        "tiktok": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 0,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 88,
+            "unit": "count"
+          },
+          {
+            "type": "shares",
+            "name": "Shares",
+            "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "reach",
+            "name": "Reach",
+            "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "totalTimeWatched",
+            "name": "Watch Time (min)",
+            "description": "The total time people spent watching your video, added up over every view.",
+            "value": 4.45,
+            "unit": "count"
+          },
+          {
+            "type": "averageTimeWatched",
+            "name": "Avg. Watch Time (sec)",
+            "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+            "value": 2.73,
+            "unit": "count"
+          }
+        ]
+      },
+      "metrics_updated": "2026-12-17"
     },
     {
       "id": "0019",
@@ -557,7 +1778,98 @@
         "youtube": "6b20605e95f1294aacdcfba2",
         "tiktok": "6b20606693f8a271d93accb7"
       },
-      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0019.mp4"
+      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0019.mp4",
+      "metrics": {
+        "youtube": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on YouTube. This shows how many people reacted to your post.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 0,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 0,
+            "unit": "count"
+          }
+        ],
+        "tiktok": [
+          {
+            "type": "reactions",
+            "name": "Reactions",
+            "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+            "value": 72,
+            "unit": "count"
+          },
+          {
+            "type": "comments",
+            "name": "Comments",
+            "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "engagementRate",
+            "name": "Eng. Rate",
+            "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+            "value": 10.06,
+            "unit": "percentage"
+          },
+          {
+            "type": "views",
+            "name": "Video Views",
+            "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+            "value": 716,
+            "unit": "count"
+          },
+          {
+            "type": "shares",
+            "name": "Shares",
+            "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "reach",
+            "name": "Reach",
+            "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "type": "totalTimeWatched",
+            "name": "Watch Time (min)",
+            "description": "The total time people spent watching your video, added up over every view.",
+            "value": 120.42,
+            "unit": "count"
+          },
+          {
+            "type": "averageTimeWatched",
+            "name": "Avg. Watch Time (sec)",
+            "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+            "value": 9.4,
+            "unit": "count"
+          }
+        ]
+      },
+      "metrics_updated": "2026-12-17"
     },
     {
       "id": "0020",

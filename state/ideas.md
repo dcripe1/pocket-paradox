@@ -17,6 +17,14 @@
 
 - [x used #015] How much hair does your head grow in a lifetime? (~1,200 km combined; 35 m a day)
 
+## SPORTS & FAMOUS-FIGURE bank (EOD 2026-12-17: NFL = best TikTok ever, 716 views / 9.4 s) — rank FIRST for the TikTok-only B slot on non-seasonal days
+- How many minutes of actual action are in a 3-hour NFL game? (about 11 min; WSJ 2010 study). "Less than you think" twist, the NFL follow-up.
+- How long does a 100 mph fastball take to reach home plate? (about 0.4 s; 55 ft from release ÷ 44.7 m/s ≈ 0.38 s; blinking takes about 0.3 s)
+- How far does a pro soccer player run in one match? (about 10–13 km; midfielders most)
+- How far does an NBA player run in a game? (about 4 km / 2.5 miles, NBA tracking)
+- How many calories does a Tour de France rider burn in a mountain stage? (about 6,000–8,000 kcal ≈ 25+ cheeseburgers; check the number in Python)
+- How heavy is the Stanley Cup? (about 15.5 kg / 34.5 lb)
+
 ## SEASONAL / TREND bank for the TikTok-only "B" episode (until Dec 25; Santa got 5× normal TikTok views)
 - If you stacked every real Christmas tree Americans buy in a year, how high would it reach? (~25–30 million trees × ~2 m ≈ 54,000 km: past the satellites, and 1.3× around the Earth laid flat; check sources, use a range)
 - How many cookies would Santa eat in one night? (one per home with kids... use a range; ~calories → years of eating)

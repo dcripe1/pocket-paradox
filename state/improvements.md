@@ -48,3 +48,4 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 - [x] ANSWER-letter chip on reveals (make_short.py). Pixabay 429 → wait and retry (send_later 30 min) instead of failing the run.
 - [x] EOD 12-16: 'no weak opener' rule (change topic rather than ship a stock-gap hook).
 - [x] Media cleanup rule: never git rm a file a scheduled post still references (YouTube lags TikTok by days).
+- [x] EOD 12-17: Sports & famous-figure lane for the TikTok B slot (NFL 716 views / 9.4 s = best TikTok ever); sports idea bank ranked first for B on non-seasonal days.
