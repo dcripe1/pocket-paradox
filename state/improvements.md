@@ -49,3 +49,5 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 - [x] EOD 12-16: 'no weak opener' rule (change topic rather than ship a stock-gap hook).
 - [x] Media cleanup rule: never git rm a file a scheduled post still references (YouTube lags TikTok by days).
 - [x] EOD 12-17: Sports & famous-figure lane for the TikTok B slot (NFL 716 views / 9.4 s = best TikTok ever); sports idea bank ranked first for B on non-seasonal days.
+- [x] 12-18: footage-first topic check: preview the footage BEFORE finishing the script; the fastball idea was swapped for soccer because Pixabay has no pitcher clip (no weak opener). Trimmed #025 from 25.7 to 25.1 s.
+- [ ] Next-up text on the end card wraps to 2 lines over 34 characters: keep `next` at 34 characters or fewer, or shrink the font automatically (pipeline).

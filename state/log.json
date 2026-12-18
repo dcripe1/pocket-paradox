@@ -1957,6 +1957,50 @@
         "youtube": "2026-12-23T11:15:00-06:00"
       },
       "metrics": {}
+    },
+    {
+      "id": "0025",
+      "slug": "people-ever-lived",
+      "category": "people + history",
+      "hook_type": "how-many question",
+      "hook_style": "A",
+      "answer_pos": "C",
+      "title": "How Many People Have EVER Lived?",
+      "status": "scheduled",
+      "created": "2026-12-18",
+      "seconds": 25.1,
+      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0025.mp4",
+      "buffer_post_ids": {
+        "tiktok": "6b2583fb6fd6c774bcc2e723",
+        "youtube": "6b25840944cf8408dadd6ee7"
+      },
+      "schedule": {
+        "tiktok": "2026-12-19T10:00:00-06:00",
+        "youtube": "2026-12-24T11:25:00-06:00"
+      },
+      "metrics": {}
+    },
+    {
+      "id": "0026",
+      "slug": "soccer-run",
+      "category": "sports",
+      "lane": "B (sports)",
+      "hook_type": "how-far question",
+      "hook_style": "B",
+      "answer_pos": "A",
+      "title": "How Far Does a Pro Soccer Player Run in One Game?",
+      "status": "scheduled",
+      "created": "2026-12-18",
+      "seconds": 24.1,
+      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0026.mp4",
+      "buffer_post_ids": {
+        "tiktok": "6b25840d2b182f5020bfc060",
+        "youtube": "skipped (TikTok-only)"
+      },
+      "schedule": {
+        "tiktok": "2026-12-19T19:00:00-06:00"
+      },
+      "metrics": {}
     }
   ],
   "buffer": {

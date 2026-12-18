@@ -1,0 +1,104 @@
+{
+ "id": "0025",
+ "slug": "people-ever-lived",
+ "category": "people + history",
+ "hook_type": "how-many question",
+ "hook_style": "A",
+ "pop_score": 9,
+ "title": "How Many People Have EVER Lived?",
+ "tiktok_caption": "Everyone who has ever lived on Earth. How many people is that? 👇 #history #humans #mindblown #funfacts",
+ "description": "Count every person who has ever been born on Earth. How many is that? About 117 billion.\n\nThe Population Reference Bureau estimates about 117 billion people have been born since modern humans appeared around 190,000 years ago. About 8 billion are alive today, roughly 7% of everyone who has ever lived. So for every person alive now, about 14 lived before us. It's an estimate: early population numbers are educated guesses.\n\nGot it right? Comment yes or no. Next up: how fast are you spinning right now? Subscribe so you don't miss it.\n\n#Shorts #history #humans #mindblown #funfacts\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": [
+  "people ever lived",
+  "world population",
+  "history facts",
+  "humans",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "say": "Everyone who has ever lived on Earth. How many people is that?",
+   "visual": {
+    "type": "title",
+    "text": "Everyone who *ever* lived: how many?"
+   },
+   "footage": [
+    "crowd walking city"
+   ]
+  },
+  {
+   "say": "A trillion? Fifteen billion? Or a hundred seventeen billion?",
+   "visual": {
+    "type": "options",
+    "question": "People ever born on Earth...",
+    "options": [
+     "About 1 trillion",
+     "About 15 billion",
+     "About 117 billion"
+    ],
+    "correct": 2
+   },
+   "footage": [
+    "ancient ruins"
+   ]
+  },
+  {
+   "say": "Lock it in.",
+   "visual": {
+    "type": "countdown",
+    "seconds": 3
+   },
+   "pause_after": 0.05,
+   "footage": [
+    "cave painting"
+   ]
+  },
+  {
+   "say": "About one hundred seventeen billion people.",
+   "reveal": true,
+   "visual": {
+    "type": "big",
+    "above": "people ever born",
+    "value": "117 billion",
+    "below": "*since about 190,000 years ago*"
+   },
+   "footage": [
+    "huge crowd concert"
+   ]
+  },
+  {
+   "say": "Everyone alive today is only about seven percent of them.",
+   "visual": {
+    "type": "big",
+    "above": "alive right now",
+    "value": "7%",
+    "below": "*about 8 billion of us*"
+   },
+   "footage": [
+    "busy street pedestrians"
+   ]
+  },
+  {
+   "say": "For every person alive, fourteen lived before us.",
+   "visual": {
+    "type": "big",
+    "above": "for every person alive",
+    "value": "14",
+    "below": "*lived and died before you*"
+   },
+   "footage": [
+    "old cemetery"
+   ]
+  },
+  {
+   "say": "Got it right? Comment yes or no. Next: how fast are you spinning right now? Subscribe.",
+   "visual": {
+    "type": "comment",
+    "next": "How fast are you *spinning* right now?"
+   },
+   "footage": [
+    "earth rotating"
+   ]
+  }
+ ]
+}

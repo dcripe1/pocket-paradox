@@ -1,0 +1,104 @@
+{
+ "id": "0026",
+ "slug": "soccer-run",
+ "category": "sports",
+ "hook_type": "how-far question",
+ "hook_style": "B",
+ "pop_score": 9,
+ "title": "How Far Does a Pro Soccer Player Run in One Game?",
+ "tiktok_caption": "A pro soccer player, one 90-minute match. How far do they actually run? 👇 #soccer #football #sports #mindblown",
+ "description": "A pro soccer player, one 90-minute match. How far do they run? About 11 km (7 miles).\n\nTracking data from top leagues puts outfield players at roughly 10 to 13 km per match, with central midfielders running the most and goalkeepers about 5 to 6 km. That's more than a quarter of a marathon, much of it in sprints and direction changes.\n\nGot it right? Comment yes or no. Next up: how fast are you spinning right now? Subscribe so you don't miss it.\n\n#Shorts #soccer #football #sports #mindblown\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": [
+  "soccer",
+  "football",
+  "distance run",
+  "sports facts",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "say": "One pro soccer game. How far does a player actually run?",
+   "visual": {
+    "type": "title",
+    "text": "One soccer game: how *far*?"
+   },
+   "footage": [
+    "soccer player running ball"
+   ]
+  },
+  {
+   "say": "Eleven kilometers? Three? Or thirty?",
+   "visual": {
+    "type": "options",
+    "question": "Distance in one 90-minute match...",
+    "options": [
+     "About 11 km",
+     "About 3 km",
+     "About 30 km"
+    ],
+    "correct": 0
+   },
+   "footage": [
+    "soccer match"
+   ]
+  },
+  {
+   "say": "Lock it in.",
+   "visual": {
+    "type": "countdown",
+    "seconds": 3
+   },
+   "pause_after": 0.05,
+   "footage": [
+    "soccer stadium"
+   ]
+  },
+  {
+   "say": "About eleven kilometers. Seven miles, every game.",
+   "reveal": true,
+   "visual": {
+    "type": "big",
+    "above": "in one match",
+    "value": "11 km",
+    "below": "*about 7 miles*"
+   },
+   "footage": [
+    "soccer dribbling"
+   ]
+  },
+  {
+   "say": "Midfielders run the most. The goalie? About five.",
+   "visual": {
+    "type": "big",
+    "above": "even the goalkeeper",
+    "value": "5 km",
+    "below": "*midfielders run up to 13*"
+   },
+   "footage": [
+    "soccer goalkeeper"
+   ]
+  },
+  {
+   "say": "That's a quarter of a marathon, in sprints.",
+   "visual": {
+    "type": "big",
+    "above": "every single game",
+    "value": "1/4 marathon",
+    "below": "*mostly sprints and turns*"
+   },
+   "footage": [
+    "marathon runners"
+   ]
+  },
+  {
+   "say": "Got it right? Comment yes or no. Next: how fast are you spinning right now? Subscribe.",
+   "visual": {
+    "type": "comment",
+    "next": "How fast are you *spinning* right now?"
+   },
+   "footage": [
+    "planet earth space"
+   ]
+  }
+ ]
+}

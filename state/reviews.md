@@ -251,3 +251,10 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Did today's test answer? Seasonal-vs-evergreen B: NFL (evergreen sports) beat the seasonal snowman 716 vs 88, so "seasonal" alone isn't the driver; a famous real-world figure with a picture-able action is. Time test: 10:00 ahead so far (1 pair); continue to Dec 22.
 - Improvement: CHANNEL.md "Sports & famous-figure lane" (TikTok B alternates seasonal / sports) + a SPORTS bank of 6 checked ideas in ideas.md, ranked first for B. insights.md Do more / Do less / Test next updated.
 - Owner's own posts (not pipeline): the cat YouTube Short is at 1,072 views / 102 likes, the TikTok photo at 129 views. Metrics written to log.json for 34 posts.
+
+### Previous video critique · #024 fall through the Earth (written before #025/#026)
+- Weakest: (1) the "freefall" clip was an indoor wind tunnel; (2) the "any straight tunnel" scene used a Ferris wheel/skyline clip with no tunnel link; (3) the end card used a shoes clip for "how many people have ever lived".
+- Keep: Earth opener; one-beat lines (25.0 s); ANSWER chip.
+- Fixes for #025/#026: (1) RULE/process: preview footage before locking the topic. The fastball idea was dropped (no pitcher footage) for soccer, the first SPORTS-lane B episode; (2) every clip literal: a crowd from above opens #025, cave art for "since prehistory", a cemetery for "lived before us", a ball being kicked opens #026; (3) end cards over a spinning Earth to match the "how fast are you spinning" tease.
+- QA #025: 34/35 (25.1 s after trimming the hook from 25.7; the next-up line wraps). QA #026: 34/35 (24.1 s; the goalkeeper clip is shot through a fence). Score holds (34 → 34); opener scores up (5/5 each).
+- Scheduled: #025 TikTok Sat Dec 19 10:00 CT (6b2583fb6fd6c774bcc2e723), YouTube Thu Dec 24 11:25 CT (6b25840944cf8408dadd6ee7). #026 TikTok-only Sat Dec 19 19:00 CT (6b25840d2b182f5020bfc060). Dec 18 posts: #023 TikTok 10:05 and #020 YouTube 10:12 sent fine.
