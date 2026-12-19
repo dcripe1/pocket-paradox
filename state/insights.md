@@ -1,3 +1,9 @@
+## 2026-12-18 EOD (age 11)
+- TikTok time test, 4 posts in: 10:00 CT slot = NFL 718 and trillion seconds 181 (7.6 s avg, 10 likes); 19:00 CT slot = walking 84 and cloud 88. 10:00 is ahead about 5× so far. Trees (10:00 today) and fall-through-Earth (19:00 tonight) have no data yet.
+- YouTube: NFL only 101 views in about 31 h, vs the evergreen physical topics at 400–600 (Santa 427, hair 493, gold 620). Sports wins TikTok but not YouTube, so the existing split stays: sports only in the TikTok "B" slot.
+- Owner's cat posts: YouTube 2,218 views / 471 likes; TikTok 733 / 164 likes / 15 comments. About $340 raised (owner).
+- Do more: put the stronger episode (higher pop_score, or sports/seasonal) in the TikTok 10:00 slot. Do less: 19:00 for the strongest episode. Test next: if 19:00 stays under 100 views after #024/#026, the evening slot goes back to 16:00 from Dec 23.
+
 ## 2026-12-17 EOD (age 10)
 - NEW #1 ON TIKTOK: #019 NFL "how far does a player run" = 716 views, 9.4 s avg watch (best ever), 72 likes (10% engagement). It passed Santa (637, 7.3 s, 28 likes). Both breakouts star a famous real-world figure (an NFL player, Santa) doing something you can picture, with a "less/more than you think" twist. Evergreen number topics sit at 70–120.
 - Today: #021 trillion seconds TikTok 19 views at about 13 h (5.1 s avg); #022 cloud (19:00) and #019 NFL YouTube: no data yet (Buffer refreshes daily).

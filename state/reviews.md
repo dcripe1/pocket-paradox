@@ -258,3 +258,9 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Fixes for #025/#026: (1) RULE/process: preview footage before locking the topic. The fastball idea was dropped (no pitcher footage) for soccer, the first SPORTS-lane B episode; (2) every clip literal: a crowd from above opens #025, cave art for "since prehistory", a cemetery for "lived before us", a ball being kicked opens #026; (3) end cards over a spinning Earth to match the "how fast are you spinning" tease.
 - QA #025: 34/35 (25.1 s after trimming the hook from 25.7; the next-up line wraps). QA #026: 34/35 (24.1 s; the goalkeeper clip is shot through a fence). Score holds (34 → 34); opener scores up (5/5 each).
 - Scheduled: #025 TikTok Sat Dec 19 10:00 CT (6b2583fb6fd6c774bcc2e723), YouTube Thu Dec 24 11:25 CT (6b25840944cf8408dadd6ee7). #026 TikTok-only Sat Dec 19 19:00 CT (6b25840d2b182f5020bfc060). Dec 18 posts: #023 TikTok 10:05 and #020 YouTube 10:12 sent fine.
+
+## 2026-12-18 · End of day (age 11)
+- Today's posts: #023 trees TikTok 10:05 (6 views so far, not refreshed), #020 walking YouTube 10:12 (no data yet), #024 fall through Earth TikTok 19:02 (no data yet). No failures.
+- Earlier ones moved: trillion seconds TikTok 181 / 7.6 s / 10 likes (up from 19); cloud TikTok 88 / 5.8 s; NFL YouTube 101 (weak on YouTube); NFL TikTok 718 / 9.4 s.
+- Did today's test answer? Time test: 10:00 beats 19:00 about 5× over 2 pairs. Sports lane: big on TikTok, weak on YouTube.
+- Improvement: DAILY.md slot-strength rule (the stronger episode takes 10:00; 16:00 fallback from Dec 23 if needed); the sports bank is marked TikTok-only; insights updated.

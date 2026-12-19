@@ -1956,7 +1956,19 @@
         "tiktok": "2026-12-18T19:00:00-06:00",
         "youtube": "2026-12-23T11:15:00-06:00"
       },
-      "metrics": {}
+      "metrics": {
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        }
+      },
+      "metrics_updated": "2026-12-18"
     },
     {
       "id": "0025",
