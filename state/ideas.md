@@ -43,7 +43,7 @@ Bar: a question anyone would ask out loud, with an answer they'd repeat at dinne
 - How many babies are born every minute? (~250; ~132 million a year)
 - How fast are you spinning right now, sitting still? (up to ~1,670 km/h at the equator; ~1,100 km/h in the US)
 - How old is the oldest living tree? (Great Basin bristlecone "Methuselah", ~4,850 years: older than the pyramids)
-- How many lightning strikes hit Earth every second? (~40–50, NASA)
+- [x promised #028] How many lightning strikes hit Earth every second? (~40–50, NASA)
 - How much of the ocean floor is mapped in detail? (about 25%, Seabed 2030; less detail than the Moon's surface)
 
 ## Winner-style (rank these ABOVE "you/body" topics; data 2026-12-14: gold 563 vs heart 262) (physical thing or time span + huge number; check numbers in Python)

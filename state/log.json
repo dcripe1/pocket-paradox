@@ -2013,6 +2013,28 @@
         "tiktok": "2026-12-19T19:00:00-06:00"
       },
       "metrics": {}
+    },
+    {
+      "id": "0027",
+      "slug": "earth-spin",
+      "category": "space + planet",
+      "hook_type": "how-fast question",
+      "hook_style": "A",
+      "answer_pos": "B",
+      "title": "How Fast Are You Spinning Right Now?",
+      "status": "scheduled",
+      "created": "2026-12-19",
+      "seconds": 24.0,
+      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0027.mp4",
+      "buffer_post_ids": {
+        "tiktok": "6b262cf54d1fecd24a91a95b",
+        "youtube": "6b262d0c4d1fecd24a91af43"
+      },
+      "schedule": {
+        "tiktok": "2026-12-20T10:00:00-06:00",
+        "youtube": "2026-12-26T10:00:00-06:00"
+      },
+      "metrics": {}
     }
   ],
   "buffer": {

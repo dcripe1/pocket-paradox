@@ -1,0 +1,104 @@
+{
+ "id": "0027",
+ "slug": "earth-spin",
+ "category": "space + planet",
+ "hook_type": "how-fast question",
+ "hook_style": "A",
+ "pop_score": 9,
+ "title": "How Fast Are You Spinning Right Now?",
+ "tiktok_caption": "You feel totally still right now. But the Earth is spinning you around. How fast? 👇 #space #earth #mindblown #funfacts",
+ "description": "You feel completely still, but the Earth is spinning you around. How fast? At the equator, about 1,670 km/h (1,040 mph).\n\nEarth is about 40,075 km around the equator and turns once a day (about 24 hours), so the ground there moves at roughly 1,670 km/h: faster than the speed of sound (about 1,235 km/h). Farther from the equator you move slower: at 40° north (New York, Madrid, Beijing) about 1,280 km/h. And Earth also races around the Sun at about 107,000 km/h. You don't feel any of it because the speed is steady.\n\nGot it right? Comment yes or no. Next up: how much lightning hits Earth every second? Subscribe so you don't miss it.\n\n#Shorts #space #earth #mindblown #funfacts\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": [
+  "earth rotation",
+  "how fast is earth spinning",
+  "space facts",
+  "earth",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "say": "You feel still. But Earth is spinning you. How fast?",
+   "visual": {
+    "type": "title",
+    "text": "How fast are you *spinning*?"
+   },
+   "footage": [
+    "earth rotating space"
+   ]
+  },
+  {
+   "say": "Fifty kilometers an hour? Sixteen hundred? Two hundred?",
+   "visual": {
+    "type": "options",
+    "question": "At the equator, the ground moves...",
+    "options": [
+     "About 50 km/h",
+     "About 1,600 km/h",
+     "About 200 km/h"
+    ],
+    "correct": 1
+   },
+   "footage": [
+    "carousel spinning"
+   ]
+  },
+  {
+   "say": "Lock it in.",
+   "visual": {
+    "type": "countdown",
+    "seconds": 3
+   },
+   "pause_after": 0.05,
+   "footage": [
+    "milky way night sky"
+   ]
+  },
+  {
+   "say": "About sixteen hundred seventy. Faster than sound.",
+   "reveal": true,
+   "visual": {
+    "type": "big",
+    "above": "at the equator",
+    "value": "1,670 km/h",
+    "below": "*faster than the speed of sound*"
+   },
+   "footage": [
+    "jet airplane flying"
+   ]
+  },
+  {
+   "say": "In New York or Madrid, still about thirteen hundred.",
+   "visual": {
+    "type": "big",
+    "above": "farther north",
+    "value": "1,280 km/h",
+    "below": "*New York, Madrid, Beijing*"
+   },
+   "footage": [
+    "city skyline timelapse"
+   ]
+  },
+  {
+   "say": "And around the Sun? A hundred seven thousand.",
+   "visual": {
+    "type": "big",
+    "above": "around the Sun",
+    "value": "107,000 km/h",
+    "below": "*and you feel none of it*"
+   },
+   "footage": [
+    "sun solar flare"
+   ]
+  },
+  {
+   "say": "Got it right? Comment yes or no. Next: lightning every second? Subscribe.",
+   "visual": {
+    "type": "comment",
+    "next": "How much lightning *every second*?"
+   },
+   "footage": [
+    "lightning storm"
+   ]
+  }
+ ]
+}

@@ -264,3 +264,14 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Earlier ones moved: trillion seconds TikTok 181 / 7.6 s / 10 likes (up from 19); cloud TikTok 88 / 5.8 s; NFL YouTube 101 (weak on YouTube); NFL TikTok 718 / 9.4 s.
 - Did today's test answer? Time test: 10:00 beats 19:00 about 5× over 2 pairs. Sports lane: big on TikTok, weak on YouTube.
 - Improvement: DAILY.md slot-strength rule (the stronger episode takes 10:00; 16:00 fallback from Dec 23 if needed); the sports bank is marked TikTok-only; insights updated.
+
+## 2026-12-19 · Start of day (age 12)
+- Plan: TikTok today #025 people ever lived (10:00) and #026 soccer, the first sports-lane B (19:00). YouTube #021 trillion seconds (10:25). Test: does a sports topic in the weak 19:00 slot still beat the evergreen 19:00 average (84–88)? It answers "topic vs slot".
+- Sunday Dec 20: the weekly compilation goes in the YouTube slot (after 10:35 CT) and TikTok 19:00. The 12:37 PM run builds it (compile_week.py, the last 7 episodes) and does the weekly review prep.
+
+### Previous video critique · #026 soccer (written before #027)
+- Weakest: (1) the goalkeeper clip was shot through a fence; (2) the end-card next-up line wrapped to 2 lines; (3) "1/4 marathon" faded out mid-scene on the runners clip (the chip read as half-transparent).
+- Keep: the ball-kick opener; 24 s pacing; answer at A without being the smallest-sounding.
+- Fixes for #027: (1) RULE: end-card `next` ≤ 34 characters ("How much lightning *every second*?" fits on one line); (2) preview swaps: a bare tree for "star trails" → Milky Way; a cloudy sky for "sun space" → a close solar shot; (3) trimmed four lines: first render 26.3 s → 24.0 s.
+- QA #027: 35/35 (34 → 35). Answer B (1,670 km/h), with the decoys on both sides (50, 200).
+- Scheduled: TikTok Sun Dec 20 10:00 CT (6b262cf54d1fecd24a91a95b). YouTube Sat Dec 26 10:00 CT (6b262d0c4d1fecd24a91af43): Dec 25 skipped as the gap day, because Dec 24 11:25 + 24 h 10 min would drift past 11:30.
