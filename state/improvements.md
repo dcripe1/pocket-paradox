@@ -52,3 +52,4 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 - [x] 12-18: footage-first topic check: preview the footage BEFORE finishing the script; the fastball idea was swapped for soccer because Pixabay has no pitcher clip (no weak opener). Trimmed #025 from 25.7 to 25.1 s.
 - [x] (rule applied from #027) Next-up text on the end card wraps to 2 lines over 34 characters: keep `next` at 34 characters or fewer, or shrink the font automatically (pipeline).
 - [x] EOD 12-18: slot-strength rule in DAILY.md: the stronger episode takes TikTok 10:00 (10:00 ≈ 5× 19:00 so far); a 19:00 → 16:00 fallback from Dec 23 if the evening stays under 100 views.
+- [x] EOD 12-19: YouTube A-slot priority rule (time-scale every other A; 'your lifetime' totals retired from YouTube) + a TIME-SCALE bank of 6 ideas.

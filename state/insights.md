@@ -1,3 +1,9 @@
+## 2026-12-19 EOD (age 12)
+- YouTube: #021 trillion seconds = 713 views in about 19 h and 3 comments (our best YouTube since billion seconds 1,031). The "how long is a huge number of seconds / years" TIME-SCALE format is now our #1 and #2 on YouTube. #020 walking = 14 views in 31 h (worst ever), NFL 119.
+- TikTok: the 19:00 slot is catching up: tunnel 115, cloud 134 (vs walking 84); 10:00: trees 147, trillion 182, NFL 718. The gap is smaller than it looked (median about 165 vs 115).
+- Owner's cat Short: 2,786 views / 626 likes on YouTube.
+- Do more: TIME-SCALE topics for the YouTube A slot ("how long ago / how long until / how long would it take", with a picture-able twist like the Ice Age). Do less: "your lifetime" totals on YouTube (walking 14, heart 293, hair 492). Test next: one time-scale topic in the next YouTube A slot.
+
 ## 2026-12-18 EOD (age 11)
 - TikTok time test, 4 posts in: 10:00 CT slot = NFL 718 and trillion seconds 181 (7.6 s avg, 10 likes); 19:00 CT slot = walking 84 and cloud 88. 10:00 is ahead about 5× so far. Trees (10:00 today) and fall-through-Earth (19:00 tonight) have no data yet.
 - YouTube: NFL only 101 views in about 31 h, vs the evergreen physical topics at 400–600 (Santa 427, hair 493, gold 620). Sports wins TikTok but not YouTube, so the existing split stays: sports only in the TikTok "B" slot.

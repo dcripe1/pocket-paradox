@@ -144,3 +144,7 @@ Log the score next to the idea in state/log.json ("pop_score"). After 3 days, co
 - On TikTok, the TikTok-only "B" episode alternates: seasonal (until Dec 25) one day, SPORTS / famous-figure the next (an athlete, a game, a famous person or character doing something you can picture). Keep the "less/more than you think" twist that made NFL work.
 - YouTube "A" stays on the BROAD & UNIQUE bank. A sports topic may take the A slot if it scores higher on the popularity checklist.
 - Check every sports number against an official or widely cited source (league tracking data, WSJ study); say "about" and give the source in the YouTube description.
+
+## YouTube A-slot priority (EOD 2026-12-19: the time-scale format is #1 and #2 on YouTube; "your lifetime" walking got 14 views)
+- At least every other YouTube A episode comes from the TIME-SCALE bank (how long ago / how long until / how long would it take, with a surprising history or picture twist).
+- "Your lifetime" totals (steps, heartbeats, hair) are retired from YouTube; use them only on TikTok, and only with a strong picture payoff.

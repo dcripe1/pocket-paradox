@@ -275,3 +275,9 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Fixes for #027: (1) RULE: end-card `next` ≤ 34 characters ("How much lightning *every second*?" fits on one line); (2) preview swaps: a bare tree for "star trails" → Milky Way; a cloudy sky for "sun space" → a close solar shot; (3) trimmed four lines: first render 26.3 s → 24.0 s.
 - QA #027: 35/35 (34 → 35). Answer B (1,670 km/h), with the decoys on both sides (50, 200).
 - Scheduled: TikTok Sun Dec 20 10:00 CT (6b262cf54d1fecd24a91a95b). YouTube Sat Dec 26 10:00 CT (6b262d0c4d1fecd24a91af43): Dec 25 skipped as the gap day, because Dec 24 11:25 + 24 h 10 min would drift past 11:30.
+
+## 2026-12-19 · End of day (age 12)
+- Today: #025 people ever lived TikTok 10:05 (4 views, 17.5 s avg so far: early but the longest watch yet), #021 trillion seconds YouTube 10:25 (713 views, 3 comments: a winner), #026 soccer TikTok 19:02 (no data yet). No failures.
+- Did today's test answer? Sports in the 19:00 slot: no data yet (judge at the 12:37 PM run). YouTube answer: time-scale topics win (trillion 713 vs walking 14).
+- Improvement: CHANNEL.md "YouTube A-slot priority" rule + a TIME-SCALE bank (6 ideas) ranked first for YouTube.
+- OPEN ITEM for the next video run (00:37 CT): the 12:37 PM run built and hosted the week-2 compilation (pocket-paradox-week-02.mp4, sha 2a6a7c57, 147 s, episodes #015–#021) but was cut off before scheduling it. It MUST be scheduled first: YouTube Sun Dec 20 10:35 CT (type regularVideo, categoryId 27) and TikTok Sun Dec 20 19:00 CT. Then make #028 lightning for TikTok Mon Dec 21 10:00 (YouTube Sun Dec 27 10:10). This review run posts nothing (per its rules).

@@ -1958,17 +1958,17 @@
       },
       "metrics": {
         "tiktok": {
-          "reactions": 0,
+          "reactions": 3,
           "comments": 0,
-          "engagementRate": 0,
-          "views": 0,
+          "engagementRate": 2.61,
+          "views": 115,
           "shares": 0,
           "reach": 0,
-          "totalTimeWatched": 0,
-          "averageTimeWatched": 0
+          "totalTimeWatched": 9.95,
+          "averageTimeWatched": 5.24
         }
       },
-      "metrics_updated": "2026-12-18"
+      "metrics_updated": "2026-12-19"
     },
     {
       "id": "0025",
@@ -1990,7 +1990,19 @@
         "tiktok": "2026-12-19T10:00:00-06:00",
         "youtube": "2026-12-24T11:25:00-06:00"
       },
-      "metrics": {}
+      "metrics": {
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 4,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0.87,
+          "averageTimeWatched": 17.47
+        }
+      },
+      "metrics_updated": "2026-12-19"
     },
     {
       "id": "0026",
@@ -2012,7 +2024,19 @@
       "schedule": {
         "tiktok": "2026-12-19T19:00:00-06:00"
       },
-      "metrics": {}
+      "metrics": {
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        }
+      },
+      "metrics_updated": "2026-12-19"
     },
     {
       "id": "0027",
