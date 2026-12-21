@@ -1,0 +1,92 @@
+{
+ "id": "0030",
+ "slug": "cleopatra-pyramids-moon",
+ "category": "history + time-scale",
+ "hook_type": "which-is-closer",
+ "hook_style": "B",
+ "pop_score": 9,
+ "title": "Cleopatra: Closer to the Pyramids or the Moon Landing?",
+ "tiktok_caption": "Cleopatra lived in ancient Egypt. So was she closer in time to the building of the Great Pyramid, or to the Moon landing? 👇 #history #egypt #mindblown #funfacts",
+ "description": "Did Cleopatra live closer in time to the building of the Great Pyramid, or to the Moon landing? The Moon landing.\n\nThe Great Pyramid of Giza was finished around 2560 BC. Cleopatra was born in 69 BC, about 2,490 years later. The Apollo 11 Moon landing was in 1969, about 2,040 years after her birth. So she lived about 450 years closer to Neil Armstrong than to the pyramid builders. To Cleopatra, the Great Pyramid was already ancient history.\n\nGot it right? Comment yes or no. Next up: how long does New Year's last around the whole world? Subscribe so you don't miss it.\n\n#Shorts #history #egypt #mindblown #funfacts\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": [
+  "cleopatra",
+  "pyramids",
+  "moon landing",
+  "history facts",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "say": "Cleopatra. Did she live closer to the building of the pyramids, or to the Moon landing?",
+   "visual": {
+    "type": "title",
+    "text": "Cleopatra: pyramids or the *Moon*?"
+   },
+   "footage": [
+    "egyptian statue"
+   ]
+  },
+  {
+   "say": "The pyramids? The Moon landing? Or exactly halfway?",
+   "visual": {
+    "type": "options",
+    "question": "Cleopatra lived closer in time to...",
+    "options": [
+     "The pyramids",
+     "The Moon landing",
+     "Exactly halfway"
+    ],
+    "correct": 1
+   },
+   "footage": [
+    "egyptian hieroglyphs"
+   ]
+  },
+  {
+   "say": "Lock it in.",
+   "visual": {
+    "type": "countdown",
+    "seconds": 3
+   },
+   "pause_after": 0.05,
+   "footage": [
+    "desert sunset"
+   ]
+  },
+  {
+   "say": "The Moon landing. By about four hundred fifty years.",
+   "reveal": true,
+   "visual": {
+    "type": "big",
+    "above": "closer to",
+    "value": "the Moon",
+    "below": "*by about 450 years*"
+   },
+   "footage": [
+    "moon surface"
+   ]
+  },
+  {
+   "say": "The pyramid was already twenty-five centuries old when she was born.",
+   "visual": {
+    "type": "big",
+    "above": "pyramid's age when she was born",
+    "value": "2,490 yrs",
+    "below": "*ancient history, even to her*"
+   },
+   "footage": [
+    "pyramid desert"
+   ]
+  },
+  {
+   "say": "Got it right? Comment yes or no. Next: how long does New Year's last? Subscribe.",
+   "visual": {
+    "type": "comment",
+    "next": "How long does New Year's *last*?"
+   },
+   "footage": [
+    "fireworks night"
+   ]
+  }
+ ]
+}

@@ -1918,7 +1918,10 @@
       "buffer_youtube": "6b22e52f73b7df8d089496fb",
       "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0022.mp4",
       "seconds": 23.68,
-      "qa": 35
+      "qa": 35,
+      "notes": [
+        "YouTube posted early with shareNow at 2026-12-21 07:34Z (owner: 'post now, they late')"
+      ]
     },
     {
       "id": "0023",
@@ -2112,7 +2115,7 @@
         "youtube": "skipped (TikTok-only)"
       },
       "schedule": {
-        "tiktok": "2026-12-21T10:00:00-06:00"
+        "tiktok": "posted 2026-12-21T07:35Z (shareNow, owner request)"
       },
       "metrics": {}
     }
