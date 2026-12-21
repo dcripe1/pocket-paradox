@@ -55,3 +55,4 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 - [x] EOD 12-19: YouTube A-slot priority rule (time-scale every other A; 'your lifetime' totals retired from YouTube) + a TIME-SCALE bank of 6 ideas.
 - [x] Weekly review 12-20: TikTok slots fixed at 10:00/19:00; holiday lane switches to New Year on Dec 26; NEW YEAR bank (6 ideas); next week plan in insights.md.
 - [ ] Pipeline: warn when the title wraps past 3 lines (#029 wrapped to 4).
+- [ ] Pipeline: detect letterboxed clips (black bars) in preview; #030's opener had a black band at the bottom.

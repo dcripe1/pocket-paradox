@@ -18,7 +18,7 @@
 - [x used #015] How much hair does your head grow in a lifetime? (~1,200 km combined; 35 m a day)
 
 ## NEW YEAR bank (weekly review 2026-12-20; Dec 26–31 TikTok B, the time-zone one is good for YouTube A). Check every number before use
-- How long does New Year's Eve last around the whole world? (about 26 hours, from Kiribati UTC+14 to Baker Island UTC−12; time-scale → YouTube A)
+- [x promised #031] How long does New Year's Eve last around the whole world? (about 26 hours, from Kiribati UTC+14 to Baker Island UTC−12; time-scale → YouTube A)
 - How heavy is the Times Square ball? (about 11,875 lb ≈ 5,400 kg, 2,688 Waterford crystals, 12 ft wide; Times Square Alliance)
 - How much confetti falls on Times Square at midnight? (about 3,000 lb; Times Square Alliance)
 - How many bubbles are in one glass of champagne? (about 1 million; Liger-Belair, Univ. of Reims; say "about")
@@ -26,7 +26,7 @@
 - The 12 grapes at midnight (Spain): how fast do you have to eat them? (12 grapes in 12 chimes, about 3 s apart; ~36 s)
 
 ## TIME-SCALE bank for YouTube A (EOD 2026-12-19: trillion seconds 713 views + 3 comments, billion seconds 1,031 = our top 2 on YouTube). Rank FIRST for YouTube; check every number in Python
-- [x promised #030] Did Cleopatra live closer to the building of the Great Pyramid or to the Moon landing? (Moon landing: Great Pyramid about 2560 BC, Cleopatra died 30 BC, Moon 1969: about 2,530 vs 2,000 years)
+- [x used #030] Did Cleopatra live closer to the building of the Great Pyramid or to the Moon landing? (Moon landing: Great Pyramid about 2560 BC, Cleopatra died 30 BC, Moon 1969: about 2,530 vs 2,000 years)
 - When did the last woolly mammoths die out? (about 4,000 years ago on Wrangel Island, after the Great Pyramid was built)
 - How long does sunlight take to reach you? (about 8 min 20 s; the light you see left the Sun before you started this video)
 - How long until the Sun runs out of fuel? (about 5 billion years)

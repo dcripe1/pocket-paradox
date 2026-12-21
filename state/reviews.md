@@ -293,3 +293,14 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - OPEN ITEM for the next video run (00:37 CT): #028's YouTube post is MISSING (create cut off). Create it for Sun Dec 27 10:10 CT (after #027 Dec 26 10:00), verify with list_posts.
 - Ranking, lanes, time test, next week plan: see insights.md "NEXT WEEK PLAN (week 3)". Trend scan (web): New Year formats dominate late December (recaps, NYE at home, 12 grapes at midnight); 6 New Year ideas added.
 - Rule changes: TikTok slots fixed at 10:00/19:00 (DAILY.md); holiday lane switches to New Year on Dec 26 (CHANNEL.md).
+
+## 2026-12-21 · Start of day (age 14) + owner request
+- Owner (1:30 AM CT): "post on tt and yt now if u can they late". Posted now with shareNow: #022 cloud on YouTube (07:34Z; the last YouTube post was Dec 19 16:25Z, so the 24 h rule holds; #023 stays Dec 22 11:05) and #029 Christmas trees on TikTok (07:35Z). Both sent.
+- Created the missing #028 YouTube post: Sun Dec 27 10:10 CT (6b28d663e5e3a1422b5a0ebb).
+- Plan today: TikTok 10:00 #030 Cleopatra (the slot freed by #029), 19:00 #028 lightning. Test: does a history/time-scale topic hold on TikTok the way it does on YouTube?
+
+### Previous video critique · #029 Christmas trees (written before #030)
+- Weakest: (1) the title wrapped to 4 lines; (2) the "8 years" fir clip was a grey snowy blur; (3) the countdown clip (Christmas market) was busy behind the numbers.
+- Fixes for #030: (1) a 30-character title ("Cleopatra: pyramids or the *Moon*?") fits on 3 lines; (2) every clip picked from the preview strip (temple columns, Moon, desert dunes, fireworks for the New Year tease); (3) TIME-SCALE topic first, per the YouTube A-slot rule.
+- QA #030: 34/35 (opener clip has a black letterbox band at the bottom). Score holds at 34.
+- Scheduled: TikTok Mon Dec 21 10:00 CT (6b28d7460a2e7b2b42ca500a), YouTube Mon Dec 28 10:20 CT (6b28d7480a2e7b2b42ca500b).

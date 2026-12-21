@@ -2118,6 +2118,28 @@
         "tiktok": "posted 2026-12-21T07:35Z (shareNow, owner request)"
       },
       "metrics": {}
+    },
+    {
+      "id": "0030",
+      "slug": "cleopatra-pyramids-moon",
+      "category": "history + time-scale",
+      "hook_type": "which-is-closer",
+      "hook_style": "B",
+      "answer_pos": "B",
+      "title": "Cleopatra: Closer to the Pyramids or the Moon Landing?",
+      "status": "scheduled",
+      "created": "2026-12-21",
+      "seconds": 23.8,
+      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0030.mp4",
+      "buffer_post_ids": {
+        "tiktok": "6b28d7460a2e7b2b42ca500a",
+        "youtube": "6b28d7480a2e7b2b42ca500b"
+      },
+      "schedule": {
+        "tiktok": "2026-12-21T10:00:00-06:00",
+        "youtube": "2026-12-28T10:20:00-06:00"
+      },
+      "metrics": {}
     }
   ],
   "buffer": {
