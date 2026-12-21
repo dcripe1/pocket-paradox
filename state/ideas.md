@@ -17,8 +17,16 @@
 
 - [x used #015] How much hair does your head grow in a lifetime? (~1,200 km combined; 35 m a day)
 
+## NEW YEAR bank (weekly review 2026-12-20; Dec 26–31 TikTok B, the time-zone one is good for YouTube A). Check every number before use
+- How long does New Year's Eve last around the whole world? (about 26 hours, from Kiribati UTC+14 to Baker Island UTC−12; time-scale → YouTube A)
+- How heavy is the Times Square ball? (about 11,875 lb ≈ 5,400 kg, 2,688 Waterford crystals, 12 ft wide; Times Square Alliance)
+- How much confetti falls on Times Square at midnight? (about 3,000 lb; Times Square Alliance)
+- How many bubbles are in one glass of champagne? (about 1 million; Liger-Belair, Univ. of Reims; say "about")
+- How many New Year's resolutions are kept? (often cited about 9%; disputed: use a range and say "studies suggest")
+- The 12 grapes at midnight (Spain): how fast do you have to eat them? (12 grapes in 12 chimes, about 3 s apart; ~36 s)
+
 ## TIME-SCALE bank for YouTube A (EOD 2026-12-19: trillion seconds 713 views + 3 comments, billion seconds 1,031 = our top 2 on YouTube). Rank FIRST for YouTube; check every number in Python
-- Did Cleopatra live closer to the building of the Great Pyramid or to the Moon landing? (Moon landing: Great Pyramid about 2560 BC, Cleopatra died 30 BC, Moon 1969: about 2,530 vs 2,000 years)
+- [x promised #030] Did Cleopatra live closer to the building of the Great Pyramid or to the Moon landing? (Moon landing: Great Pyramid about 2560 BC, Cleopatra died 30 BC, Moon 1969: about 2,530 vs 2,000 years)
 - When did the last woolly mammoths die out? (about 4,000 years ago on Wrangel Island, after the Great Pyramid was built)
 - How long does sunlight take to reach you? (about 8 min 20 s; the light you see left the Sun before you started this video)
 - How long until the Sun runs out of fuel? (about 5 billion years)
@@ -34,7 +42,7 @@
 - How heavy is the Stanley Cup? (about 15.5 kg / 34.5 lb)
 
 ## SEASONAL / TREND bank for the TikTok-only "B" episode (until Dec 25; Santa got 5× normal TikTok views)
-- If you stacked every real Christmas tree Americans buy in a year, how high would it reach? (~25–30 million trees × ~2 m ≈ 54,000 km: past the satellites, and 1.3× around the Earth laid flat; check sources, use a range)
+- [x used #029 as 'end to end'] If you stacked every real Christmas tree Americans buy in a year, how high would it reach? (~25–30 million trees × ~2 m ≈ 54,000 km: past the satellites, and 1.3× around the Earth laid flat; check sources, use a range)
 - How many cookies would Santa eat in one night? (one per home with kids... use a range; ~calories → years of eating)
 - How long would it take to wrap one present for everyone on Earth? (8 billion × ~2 min, one person nonstop ≈ 30,000 years; or all elves)
 - How many Christmas lights to wrap around the Earth? (40,075 km ÷ ~10 cm per bulb ≈ 400 million bulbs)
@@ -51,7 +59,7 @@ Bar: a question anyone would ask out loud, with an answer they'd repeat at dinne
 - How many babies are born every minute? (~250; ~132 million a year)
 - How fast are you spinning right now, sitting still? (up to ~1,670 km/h at the equator; ~1,100 km/h in the US)
 - How old is the oldest living tree? (Great Basin bristlecone "Methuselah", ~4,850 years: older than the pyramids)
-- [x promised #028] How many lightning strikes hit Earth every second? (~40–50, NASA)
+- [x used #028] How many lightning strikes hit Earth every second? (~40–50, NASA)
 - How much of the ocean floor is mapped in detail? (about 25%, Seabed 2030; less detail than the Moon's surface)
 
 ## Winner-style (rank these ABOVE "you/body" topics; data 2026-12-14: gold 563 vs heart 262) (physical thing or time span + huge number; check numbers in Python)

@@ -1,0 +1,104 @@
+{
+ "id": "0028",
+ "slug": "lightning-per-second",
+ "category": "weather + planet",
+ "hook_type": "how-many question",
+ "hook_style": "B",
+ "pop_score": 9,
+ "title": "How Much Lightning Hits Earth Every Second?",
+ "tiktok_caption": "Right now, somewhere on Earth, lightning is striking. How many bolts every single second? 👇 #lightning #weather #mindblown #funfacts",
+ "description": "Right now, somewhere on Earth, lightning is flashing. How many times every second? About 45.\n\nNASA satellite data (the Optical Transient Detector and the Lightning Imaging Sensor) puts global lightning at about 44 flashes every second, roughly 3.8 million a day and 1.4 billion a year. Most happen over land near the tropics. A single bolt heats the air to about 30,000 K, roughly 5 times hotter than the surface of the Sun (about 5,800 K).\n\nGot it right? Comment yes or no. Next up: did Cleopatra live closer to the pyramids or to the Moon landing? Subscribe so you don't miss it.\n\n#Shorts #lightning #weather #mindblown #funfacts\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": [
+  "lightning",
+  "lightning per second",
+  "weather facts",
+  "storm",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "say": "Right now, lightning is striking somewhere on Earth. How many times every second?",
+   "visual": {
+    "type": "title",
+    "text": "Lightning: how many *every second*?"
+   },
+   "footage": [
+    "lightning night sky"
+   ]
+  },
+  {
+   "say": "A thousand? Just two? Or about forty-five?",
+   "visual": {
+    "type": "options",
+    "question": "Lightning flashes worldwide, each second...",
+    "options": [
+     "About 1,000",
+     "About 2",
+     "About 45"
+    ],
+    "correct": 2
+   },
+   "footage": [
+    "dark storm clouds"
+   ]
+  },
+  {
+   "say": "Lock it in.",
+   "visual": {
+    "type": "countdown",
+    "seconds": 3
+   },
+   "pause_after": 0.05,
+   "footage": [
+    "storm clouds timelapse"
+   ]
+  },
+  {
+   "say": "About forty-five. Every single second.",
+   "reveal": true,
+   "visual": {
+    "type": "big",
+    "above": "every second",
+    "value": "45 flashes",
+    "below": "*NASA satellite data*"
+   },
+   "footage": [
+    "lightning strike"
+   ]
+  },
+  {
+   "say": "That's almost four million a day.",
+   "visual": {
+    "type": "big",
+    "above": "every day",
+    "value": "3.8 million",
+    "below": "*1.4 billion a year*"
+   },
+   "footage": [
+    "city lights from space"
+   ]
+  },
+  {
+   "say": "And each bolt is five times hotter than the Sun's surface.",
+   "visual": {
+    "type": "big",
+    "above": "one bolt",
+    "value": "30,000 °C",
+    "below": "*5× hotter than the Sun's surface*"
+   },
+   "footage": [
+    "sun surface"
+   ]
+  },
+  {
+   "say": "Got it right? Comment yes or no. Next: Cleopatra, pyramids or the Moon? Subscribe.",
+   "visual": {
+    "type": "comment",
+    "next": "Cleopatra, pyramids or the *Moon*?"
+   },
+   "footage": [
+    "giza pyramids"
+   ]
+  }
+ ]
+}

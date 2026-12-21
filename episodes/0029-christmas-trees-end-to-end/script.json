@@ -1,0 +1,93 @@
+{
+ "id": "0029",
+ "slug": "christmas-trees-end-to-end",
+ "category": "seasonal",
+ "lane": "B (seasonal)",
+ "hook_type": "how-far question",
+ "hook_style": "A",
+ "pop_score": 9,
+ "title": "Every US Christmas Tree, End to End: How Far?",
+ "tiktok_caption": "Every real Christmas tree Americans buy this year, laid end to end. How far does the line go? 🎄👇 #christmas #christmastree #mindblown #funfacts",
+ "description": "Every real Christmas tree Americans buy in a year, laid tip to trunk. How far does it reach? About once around the whole Earth.\n\nAmericans buy roughly 20 million real Christmas trees a year (National Christmas Tree Association surveys, about 20–25 million in recent years). At about 2 m (6–7 ft) each, that's about 40,000 km, almost exactly the distance around the Earth at the equator (40,075 km). Most take 7 to 10 years to grow.\n\nGot it right? Comment yes or no. Next up: did Cleopatra live closer to the pyramids or to the Moon landing? Subscribe so you don't miss it.\n\n#Shorts #christmas #christmastree #mindblown #funfacts\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": [
+  "christmas tree",
+  "christmas facts",
+  "holiday",
+  "christmas",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "say": "Every real Christmas tree Americans buy this year. Laid end to end, how far?",
+   "visual": {
+    "type": "title",
+    "text": "Every Christmas tree, end to end: how *far*?"
+   },
+   "footage": [
+    "decorated christmas tree"
+   ]
+  },
+  {
+   "say": "Once around the whole Earth? Up to the clouds? Or to the Moon?",
+   "visual": {
+    "type": "options",
+    "question": "20 million trees, tip to trunk...",
+    "options": [
+     "Once around Earth",
+     "Up to the clouds",
+     "All the way to the Moon"
+    ],
+    "correct": 0
+   },
+   "footage": [
+    "snowy pine forest"
+   ]
+  },
+  {
+   "say": "Lock it in.",
+   "visual": {
+    "type": "countdown",
+    "seconds": 3
+   },
+   "pause_after": 0.05,
+   "footage": [
+    "christmas market tree"
+   ]
+  },
+  {
+   "say": "Once around the whole planet. About forty thousand kilometers.",
+   "reveal": true,
+   "visual": {
+    "type": "big",
+    "above": "20 million trees",
+    "value": "40,000 km",
+    "below": "*one lap around the Earth*"
+   },
+   "footage": [
+    "planet earth rotating"
+   ]
+  },
+  {
+   "say": "Each tree took about eight years to grow.",
+   "visual": {
+    "type": "big",
+    "above": "growing time",
+    "value": "8 years",
+    "below": "*for one 2-meter tree*"
+   },
+   "footage": [
+    "fir tree branches"
+   ]
+  },
+  {
+   "say": "Got it right? Comment yes or no. Next: Cleopatra, pyramids or the Moon? Subscribe.",
+   "visual": {
+    "type": "comment",
+    "next": "Cleopatra, pyramids or the *Moon*?"
+   },
+   "footage": [
+    "christmas lights night"
+   ]
+  }
+ ]
+}

@@ -53,3 +53,5 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 - [x] (rule applied from #027) Next-up text on the end card wraps to 2 lines over 34 characters: keep `next` at 34 characters or fewer, or shrink the font automatically (pipeline).
 - [x] EOD 12-18: slot-strength rule in DAILY.md: the stronger episode takes TikTok 10:00 (10:00 ≈ 5× 19:00 so far); a 19:00 → 16:00 fallback from Dec 23 if the evening stays under 100 views.
 - [x] EOD 12-19: YouTube A-slot priority rule (time-scale every other A; 'your lifetime' totals retired from YouTube) + a TIME-SCALE bank of 6 ideas.
+- [x] Weekly review 12-20: TikTok slots fixed at 10:00/19:00; holiday lane switches to New Year on Dec 26; NEW YEAR bank (6 ideas); next week plan in insights.md.
+- [ ] Pipeline: warn when the title wraps past 3 lines (#029 wrapped to 4).

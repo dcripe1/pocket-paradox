@@ -1,3 +1,16 @@
+## NEXT WEEK PLAN (week 3, Dec 21–27) · written 2026-12-20 weekly review
+- **Week 2 ranking.** YouTube: trillion seconds 911 (3 comments) · hair 494 · Santa 430 · snowman 137 · NFL 127 · walking 17. Older: gold 623, soda 623, billion seconds 1,031. TikTok: NFL 718 · Santa 637 · soccer 223 (3 comments) · trillion 182 · trees 150 · tunnel 138 · cloud 134 · people 134 · hair 115 · snowman 88 · billion stack 86 · walking 84. TikTok median ≈ 136 (up from about 100 in week 1).
+- **Lanes.** TikTok: sports (#1 and #3) and Santa win; evergreen science sits at 130–180. YouTube: TIME-SCALE (trillion/billion seconds) and physical-object topics win; sports and "your lifetime" lose.
+- **Time test (Dec 16–22).** 10:00 median 166 vs 19:00 median 136, and the 19:00 soccer post beat three 10:00 posts. Topic matters far more than slot. DECISION: keep TikTok at 10:00 + 19:00 for good (no 16:00 switch).
+- **Hooks.** Style A (object on screen + short question) and B (scenario) are even; keep alternating. The literal-clip opener rule (no weak opener) holds: no episode under 80 views since.
+- **Topic mix next week:** YouTube A = TIME-SCALE every other episode (Cleopatra #030 first) + BROAD bank. TikTok B: Christmas until Dec 25, then NEW YEAR (Dec 26–31), alternating with sports.
+- **Format tests:** (1) the New Year countdown topic as a "how long" time-scale (a 26-hour New Year); (2) a pinned-style first line in TikTok captions asking for a guess number ("Comment your guess 👇") vs the current one.
+- **Top 3 fixes first:** (1) schedule-first discipline: every create_post is verified with list_posts in the same run (2 posts were lost to cut-off runs this week: the YouTube compilation and #028 YouTube); (2) clip check for every scene, not just the opener (#028 reveal clip was dark); (3) keep `next` ≤ 34 characters and titles ≤ 38 characters (the #029 title wrapped to 4 lines).
+
+## 2026-12-20 EOD (age 13)
+- Today: #027 Earth spin TikTok 10:04 and the week-2 compilation TikTok 19:02 (no data yet). No YouTube post (the compilation's YouTube create was cut off twice; the slot passed).
+- Soccer (sports B, 19:00 slot) = 223 views, 3 comments: the second-best TikTok this week, in the "weaker" slot.
+
 ## 2026-12-19 EOD (age 12)
 - YouTube: #021 trillion seconds = 713 views in about 19 h and 3 comments (our best YouTube since billion seconds 1,031). The "how long is a huge number of seconds / years" TIME-SCALE format is now our #1 and #2 on YouTube. #020 walking = 14 views in 31 h (worst ever), NFL 119.
 - TikTok: the 19:00 slot is catching up: tunnel 115, cloud 134 (vs walking 84); 10:00: trees 147, trillion 182, NFL 718. The gap is smaller than it looked (median about 165 vs 115).

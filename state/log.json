@@ -1958,17 +1958,17 @@
       },
       "metrics": {
         "tiktok": {
-          "reactions": 3,
+          "reactions": 7,
           "comments": 0,
-          "engagementRate": 2.61,
-          "views": 115,
+          "engagementRate": 5.07,
+          "views": 138,
           "shares": 0,
           "reach": 0,
-          "totalTimeWatched": 9.95,
-          "averageTimeWatched": 5.24
+          "totalTimeWatched": 12.4,
+          "averageTimeWatched": 5.36
         }
       },
-      "metrics_updated": "2026-12-19"
+      "metrics_updated": "2026-12-20"
     },
     {
       "id": "0025",
@@ -1992,17 +1992,17 @@
       },
       "metrics": {
         "tiktok": {
-          "reactions": 0,
+          "reactions": 2,
           "comments": 0,
-          "engagementRate": 0,
-          "views": 4,
+          "engagementRate": 1.49,
+          "views": 134,
           "shares": 0,
           "reach": 0,
-          "totalTimeWatched": 0.87,
-          "averageTimeWatched": 17.47
+          "totalTimeWatched": 10.6,
+          "averageTimeWatched": 4.64
         }
       },
-      "metrics_updated": "2026-12-19"
+      "metrics_updated": "2026-12-20"
     },
     {
       "id": "0026",
@@ -2026,17 +2026,17 @@
       },
       "metrics": {
         "tiktok": {
-          "reactions": 0,
-          "comments": 0,
-          "engagementRate": 0,
-          "views": 0,
+          "reactions": 7,
+          "comments": 3,
+          "engagementRate": 4.48,
+          "views": 223,
           "shares": 0,
           "reach": 0,
-          "totalTimeWatched": 0,
-          "averageTimeWatched": 0
+          "totalTimeWatched": 22.3,
+          "averageTimeWatched": 5.72
         }
       },
-      "metrics_updated": "2026-12-19"
+      "metrics_updated": "2026-12-20"
     },
     {
       "id": "0027",
@@ -2058,6 +2058,62 @@
         "tiktok": "2026-12-20T10:00:00-06:00",
         "youtube": "2026-12-26T10:00:00-06:00"
       },
+      "metrics": {
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        }
+      },
+      "metrics_updated": "2026-12-20"
+    },
+    {
+      "id": "0028",
+      "slug": "lightning-per-second",
+      "category": "weather + planet",
+      "hook_type": "how-many question",
+      "hook_style": "B",
+      "answer_pos": "C",
+      "title": "How Much Lightning Hits Earth Every Second?",
+      "status": "scheduled",
+      "created": "2026-12-20",
+      "seconds": 24.0,
+      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0028.mp4",
+      "buffer_post_ids": {
+        "tiktok": "6b2838890a2e7b2b42944fc3",
+        "youtube": "MISSING: create for Sun Dec 27 10:10 CT (create call was cut off 12-20)"
+      },
+      "schedule": {
+        "tiktok": "2026-12-21T19:00:00-06:00",
+        "youtube": "2026-12-27T10:10:00-06:00 (to create)"
+      },
+      "metrics": {}
+    },
+    {
+      "id": "0029",
+      "slug": "christmas-trees-end-to-end",
+      "category": "seasonal",
+      "lane": "B (seasonal)",
+      "hook_type": "how-far question",
+      "hook_style": "A",
+      "answer_pos": "A",
+      "title": "Every US Christmas Tree, End to End: How Far?",
+      "status": "scheduled",
+      "created": "2026-12-20",
+      "seconds": 23.1,
+      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-0029.mp4",
+      "buffer_post_ids": {
+        "tiktok": "6b2837d20a2e7b2b4294177f",
+        "youtube": "skipped (TikTok-only)"
+      },
+      "schedule": {
+        "tiktok": "2026-12-21T10:00:00-06:00"
+      },
       "metrics": {}
     }
   ],
@@ -2068,5 +2124,25 @@
       "youtube": "6b157a505ead0a865d335859",
       "tiktok": "6b163ea55ead0a865d3ed267"
     }
-  }
+  },
+  "compilations": [
+    {
+      "week": 2,
+      "episodes": [
+        "0015",
+        "0016",
+        "0017",
+        "0018",
+        "0019",
+        "0020",
+        "0021"
+      ],
+      "seconds": 147.3,
+      "video_url": "https://raw.githubusercontent.com/dcripe1/pocket-paradox/media/media/pocket-paradox-week-02.mp4",
+      "buffer_post_ids": {
+        "tiktok": "6b282097d041768ecbcde7be",
+        "youtube": "not posted (create call was cut off twice; the Dec 20 YouTube slot passed)"
+      }
+    }
+  ]
 }
