@@ -1,0 +1,15 @@
+{
+ "id": "0031", "slug": "new-year-26-hours", "category": "time-scale + holiday", "hook_type": "how-long question", "hook_style": "A", "pop_score": 9,
+ "title": "How Long Does New Year's Last Around the World?",
+ "tiktok_caption": "Midnight on New Year's Eve doesn't happen once. From the first time zone to the last, how long does New Year's take to circle the world? 🎆👇 #newyear #nye #mindblown #funfacts",
+ "description": "From the first place to hit midnight to the last, how long does New Year's take to sweep around the world? About 26 hours.\n\nThe Line Islands of Kiribati are at UTC+14, so they reach the new year first. The last places are Baker Island and Howland Island at UTC−12 (uninhabited). 14 − (−12) = 26 hours from the first midnight to the last. The last inhabited places, like American Samoa (UTC−11), celebrate about 25 hours after Kiribati. Fly east across the International Date Line and you could celebrate twice.\n\nGot it right? Comment yes or no. Next up: how old is the sunlight you're seeing right now? Subscribe so you don't miss it.\n\n#Shorts #newyear #timezones #mindblown #funfacts\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": ["new year", "time zones", "new years eve", "date line", "shorts"],
+ "scenes": [
+  {"say": "New Year's midnight doesn't happen once. How long does it take to circle the world?", "visual": {"type": "title", "text": "How long does New Year's *last*?"}, "footage": ["fireworks night city"]},
+  {"say": "Exactly a day? Twelve hours? Or twenty-six?", "visual": {"type": "options", "question": "First midnight to last midnight...", "options": ["Exactly 24 hours", "About 12 hours", "About 26 hours"], "correct": 2}, "footage": ["world map"]},
+  {"say": "Lock it in.", "visual": {"type": "countdown", "seconds": 3}, "pause_after": 0.05, "footage": ["clock ticking"]},
+  {"say": "About twenty-six hours. Longer than a whole day.", "reveal": true, "visual": {"type": "big", "above": "first midnight to last", "value": "26 hours", "below": "*Kiribati first, Baker Island last*"}, "footage": ["tropical island aerial"]},
+  {"say": "Fly east across the date line, and you can celebrate twice.", "visual": {"type": "big", "above": "cross the date line", "value": "2 New Years", "below": "*in one trip*"}, "footage": ["airplane night"]},
+  {"say": "Got it right? Comment yes or no. Next: how old is the sunlight you see? Subscribe.", "visual": {"type": "comment", "next": "How old is the *sunlight* you see?"}, "footage": ["sunrise"]}
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "0032",
+ "slug": "christmas-lights-earth",
+ "category": "seasonal",
+ "lane": "B (seasonal)",
+ "hook_type": "how-many question",
+ "hook_style": "B",
+ "pop_score": 9,
+ "title": "How Many Christmas Lights to Wrap the Earth?",
+ "tiktok_caption": "Wrap one string of Christmas lights all the way around the Earth. How many bulbs would you need? 🎄💡👇 #christmas #christmaslights #mindblown #funfacts",
+ "description": "Wrap one string of Christmas lights all the way around the Earth's equator. How many bulbs? About 400 million.\n\nThe equator is about 40,075 km long. Typical mini light strings space bulbs about 10 cm (4 inches) apart, so 40,075,000 m ÷ 0.1 m ≈ 400 million bulbs. That's about 4 million strings of 100 lights, or about one bulb for every person in the US and Canada combined. Spacing varies by brand, so it's a ballpark.\n\nGot it right? Comment yes or no. Next up: how old is the sunlight you're seeing right now? Subscribe so you don't miss it.\n\n#Shorts #christmas #christmaslights #mindblown #funfacts\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": [
+  "christmas lights",
+  "christmas facts",
+  "earth",
+  "holiday",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "say": "Wrap Christmas lights all the way around the Earth. How many bulbs?",
+   "visual": {
+    "type": "title",
+    "text": "Lights around Earth: how *many*?"
+   },
+   "footage": [
+    "christmas tree lights"
+   ]
+  },
+  {
+   "say": "Four hundred million? Four million? Or forty billion?",
+   "visual": {
+    "type": "options",
+    "question": "Bulbs 10 cm apart, around the equator...",
+    "options": [
+     "About 400 million",
+     "About 4 million",
+     "About 40 billion"
+    ],
+    "correct": 0
+   },
+   "footage": [
+    "christmas lights street"
+   ]
+  },
+  {
+   "say": "Lock it in.",
+   "visual": {
+    "type": "countdown",
+    "seconds": 3
+   },
+   "pause_after": 0.05,
+   "footage": [
+    "christmas lights house"
+   ]
+  },
+  {
+   "say": "About four hundred million bulbs.",
+   "reveal": true,
+   "visual": {
+    "type": "big",
+    "above": "around the equator",
+    "value": "400 million",
+    "below": "*one every 10 cm*"
+   },
+   "footage": [
+    "earth globe"
+   ]
+  },
+  {
+   "say": "That's four million strings of a hundred lights.",
+   "visual": {
+    "type": "big",
+    "above": "strings of 100",
+    "value": "4 million",
+    "below": "*one long untangling job*"
+   },
+   "footage": [
+    "fairy lights bokeh"
+   ]
+  },
+  {
+   "say": "Got it right? Comment yes or no. Next: how old is the sunlight you see? Subscribe.",
+   "visual": {
+    "type": "comment",
+    "next": "How old is the *sunlight* you see?"
+   },
+   "footage": [
+    "sun rays clouds"
+   ]
+  }
+ ]
+}

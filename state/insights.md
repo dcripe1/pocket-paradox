@@ -1,3 +1,10 @@
+## TWO-WEEK DECISION (End of week 2, age 14) · written 2026-12-21
+- **Trend line.** YouTube: 21 posts, 8,450 views, median 430/post. TikTok: 31 posts, 4,596 views, median 115/post. YouTube returns about 4× more per post and is the growth engine; TikTok is a cheap second shot (and where sports/Santa break out).
+- **Winners by platform.** YouTube: TIME-SCALE (trillion seconds 1,027 and billion seconds 1,031, the two best) and physical objects (cloud 620 in 22 h, gold 623, soda 625, Earths 593, ants 589). Losers: "your lifetime" (walking 18, heart 296), sports (NFL 128), snowman 138. TikTok: sports (NFL 718, soccer 258 + 3 comments), Santa 637. Losers: Christmas trees 89 (2.9 s avg, posted 1:35 AM), snowman 88, walking 84.
+- **Hook styles.** A and B are even on both platforms; keep alternating (no change).
+- **Topic mix for Dec 22 – Jan 4 (decided):** YouTube A slot = 50% TIME-SCALE, 50% physical-object/BROAD (no "your lifetime", no sports). TikTok B slot = 50% sports, 30% holiday/trend (New Year from Dec 26), 20% evergreen. Expected: YouTube median ≥ 500, TikTok median ≥ 140.
+- **Posting times.** No slot clearly wins: TikTok 10:00 vs 19:00 are close (topic matters more), and YouTube's 1:34 AM cloud post (owner's "post now") still got 620 in 22 h. Keep YouTube 10:00+ CT and TikTok 10:00/19:00. One rule: avoid posting TikTok between midnight and 7 AM CT (the 1:35 AM Christmas-tree post got 89 views and 2.9 s, the worst hold of the week).
+
 ## NEXT WEEK PLAN (week 3, Dec 21–27) · written 2026-12-20 weekly review
 - **Week 2 ranking.** YouTube: trillion seconds 911 (3 comments) · hair 494 · Santa 430 · snowman 137 · NFL 127 · walking 17. Older: gold 623, soda 623, billion seconds 1,031. TikTok: NFL 718 · Santa 637 · soccer 223 (3 comments) · trillion 182 · trees 150 · tunnel 138 · cloud 134 · people 134 · hair 115 · snowman 88 · billion stack 86 · walking 84. TikTok median ≈ 136 (up from about 100 in week 1).
 - **Lanes.** TikTok: sports (#1 and #3) and Santa win; evergreen science sits at 130–180. YouTube: TIME-SCALE (trillion/billion seconds) and physical-object topics win; sports and "your lifetime" lose.

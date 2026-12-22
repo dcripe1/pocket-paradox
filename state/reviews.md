@@ -304,3 +304,9 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Fixes for #030: (1) a 30-character title ("Cleopatra: pyramids or the *Moon*?") fits on 3 lines; (2) every clip picked from the preview strip (temple columns, Moon, desert dunes, fireworks for the New Year tease); (3) TIME-SCALE topic first, per the YouTube A-slot rule.
 - QA #030: 34/35 (opener clip has a black letterbox band at the bottom). Score holds at 34.
 - Scheduled: TikTok Mon Dec 21 10:00 CT (6b28d7460a2e7b2b42ca500a), YouTube Mon Dec 28 10:20 CT (6b28d7480a2e7b2b42ca500b).
+
+## 2026-12-21 · End of day + End of week 2 (age 14)
+- Today: #022 cloud YouTube (owner "post now", 1:34 AM) = 620 views in about 22 h; #029 Christmas trees TikTok (1:35 AM) = 89 views, 2.9 s avg; #030 Cleopatra TikTok 10:03 and #028 lightning TikTok 19:03 = no data yet. Trillion seconds YouTube reached 1,027.
+- Did today's test answer? History/time-scale on TikTok: no data yet. Night posting: a weak TikTok hold (2.9 s) but a fine YouTube result.
+- Two-week decision: see insights.md "TWO-WEEK DECISION". Topic mix set for Dec 22 – Jan 4; times unchanged; new rule: no TikTok posts midnight–7 AM CT.
+- OPEN ITEMS for the next video run (00:37 CT): the 12:37 PM run made #031 New Year (26 hours) and #032 Christmas lights, hosted both (sha bcafb7d3 / b10bdaed), and scheduled #031 TikTok Tue Dec 22 10:00 (6b29d74357f52dcb11edfa2e). Cut off before: (1) #032 TikTok Tue Dec 22 19:00 CT and (2) #031 YouTube Tue Dec 29 10:30 CT. Create both first (verify with list_posts), then log #031/#032 in log.json and set next_up #033 (sunlight age, answer B, hook A; promised on both end cards).
