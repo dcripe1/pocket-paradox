@@ -2212,6 +2212,55 @@
         }
       },
       "metrics_updated": "2026-12-21"
+    },
+    {
+      "id": "0031",
+      "slug": "new-year-26-hours",
+      "title": "How Long Does New Year's Last Around the World?",
+      "answer_pos": "C",
+      "hook_style": "A",
+      "duration_s": 23.0,
+      "buffer_post_ids": {
+        "tiktok": "6b29d74357f52dcb11edfa2e",
+        "youtube": "6b2a4c8bb846f8e2d788704b"
+      },
+      "schedule": {
+        "tiktok": "2026-12-22T10:00-06:00",
+        "youtube": "2026-12-29T10:30-06:00"
+      },
+      "note": ""
+    },
+    {
+      "id": "0032",
+      "slug": "christmas-lights-earth",
+      "title": "How Many Christmas Lights to Wrap the Earth?",
+      "answer_pos": "A",
+      "hook_style": "B",
+      "duration_s": 20.5,
+      "buffer_post_ids": {
+        "tiktok": "6b2a4c6c3b9bf9dc708640c7"
+      },
+      "schedule": {
+        "tiktok": "2026-12-22T19:00-06:00"
+      },
+      "note": "TikTok-only B, seasonal"
+    },
+    {
+      "id": "0033",
+      "slug": "sunlight-age",
+      "title": "How Old Is the Sunlight You See?",
+      "answer_pos": "B",
+      "hook_style": "A",
+      "duration_s": 20.1,
+      "buffer_post_ids": {
+        "tiktok": "6b2ae9f70e2d6912eca96180",
+        "youtube": "6b2aea00a30292cd83227105"
+      },
+      "schedule": {
+        "tiktok": "2026-12-23T10:00-06:00",
+        "youtube": "2026-12-30T10:40-06:00"
+      },
+      "note": "sha 36d221f63e71"
     }
   ],
   "buffer": {

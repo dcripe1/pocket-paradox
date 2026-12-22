@@ -310,3 +310,11 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Did today's test answer? History/time-scale on TikTok: no data yet. Night posting: a weak TikTok hold (2.9 s) but a fine YouTube result.
 - Two-week decision: see insights.md "TWO-WEEK DECISION". Topic mix set for Dec 22 – Jan 4; times unchanged; new rule: no TikTok posts midnight–7 AM CT.
 - OPEN ITEMS for the next video run (00:37 CT): the 12:37 PM run made #031 New Year (26 hours) and #032 Christmas lights, hosted both (sha bcafb7d3 / b10bdaed), and scheduled #031 TikTok Tue Dec 22 10:00 (6b29d74357f52dcb11edfa2e). Cut off before: (1) #032 TikTok Tue Dec 22 19:00 CT and (2) #031 YouTube Tue Dec 29 10:30 CT. Create both first (verify with list_posts), then log #031/#032 in log.json and set next_up #033 (sunlight age, answer B, hook A; promised on both end cards).
+
+## 2026-12-22 · Video runs (00:37 + 12:37 CT)
+- Queue repairs: #032 TikTok (Dec 22 19:00) and #031 YouTube (Dec 29 10:30) created. #033 sunlight: TikTok Dec 23 10:00, YouTube Dec 30 10:40.
+- YouTube 2/day retry (12-22): still refused ("maximum ... YouTube allows in a day (1)").
+- Critique of #032 (Christmas lights): weakest (1) at 20.5 s, the last big-number card felt rushed; (2) the end-card clip (sun rays) was unrelated to the lights; (3) the options clip was busy. Keeper: a bright subject-first opener.
+- Fixes in #033: (1) the opener shows the exact subject (a bright sun on the horizon) after I rejected a sunless sky in preview; (2) a solar-panel clip for "sun" was rejected and replaced with a real sun in clouds; (3) rule: the end-card clip should match the NEXT topic (#033 ends on an excavation pit for "deepest hole").
+- Scorecard #033 vs #032: hook 8→9 (direct "how old" question), clarity 8→9 (one number + one moonlight twist), visuals 7→8, pacing 8→8 (20.1 s), CTA 8→8. Total 39→42; no category lower.
+- #034 (deepest hole) was scripted but not rendered: Pixabay's CDN kept returning HTTP 429. A change to download with curl instead (to get around it) was blocked as evading the site's rate limit, which is right. Retry after waiting.

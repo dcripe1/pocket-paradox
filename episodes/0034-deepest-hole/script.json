@@ -1,0 +1,93 @@
+{
+ "id": "0034",
+ "slug": "deepest-hole",
+ "category": "broad",
+ "lane": "A (physical object)",
+ "hook_type": "how-deep question",
+ "hook_style": "B",
+ "pop_score": 8,
+ "title": "How Deep Is the Deepest Hole Ever Dug?",
+ "tiktok_caption": "Scientists drilled straight down for 20 years. How deep did they get? 🕳️👇 #science #earth #mindblown #funfacts",
+ "description": "How deep is the deepest hole humans have ever dug? About 12.2 km (7.6 miles).\n\nThe Kola Superdeep Borehole in Russia's far north was drilled from 1970 until 1989 and reached 12,262 m. That's deeper than Mount Everest is tall (8,849 m) and deeper than the bottom of the Mariana Trench (about 10,935 m). But it's only about 23 cm (9 inches) wide, and it reached just 0.2% of the way to Earth's center. At the bottom the rock was about 180 °C, too hot to keep drilling.\n\nGot it right? Comment yes or no. Next up: how long until the Sun burns out? Subscribe so you don't miss it.\n\n#Shorts #science #earth #mindblown #funfacts\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": [
+  "deepest hole",
+  "kola borehole",
+  "earth facts",
+  "science",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "say": "Scientists drilled straight down for twenty years. How deep did they get?",
+   "visual": {
+    "type": "title",
+    "text": "The deepest *hole* ever dug"
+   },
+   "footage": [
+    "sinkhole"
+   ]
+  },
+  {
+   "say": "Two kilometers? Forty? Or twelve?",
+   "visual": {
+    "type": "options",
+    "question": "Deepest hole ever drilled...",
+    "options": [
+     "About 2 km",
+     "About 40 km",
+     "About 12 km"
+    ],
+    "correct": 2
+   },
+   "footage": [
+    "quarry"
+   ]
+  },
+  {
+   "say": "Lock it in.",
+   "visual": {
+    "type": "countdown",
+    "seconds": 3
+   },
+   "pause_after": 0.05,
+   "footage": [
+    "oil drilling rig"
+   ]
+  },
+  {
+   "say": "About twelve kilometers. Deeper than Everest is tall.",
+   "reveal": true,
+   "visual": {
+    "type": "big",
+    "above": "Kola borehole",
+    "value": "12.2 km",
+    "below": "*deeper than Everest is tall*"
+   },
+   "footage": [
+    "mount everest"
+   ]
+  },
+  {
+   "say": "But it's only as wide as a dinner plate.",
+   "visual": {
+    "type": "big",
+    "above": "how wide?",
+    "value": "23 cm",
+    "below": "*about a dinner plate*"
+   },
+   "footage": [
+    "measuring tape"
+   ]
+  },
+  {
+   "say": "Got it right? Comment yes or no. Next: how long until the Sun burns out? Subscribe.",
+   "visual": {
+    "type": "comment",
+    "next": "When will the *Sun* burn out?"
+   },
+   "footage": [
+    "sun"
+   ]
+  }
+ ]
+}

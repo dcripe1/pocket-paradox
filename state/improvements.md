@@ -57,3 +57,5 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 - [ ] Pipeline: warn when the title wraps past 3 lines (#029 wrapped to 4).
 - [ ] Pipeline: detect letterboxed clips (black bars) in preview; #030's opener had a black band at the bottom.
 - [x] End of week 2 (12-21): topic mix decided for Dec 22 – Jan 4 (DAILY.md); TikTok night-post rule (hold TikTok until 7 AM CT).
+- [ ] Pixabay CDN 429 (12-22): make fewer downloads per run (preview no more than 1 query per scene, reuse the preview files for the render) and honor Retry-After; never get around the limit.
+- [x] End-card clip must match the NEXT topic (12-22).

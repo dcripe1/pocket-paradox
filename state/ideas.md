@@ -28,8 +28,8 @@
 ## TIME-SCALE bank for YouTube A (EOD 2026-12-19: trillion seconds 713 views + 3 comments, billion seconds 1,031 = our top 2 on YouTube). Rank FIRST for YouTube; check every number in Python
 - [x used #030] Did Cleopatra live closer to the building of the Great Pyramid or to the Moon landing? (Moon landing: Great Pyramid about 2560 BC, Cleopatra died 30 BC, Moon 1969: about 2,530 vs 2,000 years)
 - When did the last woolly mammoths die out? (about 4,000 years ago on Wrangel Island, after the Great Pyramid was built)
-- [x promised #033] How long does sunlight take to reach you? (about 8 min 20 s; the light you see left the Sun before you started this video)
-- How long until the Sun runs out of fuel? (about 5 billion years)
+- [x used #033] How long does sunlight take to reach you? (about 8 min 20 s; the light you see left the Sun before you started this video)
+- [x promised #035] How long until the Sun runs out of fuel? (about 5 billion years)
 - How long ago did T. rex live: closer to us or to Stegosaurus? (us: T. rex about 66–68 Myr ago, Stegosaurus about 150 Myr)
 - How long would a million minutes last? (about 694 days ≈ 1.9 years)
 
@@ -55,7 +55,7 @@ Bar: a question anyone would ask out loud, with an answer they'd repeat at dinne
 - How long would it take to drive to the Sun at highway speed? (100 km/h → ~170 years)
 - How long would it take to walk to the Moon? (5 km/h nonstop → ~8.8 years)
 - How hot is a lightning bolt? (~30,000 K, about 5× the Sun's surface)
-- How deep is the deepest hole ever dug? (Kola Superdeep Borehole, 12.2 km, about 23 cm wide)
+- [x promised #034] How deep is the deepest hole ever dug? (Kola Superdeep Borehole, 12.2 km, about 23 cm wide)
 - How many babies are born every minute? (~250; ~132 million a year)
 - How fast are you spinning right now, sitting still? (up to ~1,670 km/h at the equator; ~1,100 km/h in the US)
 - How old is the oldest living tree? (Great Basin bristlecone "Methuselah", ~4,850 years: older than the pyramids)
