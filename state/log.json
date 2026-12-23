@@ -2002,12 +2002,12 @@
           "engagementRate": 5.07,
           "views": 138,
           "shares": 0,
-          "reach": 116,
+          "reach": 120,
           "totalTimeWatched": 12.42,
           "averageTimeWatched": 5.32
         }
       },
-      "metrics_updated": "2026-12-21"
+      "metrics_updated": "2026-12-22"
     },
     {
       "id": "0025",
@@ -2036,12 +2036,12 @@
           "engagementRate": 1.49,
           "views": 134,
           "shares": 0,
-          "reach": 112,
+          "reach": 132,
           "totalTimeWatched": 10.62,
           "averageTimeWatched": 4.62
         }
       },
-      "metrics_updated": "2026-12-21"
+      "metrics_updated": "2026-12-22"
     },
     {
       "id": "0026",
@@ -2070,12 +2070,12 @@
           "engagementRate": 4.65,
           "views": 258,
           "shares": 0,
-          "reach": 0,
+          "reach": 226,
           "totalTimeWatched": 26.9,
           "averageTimeWatched": 5.89
         }
       },
-      "metrics_updated": "2026-12-21"
+      "metrics_updated": "2026-12-22"
     },
     {
       "id": "0027",
@@ -2104,12 +2104,12 @@
           "engagementRate": 2.02,
           "views": 99,
           "shares": 0,
-          "reach": 0,
+          "reach": 81,
           "totalTimeWatched": 9.52,
           "averageTimeWatched": 5.44
         }
       },
-      "metrics_updated": "2026-12-21"
+      "metrics_updated": "2026-12-22"
     },
     {
       "id": "0028",
@@ -2136,14 +2136,14 @@
           "reactions": 0,
           "comments": 0,
           "engagementRate": 0,
-          "views": 0,
+          "views": 96,
           "shares": 0,
           "reach": 0,
-          "totalTimeWatched": 0,
-          "averageTimeWatched": 0
+          "totalTimeWatched": 7.62,
+          "averageTimeWatched": 4.32
         }
       },
-      "metrics_updated": "2026-12-21"
+      "metrics_updated": "2026-12-22"
     },
     {
       "id": "0029",
@@ -2167,17 +2167,17 @@
       },
       "metrics": {
         "tiktok": {
-          "reactions": 0,
+          "reactions": 1,
           "comments": 0,
-          "engagementRate": 0,
-          "views": 89,
+          "engagementRate": 0.97,
+          "views": 103,
           "shares": 0,
           "reach": 0,
-          "totalTimeWatched": 4.45,
-          "averageTimeWatched": 2.94
+          "totalTimeWatched": 6.67,
+          "averageTimeWatched": 3.68
         }
       },
-      "metrics_updated": "2026-12-21"
+      "metrics_updated": "2026-12-22"
     },
     {
       "id": "0030",
@@ -2204,14 +2204,14 @@
           "reactions": 0,
           "comments": 0,
           "engagementRate": 0,
-          "views": 0,
+          "views": 97,
           "shares": 0,
           "reach": 0,
-          "totalTimeWatched": 0,
-          "averageTimeWatched": 0
+          "totalTimeWatched": 5.53,
+          "averageTimeWatched": 3.32
         }
       },
-      "metrics_updated": "2026-12-21"
+      "metrics_updated": "2026-12-22"
     },
     {
       "id": "0031",
@@ -2228,7 +2228,20 @@
         "tiktok": "2026-12-22T10:00-06:00",
         "youtube": "2026-12-29T10:30-06:00"
       },
-      "note": ""
+      "note": "",
+      "metrics": {
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 86,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 4.32,
+          "averageTimeWatched": 2.92
+        }
+      },
+      "metrics_updated": "2026-12-22"
     },
     {
       "id": "0032",
@@ -2243,7 +2256,20 @@
       "schedule": {
         "tiktok": "2026-12-22T19:00-06:00"
       },
-      "note": "TikTok-only B, seasonal"
+      "note": "TikTok-only B, seasonal",
+      "metrics": {
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        }
+      },
+      "metrics_updated": "2026-12-22"
     },
     {
       "id": "0033",

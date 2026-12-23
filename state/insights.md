@@ -1,3 +1,7 @@
+## EOD 2026-12-22
+- TikTok reach follows watch time: posts held at least 5.8 s broke out (134–718 views); the last 6 held 2.9–4.3 s and all stalled around 100. Fastest fix: movement in the first second, shorter hooks, sports/people topics for TikTok B.
+- 10:00 vs 19:00 TikTok: no clear winner (medians 134 vs 115).
+
 ## TWO-WEEK DECISION (End of week 2, age 14) · written 2026-12-21
 - **Trend line.** YouTube: 21 posts, 8,450 views, median 430/post. TikTok: 31 posts, 4,596 views, median 115/post. YouTube returns about 4× more per post and is the growth engine; TikTok is a cheap second shot (and where sports/Santa break out).
 - **Winners by platform.** YouTube: TIME-SCALE (trillion seconds 1,027 and billion seconds 1,031, the two best) and physical objects (cloud 620 in 22 h, gold 623, soda 625, Earths 593, ants 589). Losers: "your lifetime" (walking 18, heart 296), sports (NFL 128), snowman 138. TikTok: sports (NFL 718, soccer 258 + 3 comments), Santa 637. Losers: Christmas trees 89 (2.9 s avg, posted 1:35 AM), snowman 88, walking 84.
