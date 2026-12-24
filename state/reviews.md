@@ -324,3 +324,11 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Time test (Dec 16–22) result: 10:00 median about 134 views, 19:00 median about 115. Too close to call; keep both slots.
 - YouTube: trees vs stars (#023, posted 11:14 CT) has no data yet; cloud 620, trillion 1,027.
 - Improvement made: a TikTok hold rule in DAILY.md (below).
+
+## 2026-12-23/24 · Video runs
+- Scheduled: #034 deepest hole (TikTok Dec 23 19:00; YouTube now Jan 1 11:00 after the ball session moved it), #037 tennis serve (TikTok Dec 24 10:00), #035 Sun burns out (TikTok Dec 24 19:00, YouTube Jan 2 11:10).
+- Another session (owner-approved) added the Times Square ball video as #036 (YouTube/TikTok Dec 30). I renumbered my tennis episode 0036 → 0037 and re-rendered it so two videos don't both say #036 (correct answer moved to C).
+- YouTube 2/day: not re-tested this run (refused on 12-22).
+- Critique of #034: weakest (1) the first render used the old shoreline clip because script.json still had the old search terms (the preview had used new ones); (2) the countdown clip (a city construction site) was off-topic; (3) the "23 cm" card sat on an office clip. Keeper: the shovel opener with motion.
+- Fixes: (1) RULE: after changing preview queries, write the same queries into script.json before rendering (missed twice now); (2) hockey was dropped for tennis after the preview found almost no hockey footage (green-screen pucks, a grill), so check footage depth before scripting a sports topic; (3) fact wording: "faster than a blink" → "about one blink" (0.33 s vs a 0.1–0.4 s blink).
+- Scorecard: #035 vs #034: hook 8→9, clarity 9→9, visuals 7→8 (candle metaphor for "burning out"), pacing 8→8, CTA 8→8: 40→42. #037 (sports B): hook 9, clarity 9, visuals 7 (aerial courts), pacing 8, CTA 8 = 41.

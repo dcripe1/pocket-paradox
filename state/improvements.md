@@ -61,3 +61,5 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 - [x] End-card clip must match the NEXT topic (12-22).
 - [x] TikTok hold rule (EOD 12-22): 3 posts in a row under 4.5 s → next B is sports/motion, hook ≤ 8 words, moving first clip.
 - [ ] Make the render log the first clip's motion (frame difference in the first 1 s) and warn when it is nearly still.
+- [ ] prev.py should write its final queries into script.json, so the render uses the clips that were previewed (12-24, missed twice).
+- [x] Check Pixabay footage depth before scripting a sports topic (hockey had none, 12-24).

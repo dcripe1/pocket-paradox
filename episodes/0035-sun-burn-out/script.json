@@ -1,0 +1,93 @@
+{
+ "id": "0035",
+ "slug": "sun-burn-out",
+ "category": "time-scale",
+ "lane": "A (time-scale)",
+ "hook_type": "how-long question",
+ "hook_style": "A",
+ "pop_score": 9,
+ "title": "When Will the Sun Burn Out?",
+ "tiktok_caption": "The Sun won't shine forever. How long until it runs out of fuel? ☀️👇 #space #sun #mindblown #funfacts",
+ "description": "How long until the Sun burns out? About 5 billion years.\n\nThe Sun is about 4.6 billion years old and has used up roughly half of the hydrogen in its core. In about 5 billion years it will run out, swell into a red giant big enough to swallow Mercury and Venus, then shrink into a white dwarf about the size of Earth. Long before that, in about 1 billion years, it will be roughly 10% brighter, enough to boil away Earth's oceans.\n\nGot it right? Comment yes or no. Next up: how old is the oldest tree alive? Subscribe so you don't miss it.\n\n#Shorts #space #sun #mindblown #funfacts\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": [
+  "sun",
+  "space facts",
+  "red giant",
+  "astronomy",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "say": "How long until the Sun runs out of fuel?",
+   "visual": {
+    "type": "title",
+    "text": "When will the *Sun* burn out?"
+   },
+   "footage": [
+    "solar flare"
+   ]
+  },
+  {
+   "say": "Five billion years? Fifty million? Or five hundred billion?",
+   "visual": {
+    "type": "options",
+    "question": "The Sun runs out of fuel in...",
+    "options": [
+     "About 5 billion yrs",
+     "About 50 million yrs",
+     "About 500 billion yrs"
+    ],
+    "correct": 0
+   },
+   "footage": [
+    "planet earth space"
+   ]
+  },
+  {
+   "say": "Lock it in.",
+   "visual": {
+    "type": "countdown",
+    "seconds": 3
+   },
+   "pause_after": 0.05,
+   "footage": [
+    "desert sand dunes"
+   ]
+  },
+  {
+   "say": "About five billion years. It's halfway through its life.",
+   "reveal": true,
+   "visual": {
+    "type": "big",
+    "above": "fuel left",
+    "value": "5 billion yrs",
+    "below": "*it's 4.6 billion now*"
+   },
+   "footage": [
+    "sun burning"
+   ]
+  },
+  {
+   "say": "Then it swells up and swallows Mercury and Venus.",
+   "visual": {
+    "type": "big",
+    "above": "red giant",
+    "value": "100× wider",
+    "below": "*Mercury and Venus: gone*"
+   },
+   "footage": [
+    "sunset red sky"
+   ]
+  },
+  {
+   "say": "Got it right? Comment yes or no. Next: how old is the oldest tree alive? Subscribe.",
+   "visual": {
+    "type": "comment",
+    "next": "How old is the oldest *tree* alive?"
+   },
+   "footage": [
+    "old tree trunk"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "0037",
+ "slug": "tennis-serve",
+ "category": "sports",
+ "lane": "B (sports)",
+ "hook_type": "how-fast question",
+ "hook_style": "A",
+ "pop_score": 9,
+ "title": "How Fast Is the Fastest Tennis Serve?",
+ "tiktok_caption": "The fastest tennis serve ever measured. How fast was it? 🎾👇 #tennis #sports #mindblown #funfacts",
+ "description": "",
+ "tags": [
+  "tennis",
+  "serve",
+  "sports",
+  "mindblown",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "say": "How fast is the fastest tennis serve ever?",
+   "visual": {
+    "type": "title",
+    "text": "Fastest tennis *serve* ever?"
+   },
+   "footage": [
+    "tennis ball"
+   ]
+  },
+  {
+   "say": "A hundred kilometers an hour? Six hundred? Or two hundred sixty?",
+   "visual": {
+    "type": "options",
+    "question": "Fastest serve ever measured...",
+    "options": [
+     "About 100 km/h",
+     "About 600 km/h",
+     "About 260 km/h"
+    ],
+    "correct": 2
+   },
+   "footage": [
+    "tennis match"
+   ]
+  },
+  {
+   "say": "Lock it in.",
+   "visual": {
+    "type": "countdown",
+    "seconds": 3
+   },
+   "pause_after": 0.05,
+   "footage": [
+    "tennis ball bounce"
+   ]
+  },
+  {
+   "say": "About two hundred sixty-three kilometers an hour. A hundred sixty-three miles per hour.",
+   "reveal": true,
+   "visual": {
+    "type": "big",
+    "above": "Sam Groth, 2012",
+    "value": "263 km/h",
+    "below": "*163 mph*"
+   },
+   "footage": [
+    "tennis player"
+   ]
+  },
+  {
+   "say": "It crosses the whole court in under half a second.",
+   "visual": {
+    "type": "big",
+    "above": "across the court",
+    "value": "< 0.5 s",
+    "below": "*about one blink*"
+   },
+   "footage": [
+    "tennis racket"
+   ]
+  },
+  {
+   "say": "Got it right? Comment yes or no. Next: how old is the oldest tree alive? Follow.",
+   "visual": {
+    "type": "comment",
+    "next": "How old is the oldest *tree* alive?"
+   },
+   "footage": [
+    "old tree trunk"
+   ]
+  }
+ ]
+}

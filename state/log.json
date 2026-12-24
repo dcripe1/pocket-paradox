@@ -2287,6 +2287,55 @@
         "youtube": "2026-12-30T10:40-06:00"
       },
       "note": "sha 36d221f63e71"
+    },
+    {
+      "id": "0034",
+      "slug": "deepest-hole",
+      "title": "How Deep Is the Deepest Hole Ever Dug?",
+      "answer_pos": "C",
+      "hook_style": "B",
+      "duration_s": 21.1,
+      "buffer_post_ids": {
+        "tiktok": "6b2be96fcc7c54bb33d07a55",
+        "youtube": "6b2c8efcfbf01ead73e88652"
+      },
+      "schedule": {
+        "tiktok": "2026-12-23T19:00-06:00",
+        "youtube": "moved by the ball session to 2027-01-01 11:00 CT"
+      },
+      "note": "sha 484f73c5fdb7"
+    },
+    {
+      "id": "0035",
+      "slug": "sun-burn-out",
+      "title": "When Will the Sun Burn Out?",
+      "answer_pos": "A",
+      "hook_style": "A",
+      "duration_s": 21.4,
+      "buffer_post_ids": {
+        "tiktok": "6b2d1d37f2806e55d405fc3d",
+        "youtube": "6b2d1d4219ced2050ab8ea5e"
+      },
+      "schedule": {
+        "tiktok": "2026-12-24T19:00-06:00",
+        "youtube": "2027-01-02T11:10-06:00"
+      },
+      "note": "sha 2bd4c483ffda"
+    },
+    {
+      "id": "0037",
+      "slug": "tennis-serve",
+      "title": "How Fast Is the Fastest Tennis Serve?",
+      "answer_pos": "C",
+      "hook_style": "A",
+      "duration_s": 23.0,
+      "buffer_post_ids": {
+        "tiktok": "6b2d1d2bcf4001168b7ce6c1"
+      },
+      "schedule": {
+        "tiktok": "2026-12-24T10:00-06:00"
+      },
+      "note": "TikTok-only sports B (hold rule). Renumbered from 0036: #036 is the owner-approved Times Square ball video. sha 64dfb1eee910"
     }
   ],
   "buffer": {
