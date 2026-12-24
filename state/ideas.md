@@ -19,7 +19,7 @@
 
 ## NEW YEAR bank (weekly review 2026-12-20; Dec 26–31 TikTok B, the time-zone one is good for YouTube A). Check every number before use
 - [x used #031] How long does New Year's Eve last around the whole world? (about 26 hours, from Kiribati UTC+14 to Baker Island UTC−12; time-scale → YouTube A)
-- How heavy is the Times Square ball? (about 11,875 lb ≈ 5,400 kg, 2,688 Waterford crystals, 12 ft wide; Times Square Alliance)
+- [x used: finished video from the owner's PC, approved by dc 12-23 for Wed Dec 30, YouTube 10:40 CT and TikTok 10:00 CT. DO NOT make another, keep both slots free, and keep media/pocket-paradox-ball.mp4 until it has posted] How heavy is the Times Square ball? (12,350 lb, Constellation Ball, 12.5 ft; timessquarenyc.org, checked 12-23. The older 11,875 lb is for the previous ball)
 - How much confetti falls on Times Square at midnight? (about 3,000 lb; Times Square Alliance)
 - How many bubbles are in one glass of champagne? (about 1 million; Liger-Belair, Univ. of Reims; say "about")
 - How many New Year's resolutions are kept? (often cited about 9%; disputed: use a range and say "studies suggest")
@@ -74,13 +74,13 @@ Bar: a question anyone would ask out loud, with an answer they'd repeat at dinne
 1. [x used #018] snowman weight
 2. [x used #019] NFL distance per game
 3. How far will you walk in your life? (about 4 times around the Earth; check in Python)
-4. Times Square ball weight: hold for Dec 29–30
+4. [x used, posts Dec 30] Times Square ball weight
 
 ## Trend ideas (weekly review 2026-12-13; check every number in Python before use)
 - [x used #016] How fast would Santa have to go? (18,000 homes/s; 1,800 km/s)
 - [holiday] How much water does a real Christmas tree drink in a day? (about 1 quart per inch of trunk width) · score 8
 - [holiday] How heavy is a life-size snowman? (three snowballs, snow density) · score 8
-- [New Year, post Dec 30/31] How heavy is the Times Square ball? (crystal count and weight) · score 9
+- [x used: finished video from the owner's PC, approved by dc 12-23 for Wed Dec 30, YouTube 10:40 CT and TikTok 10:00 CT. DO NOT make another, keep both slots free, and keep media/pocket-paradox-ball.mp4 until it has posted] How heavy is the Times Square ball? (12,350 lb, Constellation Ball, 12.5 ft; timessquarenyc.org, checked 12-23. The older 11,875 lb is for the previous ball)
 - [football] How far does an NFL receiver run in one game? · score 8
 - [holiday] How many miles of lights are on the Rockefeller tree? · score 8
 
