@@ -1,7 +1,7 @@
 # Idea backlog
 
 ## Checked ideas (score each with the Popularity checklist before using; numbers checked 2026-12-10)
-- How long to spend $1 billion at $1,000 a day? (~2,740 years: you would have had to start around 700 BC to finish today)
+- [x used by the project thread, Jan 4] How long to spend $1 billion at $1,000 a day? (~2,740 years: you would have had to start around 700 BC to finish today)
 - [x used #017] How tall is a stack of a billion $1 bills? (≈110 km, past the edge of space at 100 km; bill ≈ 0.11 mm)
 - [x used #013] How many times does your heart beat in a lifetime? (~3 billion at 70 bpm over 80 years)
 - How far do you walk in a lifetime? (~166,000 km at 7,500 steps/day: 4 times around Earth)
@@ -27,11 +27,11 @@
 
 ## TIME-SCALE bank for YouTube A (EOD 2026-12-19: trillion seconds 713 views + 3 comments, billion seconds 1,031 = our top 2 on YouTube). Rank FIRST for YouTube; check every number in Python
 - [x used #030] Did Cleopatra live closer to the building of the Great Pyramid or to the Moon landing? (Moon landing: Great Pyramid about 2560 BC, Cleopatra died 30 BC, Moon 1969: about 2,530 vs 2,000 years)
-- When did the last woolly mammoths die out? (about 4,000 years ago on Wrangel Island, after the Great Pyramid was built)
+- [x used by the new-style test 12-26–30] When did the last woolly mammoths die out? (about 4,000 years ago on Wrangel Island, after the Great Pyramid was built)
 - [x used #033] How long does sunlight take to reach you? (about 8 min 20 s; the light you see left the Sun before you started this video)
 - [x used #035] How long until the Sun runs out of fuel? (about 5 billion years)
-- How long ago did T. rex live: closer to us or to Stegosaurus? (us: T. rex about 66–68 Myr ago, Stegosaurus about 150 Myr)
-- How long would a million minutes last? (about 694 days ≈ 1.9 years)
+- [x used by the project thread, Jan 5] How long ago did T. rex live: closer to us or to Stegosaurus? (us: T. rex about 66–68 Myr ago, Stegosaurus about 150 Myr)
+- How long would a million minutes last? (careful: the project thread did million HOURS on Dec 25) (about 694 days ≈ 1.9 years)
 
 ## SPORTS & FAMOUS-FIGURE bank
 - [x used #037] Fastest tennis serve (263 km/h, Groth 2012)

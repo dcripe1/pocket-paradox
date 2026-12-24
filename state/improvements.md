@@ -63,3 +63,5 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 - [ ] Make the render log the first clip's motion (frame difference in the first 1 s) and warn when it is nearly still.
 - [ ] prev.py should write its final queries into script.json, so the render uses the clips that were previewed (12-24, missed twice).
 - [x] Check Pixabay footage depth before scripting a sports topic (hockey had none, 12-24).
+- [ ] Buffer caps each channel at 10 scheduled posts (12-24). The queue can't run more than about 10 posts ahead, so check the count before making episodes.
+- [ ] When the CDN rate-limits, the render should use preview clips already in _footage without calling the search API.

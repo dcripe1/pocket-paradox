@@ -1,0 +1,93 @@
+{
+ "id": "0039",
+ "slug": "wrap-presents",
+ "category": "seasonal",
+ "lane": "B (seasonal)",
+ "hook_type": "how-long question",
+ "hook_style": "A",
+ "pop_score": 9,
+ "title": "How Long to Wrap a Gift for Everyone?",
+ "tiktok_caption": "One person wraps a present for every human on Earth. How long would it take? 🎁👇 #christmas #presents #mindblown #funfacts",
+ "description": "",
+ "tags": [
+  "christmas",
+  "presents",
+  "wrapping",
+  "holiday",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "say": "How long would it take to wrap a present for everyone on Earth?",
+   "visual": {
+    "type": "title",
+    "text": "A gift for *everyone*?"
+   },
+   "footage": [
+    "wrapping christmas gift"
+   ]
+  },
+  {
+   "say": "Three years? Thirty thousand? Or three hundred?",
+   "visual": {
+    "type": "options",
+    "question": "One person, 2 minutes a gift...",
+    "options": [
+     "About 3 years",
+     "About 30,000 years",
+     "About 300 years"
+    ],
+    "correct": 1
+   },
+   "footage": [
+    "christmas presents"
+   ]
+  },
+  {
+   "say": "Lock it in.",
+   "visual": {
+    "type": "countdown",
+    "seconds": 3
+   },
+   "pause_after": 0.05,
+   "footage": [
+    "christmas ribbon"
+   ]
+  },
+  {
+   "say": "About thirty thousand years, nonstop.",
+   "reveal": true,
+   "visual": {
+    "type": "big",
+    "above": "8 billion gifts",
+    "value": "30,000 yrs",
+    "below": "*no sleep, no breaks*"
+   },
+   "footage": [
+    "gift box"
+   ]
+  },
+  {
+   "say": "You'd have to start before the last ice age ended.",
+   "visual": {
+    "type": "big",
+    "above": "start date",
+    "value": "28,000 BC",
+    "below": "*during the ice age*"
+   },
+   "footage": [
+    "snow mountains"
+   ]
+  },
+  {
+   "say": "Got it right? Comment yes or no. Merry Christmas! Follow for more.",
+   "visual": {
+    "type": "comment",
+    "next": "Merry *Christmas*!"
+   },
+   "footage": [
+    "christmas lights"
+   ]
+  }
+ ]
+}

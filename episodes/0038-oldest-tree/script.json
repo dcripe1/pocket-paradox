@@ -1,0 +1,93 @@
+{
+ "id": "0038",
+ "slug": "oldest-tree",
+ "category": "broad",
+ "lane": "A (time-scale)",
+ "hook_type": "how-old question",
+ "hook_style": "B",
+ "pop_score": 9,
+ "title": "How Old Is the Oldest Tree Alive?",
+ "tiktok_caption": "There's a tree in California older than the pyramids. How old is it? 🌲👇 #nature #trees #mindblown #funfacts",
+ "description": "How old is the oldest tree alive? About 4,850 years.\n\n\"Methuselah\" is a Great Basin bristlecone pine in California's White Mountains. Tree-ring counts put its first year at about 2833 BC, making it about 4,850 years old. That's older than the Great Pyramid of Giza (finished around 2560 BC). Its exact spot is kept secret to protect it. (Clonal colonies like Pando are older as a group, but Methuselah is the oldest known single tree with a counted age.)\n\nGot it right? Comment yes or no. Next up: how many babies are born every minute? Subscribe so you don't miss it.\n\n#Shorts #nature #trees #mindblown #funfacts\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": [
+  "oldest tree",
+  "bristlecone pine",
+  "methuselah",
+  "nature",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "say": "One tree has been alive since before the pyramids. How old is it?",
+   "visual": {
+    "type": "title",
+    "text": "The oldest *tree* alive"
+   },
+   "footage": [
+    "pine tree wind"
+   ]
+  },
+  {
+   "say": "Forty-eight hundred years? A thousand? Or forty thousand?",
+   "visual": {
+    "type": "options",
+    "question": "Oldest single tree alive...",
+    "options": [
+     "About 4,850 yrs",
+     "About 1,000 yrs",
+     "About 40,000 yrs"
+    ],
+    "correct": 0
+   },
+   "footage": [
+    "old tree"
+   ]
+  },
+  {
+   "say": "Lock it in.",
+   "visual": {
+    "type": "countdown",
+    "seconds": 3
+   },
+   "pause_after": 0.05,
+   "footage": [
+    "forest mountains"
+   ]
+  },
+  {
+   "say": "About four thousand eight hundred fifty years.",
+   "reveal": true,
+   "visual": {
+    "type": "big",
+    "above": "bristlecone pine",
+    "value": "4,850 yrs",
+    "below": "*nicknamed Methuselah*"
+   },
+   "footage": [
+    "gnarled tree"
+   ]
+  },
+  {
+   "say": "It was already old when the Great Pyramid was built.",
+   "visual": {
+    "type": "big",
+    "above": "older than",
+    "value": "the pyramids",
+    "below": "*by about 270 years*"
+   },
+   "footage": [
+    "pyramids egypt"
+   ]
+  },
+  {
+   "say": "Got it right? Comment yes or no. Next: how many babies are born every minute? Subscribe.",
+   "visual": {
+    "type": "comment",
+    "next": "Babies born every *minute*?"
+   },
+   "footage": [
+    "newborn baby"
+   ]
+  }
+ ]
+}
