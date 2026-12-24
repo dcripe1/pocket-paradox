@@ -18,3 +18,9 @@ Each run MUST make this topic next (it was teased on screen), then replace it wi
 - TikTok 10:00 CT: Dec 31 million hours, Jan 1 $1 billion, Jan 2 T. rex, Jan 3 space station, Jan 4 Mars volcano.
 - Keep those days and topics free. Our next free YouTube day after #038 (Jan 3) is Jan 8. Keep branch claude/new-style-media until Jan 8.
 - The next YouTube episode after #038 is #040 "Babies born every minute?" (teased in #038), for Jan 8.
+
+## Reserved by the project thread, 3rd batch (owner-approved 12-24 5:40 PM CT)
+- TikTok 10:00 CT: Jan 5 drive to the Sun, Jan 6 biggest gold coin, Jan 7 Greenland shark age, Jan 8 fastest roller coaster, Jan 9 biggest wave surfed.
+- YouTube 11:00 CT: Jan 9, 10, 11, 12, 13 (same topics, same order).
+- Ours on YouTube: Jan 3 (#038), Jan 8 (#040), then Jan 14. Topics above are USED. Keep branch claude/new-style-media until Jan 14.
+- TikTok: our 10:00 slot is taken Dec 26–Jan 9 except Dec 30 10:00 (ball) — use the 19:00 slots on those days (Dec 30 19:00 is also taken).

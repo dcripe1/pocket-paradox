@@ -54,7 +54,7 @@
 Bar: a question anyone would ask out loud, with an answer they'd repeat at dinner. No "how many X fill Y" or "in your life" two episodes running; vary the format (how much / how long would it take / which is bigger / how many right now).
 - How many people are up in the sky on planes right now? (roughly 500,000–1 million at busy times; use a range)
 - [x used #025] How many people have EVER lived? (~117 billion, Population Reference Bureau; today's 8 billion ≈ 7%)
-- How long would it take to drive to the Sun at highway speed? (100 km/h → ~170 years)
+- [x used by the project thread, Jan 5] How long would it take to drive to the Sun at highway speed? (100 km/h → ~170 years)
 - How long would it take to walk to the Moon? (5 km/h nonstop → ~8.8 years)
 - How hot is a lightning bolt? (~30,000 K, about 5× the Sun's surface)
 - [x used #034] How deep is the deepest hole ever dug? (Kola Superdeep Borehole, 12.2 km, about 23 cm wide)
