@@ -38,3 +38,8 @@ Each run MUST make this topic next (it was teased on screen), then replace it wi
 - TikTok 10:00 CT: Jan 10 billion minutes, Jan 11 one inch of rain on a football field, Jan 12 Earth's history in one year, Jan 13 neutron-star sugar cube, Jan 14 walking to the Moon. YouTube 11:00 CT Jan 17–21 (same order; may go through Relay).
 - Topics above are USED (incl. walk to the Moon). Our YouTube days: Jan 3, Jan 8, Jan 16 (only if the thread doesn't use it by Jan 3), then Jan 22 on. Keep branch claude/new-style-media until Jan 22.
 - TikTok: our 10:00 slots are taken Dec 26 – Jan 14 (except where noted). Use 19:00 slots.
+
+## Project thread update 12-25 11:42 AM CT
+- Jan 16 YouTube is now TAKEN (million hours, moved after Buffer refused it Dec 25). Our YouTube days: Jan 3 (#038 at 11:20 CT, keep that exact time), Jan 8, then Jan 22 on (the thread may ask dc about #017 for Jan 22).
+- Do NOT retry the failed Dec 25 YouTube post in Buffer (it would double-post).
+- Reminder: Buffer's free plan allows 1 YouTube Short per ROLLING 24 h, so every YouTube slot must be more than 24 h after the previous one.
