@@ -27,3 +27,9 @@ Each run MUST make this topic next (it was teased on screen), then replace it wi
 
 ## Project thread update 12-24 7:15 PM CT (owner-approved)
 - YouTube Jan 5 11:00 CT: a long 16:9 video ("Guess the Speed: 20 Questions"). The T. rex Short moves to YouTube Jan 14. Our free YouTube days: Jan 3 (#038), Jan 8 (#040), then Jan 15. TikTok unchanged. The thread schedules these itself.
+
+## Project thread updates 12-25 (owner-approved)
+- YouTube Jan 15 11:00 CT: second long video ("Guess the Weight: 20 Questions"). Leave Jan 16 open until Jan 3 (the thread may post #017 billion stack then). Our next free YouTube day after Jan 8 is Jan 17 (Jan 16 if the thread doesn't take it by Jan 3).
+- YouTube Jan 5–7 and Jan 9–15 are posted through Relay, not Buffer, so they may not appear in Buffer, but those days are TAKEN. Our Jan 3 and Jan 8 YouTube posts still go through Buffer. TikTok stays in Buffer.
+- Keep branch claude/new-style-media until Jan 16.
+- Dec 25: #039 Christmas TikTok missed its 10:00 slot (the create waited on an unanswered approval). If it's still Dec 25 when you read this, post it at once (shareNow); after Dec 25, drop it (seasonal).
