@@ -1,0 +1,1726 @@
+<!doctype html>
+<!-- The local calendar date seeds the range and thumb. Alternating position bands
+keep answers at 15–85% (log above 1,000), with the thumb at least 25% away.
+Calendar days reuse v1 integer keys. The next local midnight follows DST. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guess It · Beat Yesterday</title>
+<meta name="description" content="Guess the number behind surprising real facts. One new question a day, or five quick ones in a row.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236144da'/%3E%3Ctext x='16' y='24' font-family='Arial' font-weight='900' font-size='23' text-anchor='middle' fill='%23ffce50'%3E?%3C/text%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{--ink:#171932;--green:#a9f589;--gold:#ffce50;--purple:#6144da;--line:2px solid var(--ink)}
+body{margin:0;color:var(--ink);font:16px/1.4 system-ui,sans-serif;background:radial-gradient(#ddd9ed 1px,transparent 1.3px) 0 0/19px 19px,#f3f1ff}
+main{width:min(100% - 32px,460px);margin:auto;padding:clamp(14px,3vh,38px) 0 24px}
+header,.row,.ends,nav{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header,nav{margin-bottom:16px}
+.logo{font:bold italic 34px/.98 Arial,sans-serif;letter-spacing:-2px;-webkit-text-stroke:1px}
+.logo span{color:var(--purple)}
+small,.label{display:block;font-size:11px;font-weight:850;letter-spacing:1.2px;text-transform:uppercase}
+small{margin:5px 0 0 3px}
+.streak{background:white;border:var(--line);border-radius:30px;padding:8px 11px;font-size:13px;font-weight:800;box-shadow:0 3px var(--ink)}
+.tools{display:flex;align-items:center;gap:8px}
+#sound{width:48px;padding:0;border-radius:50%;background:white;font-size:18px}
+#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9}
+article{border:var(--line);border-radius:26px;background:white;box-shadow:4px 6px var(--ink);overflow:hidden}
+.hero{background:var(--gold);padding:16px 20px 20px;border-bottom:var(--line)}
+.hero[data-theme=animals]{background:#b9f0a0}.hero[data-theme=space]{background:#c9bcff}.hero[data-theme=food]{background:#ffb59f}
+#pic{float:right;font-size:clamp(54px,17vw,76px);line-height:1;margin:12px 0 0 10px;transform:rotate(9deg)}
+#themes{display:flex;flex-wrap:wrap;gap:6px;justify-content:space-between;margin:-6px 0 14px}#themes button{min-height:44px;flex:1 0 auto;padding:4px 8px;border-radius:22px;font-size:14px;background:white}#themes button[aria-pressed=true]{background:var(--ink);color:white}
+dialog{border:var(--line);border-radius:24px;padding:20px;width:min(100% - 28px,420px);max-height:90vh;color:var(--ink);box-shadow:4px 6px var(--ink)}dialog::backdrop{background:#171932b0}
+dialog h2{margin:0 0 12px;font-size:26px;letter-spacing:-.5px}dialog h3{font-size:14px;margin:16px 0 6px}
+#nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0}#nums div{background:#f3f1ff;border-radius:14px;padding:9px 4px;text-align:center}#nums dd{margin:0;font-size:25px;font-weight:900;line-height:1.1;color:var(--purple)}#nums dt{font-size:12px;font-weight:700}
+#wins div{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:800;margin:4px 0}#wins span{width:70px;white-space:nowrap}#wins i{font-style:normal;background:var(--green);border:var(--line);border-radius:7px;padding:1px 7px;min-width:26px;text-align:right}
+#week{display:flex;align-items:flex-end;gap:5px;height:92px}#week div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%;font-size:11px;font-weight:700;text-align:center;min-width:0}#week i{display:block;background:var(--gold);border:var(--line);border-radius:6px 6px 0 0;min-height:4px}#week .none i{background:#eae8f4;border-color:#c9c4e0}
+.badge{background:var(--ink);color:white;border-radius:20px;padding:6px 11px}
+h1{font-size:clamp(23px,6.6vw,31px);line-height:1.1;letter-spacing:-1px;margin:16px 0 0;font-weight:900}
+svg{float:right;width:24%;margin:12px -6px 0 7px;transform:rotate(9deg)}
+.hero:after{content:"";display:block;clear:both}
+.panel{padding:18px;text-align:center}
+.value{font-size:clamp(38px,11vw,54px);font-weight:900;line-height:1.12;letter-spacing:-2px;color:var(--purple);overflow-wrap:anywhere}
+.unit{font-size:15px;font-weight:700}
+input[type=range]{margin:6px 0 0;width:100%;height:48px;appearance:none;background:transparent;cursor:pointer;display:block;--fill:linear-gradient(to right,var(--purple) var(--p),#e8e4f7 var(--p))}
+input::-webkit-slider-runnable-track{height:14px;border:var(--line);border-radius:12px;background:var(--fill)}
+input::-moz-range-track{height:10px;border:var(--line);border-radius:12px;background:var(--fill)}
+input::-webkit-slider-thumb{appearance:none;width:34px;height:34px;background:var(--gold);border:3px solid var(--ink);border-radius:50%;margin-top:-12px;box-shadow:0 3px var(--ink)}
+input::-moz-range-thumb{width:28px;height:28px;background:var(--gold);border:3px solid var(--ink);border-radius:50%;box-shadow:0 3px var(--ink)}
+.row.label{display:flex}#date{white-space:nowrap}
+.ends{font-size:13px;font-weight:750;color:#57556c}
+button,input:not([type=range]){font:inherit;font-weight:800;border:var(--line);background:#f3f1ff;color:inherit;border-radius:14px;min-height:48px;min-width:0;text-align:center}
+button{cursor:pointer;touch-action:manipulation}
+button:enabled:active{transform:translateY(3px);box-shadow:none}
+button:disabled{background:#eae8f4;color:#65617b;cursor:default;box-shadow:none}
+:focus-visible{outline:3px solid #1763d8;outline-offset:3px}
+nav button,form label{flex:1;min-width:0}
+nav button[aria-pressed=true]{background:var(--purple);color:white}
+input:not([type=range]){width:100%;background:white}
+.adjust{display:grid;grid-template-columns:20% 1fr 20%;gap:8px;margin:12px 0}
+.primary{width:100%;font-size:18px;min-height:54px;background:var(--green);box-shadow:0 4px var(--ink)}
+.hint,footer,#notice,#source{font-size:13px;text-align:center;color:#4c4965;font-weight:600}
+.hint,details{margin:12px 0 0}
+footer{margin-top:22px}
+summary{cursor:pointer;text-decoration:underline;padding:8px}
+#notice,#invalid{color:#882c19}
+.meter{height:18px;background:#eeeafa;border:var(--line);border-radius:14px;overflow:hidden;margin:8px 0}
+#miss{height:100%;background:#ff785f}
+#result .row{margin-top:16px;font-weight:750;font-size:14px}
+#source,#preview{margin:15px 0;white-space:pre-line;overflow-wrap:anywhere}
+#preview{font-size:14px;font-weight:700;background:#f3f1ff;padding:12px;border-radius:14px}
+textarea{font:inherit;width:100%;margin-top:14px}
+#copy{border:none;text-decoration:underline;background:none}
+.votes{display:flex;gap:8px;justify-content:center;margin:14px 0 2px}
+.votes button{flex:1;max-width:170px;height:44px;min-height:44px;padding:0 8px;font-size:15px;white-space:nowrap;background:white;border:1px solid #c9c4e0;border-radius:22px}
+.votes button[aria-pressed=true]{background:var(--gold);border:2px solid var(--ink)}
+.votes.voted button[aria-pressed=false]{opacity:.5}
+#copyVotes{border:none;background:none;text-decoration:underline;font-size:13px;min-height:36px;color:#4c4965}
+#voteNote{display:block;min-height:18px;font-size:13px;font-weight:700;color:#4c4965}
+#clue{min-height:36px;padding:7px 8px;margin-bottom:10px;border-radius:11px;background:#fff1c7;font-size:15px;font-weight:850}
+#history{font-size:14px;font-weight:750;color:#4c4965;margin-top:8px}
+#history div{padding:3px 8px}
+.hint{min-height:19px}
+#react{font-size:25px;font-weight:900;line-height:1.15;letter-spacing:-.5px;margin-bottom:12px}
+#fact{margin:16px 0 0;padding:12px 14px;border:var(--line);border-radius:14px;background:#fff1c7;font-weight:700;text-align:left}
+#fact b{display:block;font-size:11px;letter-spacing:1.2px;text-transform:uppercase}
+#fact a{display:inline-block;font-size:13px;color:inherit;margin-top:6px;overflow-wrap:anywhere}
+#tomorrow{font-weight:800;margin:16px 0 0}
+.plain{width:100%;margin-top:12px}
+form label{display:block;font-weight:750;margin-bottom:14px}
+form input{margin-top:5px}
+@keyframes pop{from{opacity:0;transform:scale(.7) rotate(-6deg)}}
+@media(prefers-reduced-motion:no-preference){#result .value{animation:pop .35s ease-out}}
+@media(max-width:359px){.logo{font-size:27px}.streak{padding:8px}.streak{white-space:nowrap;font-size:12px}#sound{width:44px}nav button{font-size:14px;padding:0 4px;white-space:nowrap}header small{white-space:nowrap;font-size:9px}#themes{gap:4px}#themes button{font-size:13px;padding:4px 3px}}
+@media(min-width:700px) and (max-height:640px){main{width:min(100% - 32px,980px);display:grid;grid-template-columns:1fr 1fr;column-gap:16px;padding-top:10px}#notice,#themes,article,footer{grid-column:1/-1}#themes{justify-content:center;margin:0 0 10px}#themes button{flex:none;padding:4px 18px}article{display:grid;grid-template-columns:1fr 1.15fr}.hero{border-bottom:0;border-right:var(--line)}.hero h1{font-size:clamp(24px,3.4vw,38px);margin-top:18px}.panel{padding:12px 18px}.adjust{margin:8px 0}footer{margin-top:10px}}
+#dots{display:flex;gap:7px;justify-content:center;margin:0 0 12px}#dots i{flex:1;max-width:58px;font:800 13px/26px system-ui,sans-serif;border:var(--line);border-radius:9px;background:#f3f1ff;min-height:30px}
+@media(max-height:700px){main{padding-top:10px}header,nav{margin-bottom:10px}.panel,.hero{padding:12px 16px}h1{margin-top:12px}}
+</style>
+</head>
+<body>
+<canvas id="confetti" hidden aria-hidden="true"></canvas>
+<main>
+<header>
+<div><div class="logo">Guess <span>It!</span></div><small>Beat Yesterday</small></div>
+<div class="tools"><button id="sound" type="button"></button><button class="streak" id="stats" type="button" aria-haspopup="dialog" aria-label="Your stats">🔥 <span id="streak"></span></button></div>
+</header>
+<nav><button id="daily">Daily</button><button id="quick">Quick Five</button><button id="duo">2 Players</button></nav>
+<div id="themes" role="group" aria-label="Theme" hidden></div>
+<div id="notice" role="status"></div>
+<article>
+<div class="hero" id="hero">
+<div class="row label"><span class="badge" id="badge"></span><span id="date"></span></div>
+<span id="pic" aria-hidden="true" hidden></span><svg id="art" viewBox="0 0 116 112" aria-hidden="true" fill="none" stroke="#171932" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M42 80l-5 17-11 1m43-19 8 17 10-2M22 58 9 52 6 41m85 14 12-8 3-11"/>
+<rect x="21" y="21" width="73" height="64" rx="12" fill="#171932"/>
+<rect x="18" y="17" width="73" height="64" rx="12" fill="white"/>
+<path d="M18 37v-8q0-12 12-12h49q12 0 12 12v8Z" fill="#ff785f"/>
+<path d="M35 10v14m39-14v14M40 49v7m28-7v7m-22 7q8 10 16 0"/>
+<path d="m102 5 2 7 7 2-7 2-2 7-2-7-7-2 7-2Z" fill="white" stroke-width="2"/>
+</svg>
+<h1 id="question" tabindex="-1"></h1>
+</div>
+<form class="panel" id="setup" autocomplete="off" hidden>
+<div class="row"><label>Minimum<input id="low" type="number" min="0" max="99999998" required value="1"></label>
+<label>Maximum<input id="high" type="number" min="1" max="99999999" required value="100"></label></div>
+<label>Secret number<input id="secret" type="password" inputmode="numeric" autocomplete="new-password" required pattern="[0-9]+"></label>
+<div id="invalid" role="alert"></div>
+<button class="primary">Hide my number →</button>
+<p class="hint">Whole numbers from 0 to 99,999,999. The guesser wins a point for an exact hit. Otherwise the setter wins.</p>
+</form>
+<section class="panel" id="pass" hidden><p>The secret is hidden. No peeking!</p><button class="primary" id="ready"></button></section>
+<div class="panel" id="play" hidden>
+<div id="dots" hidden></div><div id="clue" role="status"></div>
+<label class="label" for="slider" id="turn"></label>
+<div class="value" id="guess"></div><div class="unit" id="unit"></div>
+<input type="range" id="slider" min="0" max="1000000">
+<div class="ends"><span id="min"></span><span id="scale"></span><span id="max"></span></div>
+<div class="adjust"><button id="down">−1</button><input id="exact" aria-label="Fine-tune your guess" inputmode="numeric" autocomplete="off"><button id="up">+1</button></div>
+<button class="primary" id="lock" disabled>Guess →</button>
+<p class="hint" id="hint"></p>
+<div id="history"></div>
+</div>
+<section class="panel" id="result" hidden>
+<div id="react" tabindex="-1"></div><button class="primary" id="next" hidden style="margin-bottom:16px"></button>
+<div class="label" id="headline"></div>
+<div class="value" id="answer"></div><div class="unit" id="answerUnit"></div>
+<div class="row"><span id="mine"></span><span id="off"></span></div>
+<div class="meter"><div id="miss"></div></div>
+<div class="ends"><span>Exact</span><span id="limit"></span></div>
+<div class="row"><span id="score"></span><span id="comparison"></span></div>
+<div id="votes">
+<div class="votes"><button type="button" id="voteUp" aria-pressed="false">🔥 Fun question</button><button type="button" id="voteDown" aria-pressed="false">👎 Meh</button></div>
+<button type="button" id="copyVotes">Copy my votes</button>
+<textarea id="voteBox" hidden readonly rows="3" aria-label="Select and copy your votes"></textarea>
+<span role="status" id="voteNote"></span>
+</div>
+<div id="fact"><b id="factTitle"></b><span id="factText"></span><br><a id="sourceLink" target="_blank" rel="noopener noreferrer"></a></div>
+<div id="source"></div>
+<button class="primary" id="rematch">Rematch · swap roles</button>
+<div id="sharing">
+<button class="primary" id="share">Share my score ↗</button>
+<div id="preview"></div>
+<button id="copy">Copy score</button>
+<textarea id="manual" hidden readonly rows="4" aria-label="Select and copy your score"></textarea>
+<div role="status" id="feedback"></div>
+</div>
+<p id="tomorrow"></p>
+<button class="plain" id="older">Play an older one</button>
+<button class="plain" id="back">Back to today</button>
+</section>
+</article>
+<footer><div id="clock"></div>
+<details><summary>How to play</summary>
+Move the slider, tap the buttons or type a whole number. On a log scale, equal slides multiply your guess by equal factors.
+<p>Higher or Lower tells you where to aim. Your first guess also gets a word from Freezing to Boiling. After that, Hotter means closer than your last guess. Land within 1% and you win on the spot, or within 1 when the answer is under 100. Otherwise you get four guesses.</p>
+A winning guess earns 94 points, plus 2 for every guess you didn’t need. Farther away, points fall with your best percentage error, down to zero. Green means a winning guess, yellow within 10%, orange within 30% and red farther away.
+<p>Quick Five is five questions with one guess each, up to 100 points a question. The closer your slider is to the answer, the more you get.</p><p>Quick Five has themes too: pick animals, space, places or food. Tap the flame at the top to see your stats.</p><p>Your streak grows on days you score 50 or more. A lower score leaves it where it is. Missing a day resets it. Older questions are practice and never touch it. Clearing browser data erases daily progress. 2 Players wins last until you reload and never affect your streak.</p></details>
+</footer>
+</main>
+<dialog id="book" aria-labelledby="bookT"><h2 id="bookT">Your stats</h2><dl id="nums"></dl><h3>How your days ended</h3><div id="wins"></div><h3>Your last 10 days</h3><div id="week" role="img"></div><button class="primary" id="shutBook" style="margin-top:18px">Close</button></dialog>
+<script type="application/json" id="bank">
+[
+ {
+  "id": 101,
+  "question": "How much does a blue whale's heart weigh?",
+  "answer": 400,
+  "unit": "pounds",
+  "source_url": "https://www.fisheries.noaa.gov/feature-story/big-hearted-blue-whale",
+  "source_quote": "The heart of a blue whale weighs about 400 pounds, the weight of studio piano.",
+  "source_date": "checked 2026-12-24",
+  "topic": "a blue whale's heart",
+  "funFact": "A blue whale's heartbeat can be heard 2 miles away.",
+  "fact_quote": "Its heartbeat can be heard 2 miles away!",
+  "theme": "animals",
+  "pic": "🐋"
+ },
+ {
+  "id": 233,
+  "question": "How many Earth days does Venus take to spin around once?",
+  "answer": 243,
+  "unit": "Earth days",
+  "source_url": "https://science.nasa.gov/venus/venus-facts/",
+  "source_quote": "your \"day\" would be 243 Earth days long",
+  "source_date": "2026-11-12",
+  "topic": "a very slow planet",
+  "funFact": "Venus goes around the Sun in 225 Earth days, faster than it spins once.",
+  "theme": "space",
+  "pic": "🪐"
+ },
+ {
+  "id": 39,
+  "question": "About how many flowers must bees visit to make one pound of honey?",
+  "answer": 2000000,
+  "unit": "flowers",
+  "source_url": "https://www.usgs.gov/media/images/honey-straight-hive",
+  "source_quote": "Bees must tap two million flowers and travel the equivalent of the distance between Washington, D.C., and Boston, to make just one pound of honey.",
+  "source_date": "2014-07-31",
+  "topic": "bees and honey",
+  "funFact": "For that pound of honey, bees fly as far as from Washington, D.C., to Boston.",
+  "theme": "animals",
+  "pic": "🐝"
+ },
+ {
+  "id": 102,
+  "question": "How tall is George Washington's nose on Mount Rushmore?",
+  "answer": 21,
+  "unit": "feet",
+  "source_url": "https://www.nps.gov/moru/learn/kidsyouth/how-big-are-the-heads.htm",
+  "source_quote": "The head of George Washington is 60 feet (18.3 m) tall with a nose that is 21 feet (6.4 m) tall.",
+  "source_date": "checked 2026-12-24",
+  "topic": "George Washington's nose",
+  "funFact": "Each eye on Mount Rushmore is about 11 feet wide.",
+  "fact_quote": "Each of the eyes on Mount Rushmore are about 11 feet (3.4 m) wide.",
+  "theme": "places",
+  "pic": "🗿"
+ },
+ {
+  "id": 103,
+  "question": "How many tiles cover the Sydney Opera House roof?",
+  "answer": 1056006,
+  "unit": "tiles",
+  "source_url": "https://www.sydneyoperahouse.com/our-story/the-spherical-solution",
+  "source_quote": "In total, there are 1,056,006 tiles on the roof.",
+  "source_date": "checked 2026-12-24",
+  "topic": "the roof of the Sydney Opera House",
+  "funFact": "It took three years to develop the distinctive finish on these tiles.",
+  "theme": "places",
+  "pic": "🎭"
+ },
+ {
+  "id": 104,
+  "question": "How many times per second do ruby-throated hummingbird wings beat in straight flight?",
+  "answer": 70,
+  "unit": "beats per second",
+  "source_url": "https://nationalzoo.si.edu/migratory-birds/hummingbirds",
+  "source_quote": "Its wings beat about 70 times per second in direct flight and more than 200 times per second while diving.",
+  "source_date": "checked 2026-12-24",
+  "topic": "the wings of a hummingbird",
+  "funFact": "When diving, its wings beat more than 200 times per second.",
+  "fact_quote": "Its wings beat about 70 times per second in direct flight and more than 200 times per second while diving.",
+  "theme": "animals",
+  "pic": "🐦"
+ },
+ {
+  "id": 42,
+  "question": "How many kernels are on an average ear of corn?",
+  "answer": 800,
+  "unit": "kernels",
+  "source_url": "https://cropwatch.unl.edu/cropwatch-youth/facts",
+  "source_quote": "An ear of corn averages 800 kernels in 16 rows.",
+  "source_date": "no date shown",
+  "topic": "an ear of corn",
+  "funFact": "Those kernels sit in 16 rows.",
+  "theme": "food",
+  "pic": "🌽"
+ },
+ {
+  "id": 105,
+  "question": "How many centimeters long was Stewie, the record-breaking domestic cat measured in 2010?",
+  "answer": 123,
+  "unit": "centimeters",
+  "source_url": "https://www.guinnessworldrecords.com/world-records/108492-longest-domestic-cat-ever",
+  "source_quote": "The longest domestic cat ever was Mymains Stewart Gilligan (aka Stewie) at 123 cm (48.5 in) long.",
+  "source_date": "checked 2026-12-24",
+  "topic": "a very, very long cat",
+  "funFact": "This Maine Coon stretched more than four feet long.",
+  "theme": "animals",
+  "pic": "🐈"
+ },
+ {
+  "id": 36,
+  "question": "How many windows does the Empire State Building have?",
+  "answer": 6514,
+  "unit": "windows",
+  "source_url": "https://www.esbnyc.com/about/facts-figures",
+  "source_quote": "The Empire State Building has 6,514 windows.",
+  "source_date": "no date shown",
+  "topic": "the Empire State Building",
+  "funFact": "The whole Empire State Building weighs about 365,000 tons.",
+  "fact_quote": "The Empire State Building weighs approximately 365,000 tons.",
+  "theme": "places",
+  "pic": "🏙️"
+ },
+ {
+  "id": 201,
+  "question": "How many times does the International Space Station circle Earth in 24 hours?",
+  "answer": 16,
+  "unit": "orbits",
+  "source_url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+  "source_quote": "In 24 hours, the space station makes 16 orbits of Earth, traveling through 16 sunrises and sunsets.",
+  "source_date": "checked 2026-12-24",
+  "funFact": "The crew sees 16 sunrises and 16 sunsets a day.",
+  "topic": "a very fast house in space",
+  "theme": "space",
+  "pic": "🛰️"
+ },
+ {
+  "id": 107,
+  "question": "How much did the Liberty Bell weigh when ordered?",
+  "answer": 2080,
+  "unit": "pounds",
+  "source_url": "https://www.nps.gov/inde/learn/historyculture/stories-libertybell.htm",
+  "source_quote": "The bell weighed 2,080 lbs. at order.",
+  "source_date": "checked 2026-12-24",
+  "topic": "the Liberty Bell",
+  "funFact": "The Liberty Bell contains small amounts of gold, silver and arsenic.",
+  "fact_quote": "It's 70% copper, 25% tin and contains small amounts of lead, gold, arsenic, silver, and zinc.",
+  "theme": "places",
+  "pic": "🔔"
+ },
+ {
+  "id": 202,
+  "question": "About how many muscle units and tendons are in an elephant’s trunk?",
+  "answer": 150000,
+  "unit": "muscle units and tendons",
+  "source_url": "https://nationalzoo.si.edu/animals/asian-elephant",
+  "source_quote": "The trunk has about 150,000 muscle units and tendons that provide the elephant precision, as well as strength of movement.",
+  "source_date": "checked 2026-12-24",
+  "funFact": "An Asian elephant’s trunk can hold about 2 gallons of water.",
+  "topic": "an elephant’s trunk",
+  "theme": "animals",
+  "pic": "🐘"
+ },
+ {
+  "id": 40,
+  "question": "How many glass panes cover the Louvre pyramid in Paris?",
+  "answer": 673,
+  "unit": "glass panes",
+  "source_url": "https://boutique.louvre.fr/en/products/400748-the-louvre-pyramid/",
+  "source_quote": "It consists of a 95-tonne steel structure, a 105-tonne aluminium frame and 673 glass diamonds.",
+  "source_date": "no date shown",
+  "topic": "the glass pyramid in Paris",
+  "funFact": "Its steel structure weighs 95 tonnes.",
+  "theme": "places",
+  "pic": "🖼️"
+ },
+ {
+  "id": 106,
+  "question": "How long is the Statue of Liberty's index finger?",
+  "answer": 8,
+  "unit": "feet",
+  "source_url": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm",
+  "source_quote": "Index finger 8'0\" (2.44m)",
+  "source_date": "checked 2026-12-24",
+  "topic": "the Statue of Liberty's hand",
+  "funFact": "Lady Liberty's crown has 25 windows and seven rays.",
+  "fact_quote": "25 windows and seven rays make up the crown.",
+  "theme": "places",
+  "pic": "🗽"
+ },
+ {
+  "id": 108,
+  "question": "How many individual wires form each main cable of the Golden Gate Bridge?",
+  "answer": 27572,
+  "unit": "wires",
+  "source_url": "https://www.goldengate.org/exhibits/spinning-the-main-cables/",
+  "source_quote": "It took many back-and-forth trips to place the 27,572 wires that are in each cable.",
+  "source_date": "checked 2026-12-24",
+  "topic": "the cables of the Golden Gate Bridge",
+  "funFact": "Each individual wire is only about as thick as a pencil.",
+  "theme": "places",
+  "pic": "🌉"
+ },
+ {
+  "id": 204,
+  "question": "About how many times heavier is a giant panda mother than her newborn cub?",
+  "answer": 900,
+  "unit": "times",
+  "source_url": "https://nationalzoo.si.edu/animals/news/50-panda-facts-celebrate-50-years-giant-pandas-smithsonians-national-zoo",
+  "source_quote": "At 1/900th the size of its mother",
+  "source_date": "checked 2026-12-24",
+  "funFact": "A newborn panda weighs just 3 to 5 ounces.",
+  "topic": "a newborn panda",
+  "theme": "animals",
+  "pic": "🐼"
+ },
+ {
+  "id": 203,
+  "question": "How many rivets hold the Eiffel Tower together?",
+  "answer": 2500000,
+  "unit": "rivets",
+  "source_url": "https://www.toureiffel.paris/en/the-monument/key-figures",
+  "source_quote": "Number of rivets used 2,500,000",
+  "source_date": "checked 2026-12-24",
+  "funFact": "Those rivets join 18,038 separate iron parts.",
+  "topic": "what holds the Eiffel Tower together",
+  "theme": "places",
+  "pic": "🗼"
+ },
+ {
+  "id": 205,
+  "question": "About how many teeth does a sandbar shark go through in its life?",
+  "answer": 35000,
+  "unit": "teeth",
+  "source_url": "https://www.fisheries.noaa.gov/feature-story/12-shark-facts-may-surprise-you",
+  "source_quote": "will have around 35,000 teeth over the course of its lifetime!",
+  "source_date": "checked 2026-12-24",
+  "funFact": "Sharks may have been in the ocean for around 455 million years.",
+  "topic": "a shark’s teeth",
+  "theme": "animals",
+  "pic": "🦈"
+ },
+ {
+  "id": 206,
+  "question": "How deep is the deepest known point in the ocean?",
+  "answer": 35876,
+  "unit": "feet",
+  "source_url": "https://oceanservice.noaa.gov/facts/oceandepth.html",
+  "source_quote": "approximately 10,935 meters (35,876 feet) deep",
+  "source_date": "checked 2026-12-24",
+  "funFact": "It’s called the Challenger Deep.",
+  "topic": "the bottom of the sea",
+  "theme": "places",
+  "pic": "🌊"
+ },
+ {
+  "id": 207,
+  "question": "How long were the world’s longest fingernails, all ten added up, when measured for the 2025 record?",
+  "answer": 594,
+  "unit": "centimeters",
+  "source_url": "https://www.guinnessworldrecords.com/news/2025/9/vietnamese-man-has-longest-fingernails-after-spending-34-years-growing-them-to-over-19-ft",
+  "source_quote": "594.45 cm (19 ft 6 in)",
+  "source_date": "checked 2026-12-24",
+  "funFact": "Their owner stopped cutting them 34 years earlier.",
+  "topic": "the longest fingernails",
+  "theme": "mix",
+  "pic": "💅"
+ },
+ {
+  "id": 208,
+  "question": "How many gallons of paint does it take to cover the outside of the White House?",
+  "answer": 570,
+  "unit": "gallons",
+  "source_url": "https://georgewbush-whitehouse.archives.gov/history/facts.html",
+  "source_quote": "The White House requires 570 gallons of paint to cover its outside surface.",
+  "source_date": "checked 2026-12-24",
+  "funFact": "The same page counts 412 doors inside.",
+  "topic": "painting the White House",
+  "theme": "places",
+  "pic": "🎨"
+ },
+ {
+  "id": 12,
+  "question": "How many bird species are on the IOC World Bird List (v15.2), counting extinct ones?",
+  "answer": 11227,
+  "unit": "species",
+  "source_url": "https://worldbirdnames.org",
+  "source_quote": "11,227 species (including 164 extinct)… (Version 15.2)",
+  "source_date": "2026-04-13",
+  "topic": "every bird species on a world list",
+  "funFact": "164 of the species on this list are extinct.",
+  "theme": "animals",
+  "pic": "🦜"
+ },
+ {
+  "id": 227,
+  "question": "How many pounds of cheese went on the world's largest pizza?",
+  "answer": 8800,
+  "unit": "pounds",
+  "source_url": "https://www.guinnessworldrecords.com/world-records/largest-pizza",
+  "source_quote": "3,992 kilograms (8,800 pounds) of cheese",
+  "source_date": "record set 2023-01-19, checked 2026-12-24",
+  "topic": "a truly giant pizza",
+  "funFact": "The YouTuber Airrack made it in Los Angeles. It covered almost 14,000 square feet.",
+  "theme": "food",
+  "pic": "🍕"
+ },
+ {
+  "id": 228,
+  "question": "How many pounds did the world's largest hamburger patty weigh?",
+  "answer": 6040,
+  "unit": "pounds",
+  "source_url": "https://www.guinnessworldrecords.com/news/2026/5/take-a-bite-out-of-national-burger-day-with-the-biggest-and-most-expensive-of-all-time",
+  "source_quote": "weighing 2.74 tonnes (6,040 lb)",
+  "source_date": "2026-05-28",
+  "topic": "the biggest burger patty ever",
+  "funFact": "It was cooked in 1999 at Sleeping Buffalo Resort in Montana. The biggest whole burger, made in Germany in 2017, weighed less than half as much.",
+  "theme": "food",
+  "pic": "🍔"
+ },
+ {
+  "id": 229,
+  "question": "How many bananas were in the world's largest bunch of bananas?",
+  "answer": 473,
+  "unit": "bananas",
+  "source_url": "https://www.guinnessworldrecords.com/news/2026/4/take-the-biggest-bite-5-food-records-that-might-surprise-you",
+  "source_quote": "It weighed 130 kg (286 lb 9 oz) overall and contained 473 bananas, making it exceptionally large and dense!",
+  "source_date": "2026-04-29",
+  "topic": "a record bunch of bananas",
+  "funFact": "The bunch grew in the Canary Islands and weighed about 286 pounds.",
+  "theme": "food",
+  "pic": "🍌"
+ },
+ {
+  "id": 230,
+  "question": "About how many feathers does a bald eagle have?",
+  "answer": 7000,
+  "unit": "feathers",
+  "source_url": "https://www.fws.gov/media/bald-eagle-24",
+  "source_quote": "A bald eagle has an average of 7,000 feathers!",
+  "source_date": "no page date shown, checked 2026-12-24",
+  "topic": "a bald eagle's feathers",
+  "funFact": "In the US, it’s generally against the law to keep even one of their feathers.",
+  "theme": "animals",
+  "pic": "🦅"
+ },
+ {
+  "id": 231,
+  "question": "At its thickest, sea otter fur has more than how many hairs per square inch?",
+  "answer": 1000000,
+  "unit": "hairs per square inch",
+  "source_url": "https://www.montereybayaquarium.org/animals/animals-a-to-z/sea-otter",
+  "source_quote": "this two-layer fur is made up of more than a million hairs per square inch.",
+  "source_date": "no page date shown, checked 2026-12-24",
+  "topic": "the fluffiest fur in the sea",
+  "funFact": "A sea otter eats about a quarter of its own body weight every day.",
+  "theme": "animals",
+  "pic": "🦦"
+ },
+ {
+  "id": 232,
+  "question": "How many Earth days long is one year on Mars?",
+  "answer": 687,
+  "unit": "Earth days",
+  "source_url": "https://science.nasa.gov/mars/facts/",
+  "source_quote": "A year on Mars lasts 669.6 sols, which is the same as 687 Earth days.",
+  "source_date": "2026-07-10",
+  "topic": "a year on the red planet",
+  "funFact": "The Mars volcano Olympus Mons rises more than 25 miles from bottom to top.",
+  "theme": "space",
+  "pic": "🔴"
+ },
+ {
+  "id": 234,
+  "question": "About how many million pounds of pumpkins did Illinois grow in 2025?",
+  "answer": 533,
+  "unit": "million pounds",
+  "source_url": "https://www.ers.usda.gov/newsroom/trending-topics/pumpkins-background-statistics",
+  "source_quote": "Illinois produced about 533 million pounds in 2025",
+  "source_date": "2026-09-29",
+  "topic": "one state's pumpkin harvest",
+  "funFact": "Nearly 70% of Illinois pumpkin land grows pumpkins for processing.",
+  "theme": "food",
+  "pic": "🎃"
+ },
+ {
+  "id": 235,
+  "question": "How many crystals cover the star on the Rockefeller Center Christmas tree?",
+  "answer": 3000000,
+  "unit": "crystals",
+  "source_url": "https://www.nyctourism.com/articles/mind-blowing-facts-about-the-rockefeller-center-christmas-tree",
+  "source_quote": "The new version has 3 million crystals, 70 glass spikes and, with a brightness of 106,000 lumens.",
+  "source_date": "2026-11-18",
+  "topic": "the star on a famous Christmas tree",
+  "funFact": "The first tree lighting was on the radio in 1933. It was first shown on TV 18 years later.",
+  "theme": "places",
+  "pic": "⭐"
+ },
+ {
+  "id": 11,
+  "question": "How tall is the Eiffel Tower including its antennas?",
+  "answer": 330,
+  "unit": "metres",
+  "source_url": "https://www.paris.fr/pages/la-tour-eiffel-fete-ses-130-ans-6554",
+  "source_quote": "De 324 mètres, elle passe à 330 mètres de haut.",
+  "source_date": "2022-03-15",
+  "funFact": "It grew from 324 to 330 metres.",
+  "practice": true,
+  "theme": "places",
+  "pic": "🗼"
+ },
+ {
+  "id": 18,
+  "question": "How many tiles are in a standard double-six domino set?",
+  "answer": 28,
+  "unit": "tiles",
+  "source_url": "https://en.wikipedia.org/wiki/Dominoes",
+  "source_quote": "The most common domino sets commercially available are double six (with 28 tiles) and double nine (with 55 tiles).",
+  "source_date": "2026-12-02",
+  "funFact": "The double-nine set has 55 tiles.",
+  "practice": true,
+  "theme": "mix",
+  "pic": "🎲"
+ },
+ {
+  "id": 15,
+  "question": "How many songs are on the standard edition of Taylor Swift’s album Midnights?",
+  "answer": 13,
+  "unit": "songs",
+  "source_url": "https://en.wikipedia.org/wiki/Midnights",
+  "source_quote": "Jack Antonoff co-wrote 11 and co-produced all 13 tracks with Swift on the standard edition.",
+  "source_date": "last-edited date not found on the page",
+  "funFact": "Jack Antonoff co-wrote 11 of them with Swift.",
+  "practice": true,
+  "theme": "mix",
+  "pic": "🎵"
+ },
+ {
+  "id": 37,
+  "question": "How many steps lead from street level to the Empire State Building’s 102nd-floor observation deck?",
+  "answer": 1860,
+  "unit": "steps",
+  "source_url": "https://www.esbnyc.com/about/facts-figures",
+  "source_quote": "They're the reason almost nobody has to face the 1,860 steps between street level and the 102nd Floor Observation Deck.",
+  "source_date": "no date shown",
+  "funFact": "The building has 73 elevators to carry visitors up instead.",
+  "practice": true,
+  "theme": "places",
+  "pic": "🏙️"
+ },
+ {
+  "id": 38,
+  "question": "About how many rivets are in one tower of the Golden Gate Bridge?",
+  "answer": 600000,
+  "unit": "rivets",
+  "source_url": "https://www.goldengate.org/bridge/history-research/statistics-data/faqs/",
+  "source_quote": "There are approximately 600,000 rivets in each tower.",
+  "source_date": "no date shown",
+  "funFact": "Building the bridge took 1,604 days, a little over four years.",
+  "practice": true,
+  "theme": "places",
+  "pic": "🌉"
+ },
+ {
+  "id": 13,
+  "question": "According to Visit Tuscany, how many steps lead to the top of the Leaning Tower of Pisa?",
+  "answer": 294,
+  "unit": "steps",
+  "source_url": "https://www.visittuscany.com/en/attractions/the-leaning-tower/",
+  "source_quote": "294 steps required to reach the top",
+  "source_date": "no date shown",
+  "funFact": "The tower leans at around 4 degrees.",
+  "practice": true,
+  "theme": "places",
+  "pic": "🏛️"
+ },
+ {
+  "id": 43,
+  "question": "How many corn kernels are in one pound of corn?",
+  "answer": 1300,
+  "unit": "kernels",
+  "source_url": "https://cropwatch.unl.edu/cropwatch-youth/facts",
+  "practice": true,
+  "source_quote": "A pound of corn consists of about 1,300 kernels.",
+  "theme": "food",
+  "pic": "🌽"
+ },
+ {
+  "id": 209,
+  "question": "How long is the International Space Station from end to end?",
+  "answer": 356,
+  "unit": "feet",
+  "source_url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+  "source_quote": "The space station is 356 feet (109 meters) end-to-end.",
+  "source_date": "checked 2026-12-24",
+  "funFact": "That’s nearly as long as an American football field with both end zones.",
+  "practice": true,
+  "theme": "space",
+  "pic": "🛰️"
+ },
+ {
+  "id": 210,
+  "question": "How many miles of wire connect the space station’s electrical power system?",
+  "answer": 8,
+  "unit": "miles",
+  "source_url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+  "source_quote": "Eight miles of wire connects the electrical power system aboard the space station.",
+  "source_date": "checked 2026-12-24",
+  "funFact": "More than 50 computers control the station.",
+  "practice": true,
+  "theme": "space",
+  "pic": "🔌"
+ },
+ {
+  "id": 211,
+  "question": "How many separate iron parts make up the Eiffel Tower?",
+  "answer": 18038,
+  "unit": "iron parts",
+  "source_url": "https://www.toureiffel.paris/en/the-monument/key-figures",
+  "source_quote": "Number of iron parts 18,038",
+  "source_date": "checked 2026-12-24",
+  "funFact": "It takes 2.5 million rivets to hold them together.",
+  "practice": true,
+  "theme": "places",
+  "pic": "🗼"
+ },
+ {
+  "id": 212,
+  "question": "How many steps climb to the 500-foot observation level of the Washington Monument?",
+  "answer": 896,
+  "unit": "steps",
+  "source_url": "https://www.nps.gov/wamo/faqs.htm",
+  "source_quote": "There are 896 steps from the ground level to the observation level at 500 feet.",
+  "source_date": "checked 2026-12-24",
+  "funFact": "The whole monument stands a little over 555 feet tall.",
+  "practice": true,
+  "theme": "places",
+  "pic": "🏛️"
+ },
+ {
+  "id": 213,
+  "question": "About how many stones are in the Washington Monument?",
+  "answer": 36000,
+  "unit": "stones",
+  "source_url": "https://www.nps.gov/wamo/faqs.htm",
+  "source_quote": "Over 36,000",
+  "source_date": "checked 2026-12-24",
+  "funFact": "The part above ground weighs an estimated 80,000 tons or more.",
+  "practice": true,
+  "theme": "places",
+  "pic": "🧱"
+ },
+ {
+  "id": 214,
+  "question": "How tall is General Sherman, the giant sequoia?",
+  "answer": 275,
+  "unit": "feet",
+  "source_url": "https://www.nps.gov/seki/learn/nature/sherman.htm",
+  "source_quote": "Height above Base 274.9",
+  "source_date": "checked 2026-12-24",
+  "funFact": "Its largest branch is 6.8 feet thick.",
+  "practice": true,
+  "theme": "places",
+  "pic": "🌲"
+ },
+ {
+  "id": 215,
+  "question": "About how many tons does the trunk of the General Sherman tree weigh?",
+  "answer": 1400,
+  "unit": "tons",
+  "source_url": "https://www.nps.gov/seki/learn/nature/sherman.htm",
+  "source_quote": "The trunk of General Sherman alone weighs nearly 1,400 tons.",
+  "source_date": "checked 2026-12-24",
+  "funFact": "It measures 102.6 feet around at the ground.",
+  "practice": true,
+  "theme": "places",
+  "pic": "🌲"
+ },
+ {
+  "id": 216,
+  "question": "How high does Yellowstone’s Old Faithful shoot on average?",
+  "answer": 130,
+  "unit": "feet",
+  "source_url": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm",
+  "source_quote": "averaging 130 feet (40 m)",
+  "source_date": "checked 2026-12-24",
+  "funFact": "One eruption throws out 3,700 to 8,400 gallons of water.",
+  "practice": true,
+  "theme": "places",
+  "pic": "💦"
+ },
+ {
+  "id": 217,
+  "question": "How many rooms are in the White House residence?",
+  "answer": 132,
+  "unit": "rooms",
+  "source_url": "https://georgewbush-whitehouse.archives.gov/history/facts.html",
+  "source_quote": "132 rooms, 35 bathrooms, and 6 levels in the Residence.",
+  "source_date": "checked 2026-12-24",
+  "funFact": "It has 28 fireplaces.",
+  "practice": true,
+  "theme": "places",
+  "pic": "🏠"
+ },
+ {
+  "id": 218,
+  "question": "How many bathrooms are in the White House residence?",
+  "answer": 35,
+  "unit": "bathrooms",
+  "source_url": "https://georgewbush-whitehouse.archives.gov/history/facts.html",
+  "source_quote": "132 rooms, 35 bathrooms, and 6 levels in the Residence.",
+  "source_date": "checked 2026-12-24",
+  "funFact": "The kitchen can serve dinner to as many as 140 guests.",
+  "practice": true,
+  "theme": "places",
+  "pic": "🚽"
+ },
+ {
+  "id": 219,
+  "question": "How many doors are in the White House residence?",
+  "answer": 412,
+  "unit": "doors",
+  "source_url": "https://georgewbush-whitehouse.archives.gov/history/facts.html",
+  "source_quote": "There are also 412 doors, 147 windows, 28 fireplaces.",
+  "source_date": "checked 2026-12-24",
+  "funFact": "It has 147 windows, so doors win by a lot.",
+  "practice": true,
+  "theme": "places",
+  "pic": "🚪"
+ },
+ {
+  "id": 220,
+  "question": "How deep is the ocean on average?",
+  "answer": 12080,
+  "unit": "feet",
+  "source_url": "https://oceanservice.noaa.gov/facts/oceandepth.html",
+  "source_quote": "The average depth of the ocean is about 3,682 meters (12,080 feet).",
+  "source_date": "checked 2026-12-24",
+  "funFact": "The deepest known point is almost three times deeper.",
+  "practice": true,
+  "theme": "places",
+  "pic": "🌊"
+ },
+ {
+  "id": 221,
+  "question": "How many days did it take to build the Empire State Building?",
+  "answer": 410,
+  "unit": "days",
+  "source_url": "https://www.esbnyc.com/about/facts-figures",
+  "source_quote": "410 days of Construction",
+  "source_date": "checked 2026-12-24",
+  "funFact": "It took about 10 million bricks.",
+  "practice": true,
+  "theme": "places",
+  "pic": "🏗️"
+ },
+ {
+  "id": 222,
+  "question": "About how many times is the Empire State Building struck by lightning in a year?",
+  "answer": 25,
+  "unit": "strikes",
+  "source_url": "https://www.esbnyc.com/about/facts-figures",
+  "source_quote": "25 lightning strikes per year",
+  "source_date": "checked 2026-12-24",
+  "funFact": "It stands 1,454 feet tall, counting the antenna.",
+  "practice": true,
+  "theme": "places",
+  "pic": "⚡"
+ },
+ {
+  "id": 223,
+  "question": "About how many bricks are in the Empire State Building?",
+  "answer": 10000000,
+  "unit": "bricks",
+  "source_url": "https://www.esbnyc.com/about/facts-figures",
+  "source_quote": "10M bricks",
+  "source_date": "checked 2026-12-24",
+  "funFact": "They went up as part of a 410-day build.",
+  "practice": true,
+  "theme": "places",
+  "pic": "🧱"
+ },
+ {
+  "id": 224,
+  "question": "How many loaves of white bread can one bushel of wheat make?",
+  "answer": 42,
+  "unit": "loaves",
+  "source_url": "https://cropwatch.unl.edu/cropwatch-youth/facts",
+  "source_quote": "A bushel of wheat yields 42 commercial loaves of white bread (one-and-a-half pound loaves).",
+  "source_date": "checked 2026-12-24",
+  "funFact": "That bushel weighs about 60 pounds.",
+  "practice": true,
+  "theme": "food",
+  "pic": "🍞"
+ },
+ {
+  "id": 225,
+  "question": "About how many kernels are in one bushel of wheat?",
+  "answer": 1000000,
+  "unit": "kernels",
+  "source_url": "https://cropwatch.unl.edu/cropwatch-youth/facts",
+  "source_quote": "One bushel of wheat contains approximately one million individual kernels.",
+  "source_date": "checked 2026-12-24",
+  "funFact": "It’s enough for 42 loaves of white bread.",
+  "practice": true,
+  "theme": "food",
+  "pic": "🌾"
+ },
+ {
+  "id": 226,
+  "question": "How many pounds of concrete are in the Statue of Liberty’s foundation?",
+  "answer": 54000000,
+  "unit": "pounds",
+  "source_url": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm",
+  "source_quote": "Concrete foundation 54,000,000 lbs",
+  "source_date": "checked 2026-12-24",
+  "funFact": "Wind can make her torch sway up to 6 inches.",
+  "practice": true,
+  "theme": "places",
+  "pic": "🗽"
+ },
+ {
+  "id": 236,
+  "question": "If Jupiter were a hollow shell, how many Earths could fit inside?",
+  "answer": 1000,
+  "unit": "Earths",
+  "source_url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+  "source_quote": "if it were a hollow shell, 1,000 Earths could fit inside",
+  "source_date": "checked 2026-12-24",
+  "funFact": "Jupiter spins around once in just 9.9 hours.",
+  "practice": true,
+  "theme": "space",
+  "pic": "🌍"
+ },
+ {
+  "id": 237,
+  "question": "How many officially recognized moons does Jupiter have?",
+  "answer": 115,
+  "unit": "moons",
+  "source_url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+  "source_quote": "Jupiter has 115 moons that are officially recognized",
+  "source_date": "checked 2026-12-24",
+  "funFact": "Saturn beats it: NASA counted 274 there in March 2025.",
+  "practice": true,
+  "theme": "space",
+  "pic": "🌕"
+ },
+ {
+  "id": 238,
+  "question": "How many minutes does sunlight take to reach Jupiter?",
+  "answer": 43,
+  "unit": "minutes",
+  "source_url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+  "source_quote": "it takes sunlight 43 minutes to travel from the Sun to Jupiter",
+  "source_date": "checked 2026-12-24",
+  "funFact": "One year on Jupiter lasts about 12 Earth years.",
+  "practice": true,
+  "theme": "space",
+  "pic": "☀️"
+ },
+ {
+  "id": 239,
+  "question": "How many confirmed moons did Saturn have as of March 2025?",
+  "answer": 274,
+  "unit": "moons",
+  "source_url": "https://science.nasa.gov/saturn/facts/",
+  "source_quote": "As of March 2025, Saturn had 274 confirmed moons in its orbit.",
+  "source_date": "checked 2026-12-24",
+  "funFact": "A day on Saturn takes only 10.7 hours.",
+  "practice": true,
+  "theme": "space",
+  "pic": "🪐"
+ },
+ {
+  "id": 240,
+  "question": "How thick are Saturn’s main rings, typically?",
+  "answer": 30,
+  "unit": "feet",
+  "source_url": "https://science.nasa.gov/saturn/facts/",
+  "source_quote": "the vertical height is typically about 30 feet (10 meters) in the main rings",
+  "source_date": "checked 2026-12-24",
+  "funFact": "The ring system stretches up to 175,000 miles from the planet.",
+  "practice": true,
+  "theme": "space",
+  "pic": "🪐"
+ },
+ {
+  "id": 241,
+  "question": "How many Earth-sized planets could fit between Earth and the Moon?",
+  "answer": 30,
+  "unit": "planets",
+  "source_url": "https://science.nasa.gov/moon/facts/",
+  "source_quote": "30 Earth-sized planets could fit in between Earth and the Moon",
+  "source_date": "checked 2026-12-24",
+  "funFact": "The Moon drifts about an inch farther away every year.",
+  "practice": true,
+  "theme": "space",
+  "pic": "🌙"
+ },
+ {
+  "id": 242,
+  "question": "How many pounds of Moon rocks and soil did Apollo astronauts bring home?",
+  "answer": 842,
+  "unit": "pounds",
+  "source_url": "https://science.nasa.gov/moon/facts/",
+  "source_quote": "Apollo astronauts brought back a total of 842 pounds (382 kilograms) of lunar rocks and soil to Earth.",
+  "source_date": "checked 2026-12-24",
+  "funFact": "Things weigh one-sixth as much on the Moon as on Earth.",
+  "practice": true,
+  "theme": "space",
+  "pic": "🪨"
+ },
+ {
+  "id": 243,
+  "question": "How hot does the Moon get in full Sun?",
+  "answer": 260,
+  "unit": "degrees Fahrenheit",
+  "source_url": "https://science.nasa.gov/moon/facts/",
+  "source_quote": "about 260 degrees Fahrenheit (127 degrees Celsius) when in full Sun",
+  "source_date": "checked 2026-12-24",
+  "funFact": "In the dark it drops to about 280 degrees below zero.",
+  "practice": true,
+  "theme": "space",
+  "pic": "🌡️"
+ },
+ {
+  "id": 244,
+  "question": "How many Earths would it take to fill the Sun?",
+  "answer": 1300000,
+  "unit": "Earths",
+  "source_url": "https://science.nasa.gov/sun/facts/",
+  "source_quote": "it would take 1.3 million Earths to fill the Sun's volume",
+  "source_date": "checked 2026-12-24",
+  "funFact": "The Sun holds 99.8% of all the mass in our solar system.",
+  "practice": true,
+  "theme": "space",
+  "pic": "☀️"
+ },
+ {
+  "id": 245,
+  "question": "How long was the world’s longest hot dog, to the nearest foot?",
+  "answer": 669,
+  "unit": "feet",
+  "source_url": "https://www.guinnessworldrecords.com/world-records/longest-hot-dog",
+  "source_quote": "203.80 m (668 ft 7.62 in)",
+  "source_date": "checked 2026-12-24",
+  "funFact": "It was made in Paraguay in 2011.",
+  "practice": true,
+  "theme": "food",
+  "pic": "🌭"
+ },
+ {
+  "id": 246,
+  "question": "How much did the largest serving of guacamole weigh in 2026?",
+  "answer": 27880,
+  "unit": "pounds",
+  "source_url": "https://www.guinnessworldrecords.com/world-records/largest-serving-of-guacamole",
+  "source_quote": "12,646 kg (27,879.65 lb)",
+  "source_date": "checked 2026-12-24",
+  "funFact": "Avocado growers made it in Guadalajara, Mexico.",
+  "practice": true,
+  "theme": "food",
+  "pic": "🥑"
+ },
+ {
+  "id": 247,
+  "question": "How many pounds did the world’s largest chocolate bar weigh?",
+  "answer": 12770,
+  "unit": "pounds",
+  "source_url": "https://www.guinnessworldrecords.com/world-records/largest-chocolate-bar-",
+  "source_quote": "5,792.50 kg (12,770 lb 4.48 oz)",
+  "source_date": "checked 2026-12-24",
+  "funFact": "It was 13 feet long and 13 feet wide.",
+  "practice": true,
+  "theme": "food",
+  "pic": "🍫"
+ },
+ {
+  "id": 248,
+  "question": "How many pounds did the record batch of macaroni and cheese weigh?",
+  "answer": 4742,
+  "unit": "pounds",
+  "source_url": "https://www.guinnessworldrecords.com/news/2025/2/seven-big-american-food-records-largest-calzone-smore-and-pecan-pie",
+  "source_quote": "4,742 lbs 2.29 oz (2,151 kg)",
+  "source_date": "checked 2026-12-24",
+  "funFact": "It was cooked in Logan, Utah, in 2022.",
+  "practice": true,
+  "theme": "food",
+  "pic": "🧀"
+ },
+ {
+  "id": 249,
+  "question": "How long was the longest banana split, to the nearest foot?",
+  "answer": 26378,
+  "unit": "feet",
+  "source_url": "https://www.guinnessworldrecords.com/news/2025/2/seven-big-american-food-records-largest-calzone-smore-and-pecan-pie",
+  "source_quote": "26,377 ft 11.4 in (8,040 m)",
+  "source_date": "checked 2026-12-24",
+  "funFact": "That is almost five miles of ice cream.",
+  "practice": true,
+  "theme": "food",
+  "pic": "🍌"
+ },
+ {
+  "id": 250,
+  "question": "About how many peanuts go into a 12-ounce jar of peanut butter?",
+  "answer": 540,
+  "unit": "peanuts",
+  "source_url": "https://www.nationalpeanutboard.org/news/fun-facts",
+  "source_quote": "It takes about 540 peanuts to make a 12-ounce jar of peanut butter.",
+  "source_date": "checked 2026-12-24",
+  "funFact": "In the US, peanut butter must be at least 90 percent peanuts.",
+  "practice": true,
+  "theme": "food",
+  "pic": "🥜"
+ },
+ {
+  "id": 251,
+  "question": "How many peanut butter and jelly sandwiches can one acre of peanuts make?",
+  "answer": 35000,
+  "unit": "sandwiches",
+  "source_url": "https://www.nationalpeanutboard.org/news/fun-facts",
+  "source_quote": "There are enough peanuts in one acre to make 35,000 peanut butter and jelly sandwiches.",
+  "source_date": "checked 2026-12-24",
+  "funFact": "Two peanut farmers have been elected president of the USA.",
+  "practice": true,
+  "theme": "food",
+  "pic": "🥪"
+ },
+ {
+  "id": 252,
+  "question": "How much does one gallon of maple syrup weigh?",
+  "answer": 11,
+  "unit": "pounds",
+  "source_url": "https://agnr.osu.edu/specialty-crop-business/maple-syrup/maple-facts",
+  "source_quote": "1 gallon of syrup 11 pounds",
+  "source_date": "checked 2026-12-24",
+  "funFact": "It holds about 7 pounds of sugar.",
+  "practice": true,
+  "theme": "food",
+  "pic": "🥞"
+ },
+ {
+  "id": 253,
+  "question": "About how many hours a day do sloths sleep?",
+  "answer": 15,
+  "unit": "hours",
+  "source_url": "https://nationalzoo.si.edu/animals/news/why-are-sloths-so-slow-and-other-sloth-facts",
+  "source_quote": "sloths sleep for about 15 hours a day",
+  "source_date": "checked 2026-12-24",
+  "funFact": "A sloth usually climbs down only about once a week, to poop.",
+  "practice": true,
+  "theme": "animals",
+  "pic": "🦥"
+ },
+ {
+  "id": 254,
+  "question": "How many months are elephants pregnant?",
+  "answer": 22,
+  "unit": "months",
+  "source_url": "https://www.akronzoo.org/blog/happy-national-trivia-day",
+  "source_quote": "Elephants are pregnant for 22 months before their young are born.",
+  "source_date": "checked 2026-12-24",
+  "funFact": "A giraffe’s heart is about two feet long.",
+  "practice": true,
+  "theme": "animals",
+  "pic": "🐘"
+ },
+ {
+  "id": 255,
+  "question": "How many pounds of food can a tiger eat at one time?",
+  "answer": 88,
+  "unit": "pounds",
+  "source_url": "https://www.akronzoo.org/blog/happy-national-trivia-day",
+  "source_quote": "Tigers can eat up to 88 pounds of food at one time.",
+  "source_date": "checked 2026-12-24",
+  "funFact": "A lion’s roar can be heard up to five miles away.",
+  "practice": true,
+  "theme": "animals",
+  "pic": "🐅"
+ },
+ {
+  "id": 256,
+  "question": "How much does a giraffe’s heart weigh?",
+  "answer": 25,
+  "unit": "pounds",
+  "source_url": "https://www.akronzoo.org/blog/happy-national-trivia-day",
+  "source_quote": "A giraffe's heart weighs 25 lbs!",
+  "source_date": "checked 2026-12-24",
+  "funFact": "It is about two feet long.",
+  "practice": true,
+  "theme": "animals",
+  "pic": "🦒"
+ },
+ {
+  "id": 257,
+  "question": "How many feet out of the water can a Pacific white-sided dolphin jump?",
+  "answer": 20,
+  "unit": "feet",
+  "source_url": "https://www.sheddaquarium.org/stories/22-animal-facts-for-2022",
+  "source_quote": "can swim up to 25 miles per hour and can jump 20 feet out of the water",
+  "source_date": "checked 2026-12-24",
+  "funFact": "They can swim up to 25 miles per hour.",
+  "practice": true,
+  "theme": "animals",
+  "pic": "🐬"
+ },
+ {
+  "id": 258,
+  "question": "How many different sounds do naked mole-rats use to talk?",
+  "answer": 17,
+  "unit": "sounds",
+  "source_url": "https://nationalzoo.si.edu/animals/news/10-things-you-didnt-know-about-naked-mole-rats",
+  "source_quote": "Mole-rats have 17 different vocalizations.",
+  "source_date": "checked 2026-12-24",
+  "funFact": "One colony’s tunnels can be 2.5 miles long.",
+  "practice": true,
+  "theme": "animals",
+  "pic": "🐀"
+ },
+ {
+  "id": 259,
+  "question": "About how many days does an average giant panda pregnancy last?",
+  "answer": 135,
+  "unit": "days",
+  "source_url": "https://nationalzoo.si.edu/animals/news/50-panda-facts-celebrate-50-years-giant-pandas-smithsonians-national-zoo",
+  "source_quote": "with an average pregnancy lasting 135 days",
+  "source_date": "checked 2026-12-24",
+  "funFact": "A newborn panda weighs only 3 to 5 ounces.",
+  "practice": true,
+  "theme": "animals",
+  "pic": "🐼"
+ },
+ {
+  "id": 260,
+  "question": "How much did the biggest giant beavers of the Ice Age weigh?",
+  "answer": 276,
+  "unit": "pounds",
+  "source_url": "https://nationalzoo.si.edu/animals/news/9-fascinating-facts-about-north-americas-master-builder-beaver",
+  "source_quote": "7 feet (2.2 meters) and 276 pounds (125 kilograms)",
+  "source_date": "checked 2026-12-24",
+  "funFact": "They grew up to 7 feet long.",
+  "practice": true,
+  "theme": "animals",
+  "pic": "🦫"
+ },
+ {
+  "id": 261,
+  "question": "How long were giant ground sloths, from snout to tail?",
+  "answer": 20,
+  "unit": "feet",
+  "source_url": "https://nationalzoo.si.edu/animals/news/why-are-sloths-so-slow-and-other-sloth-facts",
+  "source_quote": "nearly 20 feet long from snout to tail",
+  "source_date": "checked 2026-12-24",
+  "funFact": "Today’s sloths max out at about 2.5 feet.",
+  "practice": true,
+  "theme": "animals",
+  "pic": "🦥"
+ }
+]
+</script>
+<script>
+"use strict";
+const day=(d=new Date())=>Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000;
+function remaining(d){
+ const next=new Date(d.getFullYear(),d.getMonth(),d.getDate()+1);
+ return Math.ceil((next-d)/1000);
+}
+function randomFor(seed){
+ return ()=>{
+  seed=(Math.imul(1664525,seed)+1013904223)>>>0;
+  let x=Math.imul(seed^(seed>>>16),0x45d9f3b);
+  return ((x^(x>>>16))>>>0)/4294967296;
+ };
+}
+function scale(lo,hi,log=false){
+ const span=log?Math.log(hi/lo):hi-lo;
+ return {lo,hi,log,
+  pos:n=>(log?Math.log(n/lo):n-lo)/span,
+  num:p=>Math.round(log?lo*Math.exp(span*p):lo+span*p)};
+}
+function dailyScale(d,a){
+ const rand=randomFor(d), log=a>1000;
+ // Alternate sets of separated bands so rounding cannot repeat yesterday's position.
+ for(;;){
+  const target=.19+.10*(2*Math.floor(rand()*4)+(d&1))+.04*(rand()-.5);
+  const lo=log?Math.max(1,Math.round(a/Math.pow(10,target*(1.6+rand())))):Math.floor(rand()*a*.25);
+  const hi=Math.round(log?lo*Math.pow(a/lo,1/target):lo+(a-lo)/target);
+  const s=scale(lo,hi,log), p=s.pos(a);
+  if(Math.abs(p-target)>.015 || p<.15 || p>.85)continue;
+  for(let i=0;i<60;i++){
+   const start=s.num(rand());
+   if(Math.abs(s.pos(start)-p)>=.25 && Math.abs(start-a)>=.45*a)return {...s,start};
+  }
+ }
+}
+function warmth(share){
+ return share<=.05?"Boiling":share<=.15?"Hot":share<=.4?"Warm":share<=.8?"Cold":"Freezing";
+}
+function clue(a,g,i,base){
+ const diff=a-g[i];
+ if(!diff)return "Bullseye!";
+ const dir=diff>0?"Higher ↑":"Lower ↓";
+ if(!i)return dir+" · "+warmth(Math.abs(diff)/base);
+ const change=Math.abs(diff)-Math.abs(a-g[i-1]);
+ return dir+" · "+(change<0?"Hotter":change>0?"Colder":"Same distance");
+}
+const near=(a,n)=>Math.abs(n-a)<=(a<100?1:a*.01);
+function outcome(a,g,base,exactOnly=false){
+ const miss=n=>Math.abs(n-a);
+ const best=g.reduce((b,n)=>miss(n)<miss(b)?n:b);
+ const error=100*miss(best)/base;
+ const bonus=2*(4-g.length);
+ return {best,error,bonus,score:Math.max(0,Math.round(94*(1-(!exactOnly&&near(a,best)?0:error)/100)))+bonus};
+}
+const el=id=>document.getElementById(id);
+const put=(id,text)=>el(id).textContent=text;
+const fmt=n=>n.toLocaleString("en-US");
+const compact=n=>n.toLocaleString("en-US",{notation:"compact",maximumFractionDigits:1});
+const epoch=Date.UTC(2026,11,24)/86400000;
+const eligible=list=>Array.isArray(list)?list.filter(q=>q && /^https?:\/\/\S+/.test(q.source_url) && Number.isSafeInteger(q.answer) && q.answer>0):[];
+const dailies=()=>questions.filter(q=>!q.practice);
+const onDay=d=>{const l=dailies();return l[((d-epoch)%l.length+l.length)%l.length]};
+let questions=eligible(JSON.parse(el("bank").textContent));
+const memory={}, key=d=>"guess-it.v1."+d;
+function warn(){
+ put("notice","Device storage unavailable. Reloading may lose your guesses and streak.");
+}
+function read(d){
+ if(memory[d])return memory[d];
+ try{return JSON.parse(localStorage.getItem(key(d)))}
+ catch{warn();return null}
+}
+function save(d,r){
+ try{localStorage.setItem(key(d),JSON.stringify(r))}
+ catch{memory[d]=r;warn()}
+}
+const slider=el("slider"), exact=el("exact");
+let today,solo,active,duo=false,phase="setup",match,setter=1,wins=[0,0,0],shareText;
+let five=null,best5=0;
+try{best5=+localStorage.getItem("guess-it.best5")||0}catch{}
+let current,initial,moved,drill=null,lastDrill=0,drills=0;
+function loadDaily(now){
+ today=day(now);
+ const old=read(today), prior=read(today-1);
+ const q=onDay(today);
+ const same=old?.id===q.id && Array.isArray(old.guesses);
+ // Legacy saves have no question ID. Carry their streak through today's new game.
+ const carried=old?.streak || 0;
+ solo={...q,s:dailyScale(today,q.answer),g:same?old.guesses:[],prior,
+  streak:carried || prior?.streak || 0,credit:carried,
+  date:now.toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"})};
+ put("streak",solo.streak+" day streak");
+}
+function done(r){return r.g.length>=(r.five?1:4) || r.g.some(n=>r===match?n===r.answer:near(r.answer,n))}
+function tally(){return "P1  "+wins[1]+"  ·  "+wins[2]+"  P2"}
+function show(){
+ el("daily").setAttribute("aria-pressed",String(!duo&&!drill&&!five));
+ el("quick").setAttribute("aria-pressed",String(!!five&&!duo));
+ el("duo").setAttribute("aria-pressed",String(duo));
+ active=duo?match:five?five.q:drill||solo;
+ dots();
+ const screen=duo?phase:done(active)?"result":"play";
+ for(const id of ["setup","pass","play","result"])el(id).hidden=id!==screen;
+ el("clock").hidden=duo||!!drill||!!five;
+ const th=duo||!THEMES[active.theme]?null:THEMES[active.theme];
+ el("hero").dataset.theme=th?active.theme:"";el("pic").hidden=!th;el("art").toggleAttribute("hidden",!!th);if(th)put("pic",active.pic||th[1]);
+ el("themes").hidden=!five||duo;for(const b of el("themes").children)b.setAttribute("aria-pressed",String(b.dataset.t===theme5));
+ put("badge",duo?"2 Players":five?"Quick Five":drill?"Practice":"Daily · Hot / Cold");
+ put("date",duo?tally():five?(best5?"Best "+best5:""):drill?"No streak":solo.date);
+ const player="Player "+(3-setter);
+ put("question",!duo?active.question:screen==="setup"?"Player "+setter+", pick a secret number.":screen==="pass"?"Pass the phone to "+player:screen==="play"?player+", what’s the number?":"The secret is out!");
+ put("ready","I’m "+player+" · Let’s play");
+ if(screen==="result"){reveal();return}
+ if(screen!=="play")return;
+ const {g,s,answer}=active;
+ put("turn",active.five?"Question "+(five.i+1)+" of 5":"Guess "+(g.length+1)+" of 4");
+ put("unit",active.unit);
+ put("min",compact(s.lo));
+ put("max",compact(s.hi));
+ put("scale",s.log?"Log scale":"");
+ const history=el("history");
+ history.replaceChildren();
+ g.forEach((n,i)=>{
+  const row=document.createElement("div");
+  row.textContent=fmt(n)+" · "+clue(answer,g,i,duo?s.hi-s.lo:answer);
+  if(i===g.length-1)put("clue",row.textContent);
+  else history.prepend(row);
+ });
+ if(!g.length)put("clue",active.five?"One guess. How close can you get?":duo?"Four guesses. Hit it exactly!":"Four guesses. Get close enough to win!");
+ initial=g.length?g[g.length-1]:s.start;
+ moved=false;
+ paint(initial);
+}
+function paint(n,typing=false){
+ const {s,g}=active;
+ current=n;
+ if(!typing)exact.value=n;
+ const valid=Number.isInteger(n)&&n>=s.lo&&n<=s.hi;
+ if(valid){
+  slider.value=Math.round(s.pos(n)*1000000);
+  slider.style.setProperty("--p",100*s.pos(n)+"%");
+  slider.setAttribute("aria-valuetext",fmt(n)+" "+active.unit);
+ }
+ put("guess",valid?compact(n):"—");
+ el("down").disabled=!valid||n<=s.lo;
+ el("up").disabled=!valid||n>=s.hi;
+ const hint=!valid?"Enter a whole number from "+fmt(s.lo)+" to "+fmt(s.hi)+".":!moved?"Slide, tap ±1 or type a number.":g.includes(n)?"Try a different number.":"";
+ el("lock").disabled=!!hint;
+ put("hint",hint||"Ready when you are.");
+}
+function move(n){
+ if(n!==initial)moved=true;
+ paint(n);
+}
+slider.oninput=()=>move(active.s.num(+slider.value/1000000));
+slider.onkeydown=e=>{
+ if(!["ArrowLeft","ArrowDown","ArrowUp","ArrowRight"].includes(e.key))return;
+ e.preventDefault();
+ const {lo,hi}=active.s;
+ const step=["ArrowRight","ArrowUp"].includes(e.key)?1:-1;
+ move(Math.min(hi,Math.max(lo,Number(exact.value||lo)+step)));
+};
+el("down").onclick=()=>move(current-1);
+el("up").onclick=()=>move(current+1);
+exact.onfocus=()=>exact.select();
+exact.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();el("lock").click()}};
+exact.oninput=()=>{moved=true;paint(/^\d+$/.test(exact.value)?Number(exact.value):NaN,true)};
+el("lock").onclick=()=>{
+ if(!moved||el("lock").disabled||done(active))return;
+ if(active===solo){
+  const saved=read(today);
+  if(day()!==today || (saved?.id===solo.id && JSON.stringify(saved.guesses)!==JSON.stringify(solo.g))){
+   refresh();return;
+  }
+ }
+ const r=active;
+ r.g.push(current);
+ const finished=done(r);
+ if(r.five){const p=near(r.answer,current)?100:Math.max(0,Math.round(98*(1-2*Math.abs(r.s.pos(current)-r.s.pos(r.answer)))));five.pts.push(p)}
+ if(duo){
+  if(finished){
+   phase="result";
+   r.winner=r.answer===current?3-setter:setter;
+   wins[r.winner]++;
+  }
+ }else if(r===solo){
+  const record={id:r.id,guesses:r.g,streak:r.credit};
+  if(finished){
+   record.score=outcome(r.answer,r.g,r.answer).score;
+   record.streak=r.credit||(r.prior?.streak||0)+(record.score>=50?1:0);
+   r.streak=record.streak;
+   put("streak",r.streak+" day streak");
+  }
+  save(today,record);
+ }
+ show();
+ if(finished){
+  el("react").focus();
+  const won=duo?r.winner!==setter:near(r.answer,current);
+  if(r.five)return after(r,won);
+  chime(won);
+  if(won)party();
+ }
+};
+/* The link put under a shared score. Set HOME once the game has a public page. */
+const HOME="";
+const home=()=>HOME||(self===top&&location.protocol==="https:"&&!/claude|localhost/.test(location.hostname)?location.origin+location.pathname:"");
+/* ---- Quick Five: five questions, one guess each ---- */
+const THEMES={animals:["Animals","🐾"],space:["Space","🪐"],places:["Places","🗼"],food:["Food","🍕"]};
+let theme5="",fives=0;
+try{theme5=localStorage.getItem("guess-it.theme")||"";fives=+localStorage.getItem("guess-it.fives")||0}catch{}
+if(!THEMES[theme5])theme5="";
+for(const [t,name] of [["","Mix"],...Object.entries(THEMES).map(([t,v])=>[t,v[0]])]){
+ const b=document.createElement("button");b.type="button";b.dataset.t=t;b.textContent=name;
+ b.onclick=()=>{if(theme5===t&&!five.pts.length)return;theme5=t;try{localStorage.setItem("guess-it.theme",t)}catch{}startFive()};
+ el("themes").append(b);
+}
+let seen5=[];
+try{seen5=JSON.parse(localStorage.getItem("guess-it.seen5"))||[]}catch{}
+function ask(){
+ const q=five.list[five.i];
+ five.q={...q,s:dailyScale(today+5000+Math.floor(Math.random()*9000),q.answer),g:[],five:true,date:"",streak:0};
+}
+function startFive(){
+ const old=dailies().slice(0,Math.max(0,today-epoch)),all=[...questions.filter(q=>q.practice),...old].filter(q=>q.id!==solo.id);
+ /* never-seen questions first, in a random order, then the ones seen longest ago */
+ const list=all.filter(q=>!theme5||q.theme===theme5).map(q=>[seen5.lastIndexOf(q.id),Math.random(),q]).sort((a,b)=>a[0]-b[0]||a[1]-b[1]).slice(0,5).map(x=>x[2]).sort(()=>Math.random()-.5);
+ five={list,i:0,pts:[],q:null,record:false};
+ ask();show();window.scrollTo(0,0);
+}
+function after(r,won){
+ seen5.push(r.id);
+ if(five.i===4){fives++;const sum=five.pts.reduce((x,y)=>x+y,0);if(sum>best5){best5=sum;five.record=true}}
+ try{localStorage.setItem("guess-it.seen5",JSON.stringify(seen5.slice(-200)));localStorage.setItem("guess-it.best5",best5);localStorage.setItem("guess-it.fives",fives)}catch{}
+ show();window.scrollTo(0,0);el("react").focus({preventScroll:true});chime(won||five.pts[five.i]>=85);
+ if(won||five.record)party();
+}
+function dots(){
+ const d=el("dots");d.hidden=!five||duo;if(d.hidden)return;
+ d.replaceChildren(...[0,1,2,3,4].map(n=>{const i=document.createElement("i"),p=five.pts[n];if(p!=null){i.textContent=p;i.style.background=p>=85?"#a9f589":p>=60?"#ffce50":p>=30?"#ffb27a":"#ff8f78"}return i}));
+}
+function card(r,score){
+ const squares=r.g.map(n=>{
+  const e=Math.abs(n-r.answer)/r.answer;
+  return near(r.answer,n)?"🟩":e<=.1?"🟨":e<=.3?"🟧":"🟥";
+ });
+ return ["Guess It! · Beat Yesterday",r.date,squares.join(""),"Score "+score+"/100 · 🔥 "+r.streak+" day streak"].concat(home()||[]).join("\n");
+}
+function reveal(){
+ const r=active,a=r.answer;
+ el("next").hidden=!r.five;
+ const {best,error,bonus,score}=outcome(a,r.g,duo?r.s.hi-r.s.lo:a,duo);
+ const diff=best-a;
+ put("react",duo?"Player "+r.winner+" wins!":!diff?"Bullseye! Exactly right.":near(a,best)?"So close it counts. You win!":error<=10?"Ooh, really close!":error<=30?"Good instincts.":error<=75?"Way off, but now you know.":"Whoa. Not even in the same town!");
+ put("headline","The answer is");
+ put("answer",fmt(a));
+ put("answerUnit",r.unit);
+ put("mine",(r.five?"Your guess ":"Best guess ")+fmt(best));
+ put("off",diff?fmt(Math.abs(diff))+(diff>0?" over":" under"):"Exact match");
+ el("miss").style.width=Math.min(100,error)+"%";
+ put("limit",duo?"Full range":"100% off or more");
+ put("score",duo?tally():score+" / 100 points");
+ const plays=r===solo;
+ const prev=r.prior?.score;
+ put("comparison",r.five?"":duo?r.g.length+" of 4 guesses":!plays?"Practice round":prev==null?"🔥 "+r.streak+" day streak":prev===score?"Tied yesterday":(score>prev?"+":"")+(score-prev)+" vs yesterday");
+ el("sharing").hidden=!plays&&!(r.five&&five.i===4);
+ if(r.five){
+  const p=five.pts[five.i],sum=five.pts.reduce((x,y)=>x+y,0),end=five.i===4;
+  put("react",(p===100?"Bullseye!":p>=85?"So close!":p>=60?"Good instincts.":p>=30?"Not quite.":"Whoa, way off!")+" +"+p);
+  put("score",end?"Total "+sum+" / 500":sum+" points so far");
+  put("comparison",end?(five.record?"New best!":"Best "+best5):"");
+  put("next",end?"Play five more →":"Next question →");
+  if(end){put("react",(five.record?"New best: ":"You got ")+sum+" / 500");shareText=["Guess It! · Quick Five",five.pts.map(p=>p>=85?"🟩":p>=60?"🟨":p>=30?"🟧":"🟥").join(""),sum+"/500"].concat(home()||[]).join("\n");put("preview",shareText);el("manual").hidden=true;put("feedback","")}
+ }
+ el("fact").hidden=duo;
+ el("votes").hidden=duo;
+ if(!duo){el("voteBox").hidden=true;put("voteNote","");paintVotes()}
+ el("older").hidden=duo||!!r.five;
+ el("back").hidden=!drill||duo;
+ put("older",drill?"Play another one":"Play an older one");
+ el("tomorrow").hidden=!plays;
+ el("rematch").hidden=!duo;
+ put("source",r.five?"Your guess is scored by how far it was from the answer on the slider.":duo?"Guesses · "+r.g.map(fmt).join(" → "):(score-bonus)+" for accuracy + "+bonus+" for speed"+(plays?score>=50?"\nYour streak counts today.":"\nScore 50 or more to grow your streak.":""));
+ if(!duo){
+  put("factTitle",r.funFact?"Did you know?":"Where it’s from");
+  put("factText",r.funFact||r.source_quote||"");
+  if(self===top)el("sourceLink").href=r.source_url; /* game sites do not want links out of the game */
+  put("sourceLink","Source: "+new URL(r.source_url).hostname.replace(/^www\./,""));
+ }
+ if(plays){
+  const next=onDay(today+1);
+  put("tomorrow",next.topic?"Tomorrow: "+next.topic+".":"");
+  shareText=card(r,score);
+  put("preview",shareText);
+  el("manual").hidden=true;
+  put("feedback","");
+ }
+}
+// Sound and confetti are made here in code. Both start only after a tap on Guess.
+let quiet=false,audio;
+try{quiet=localStorage.getItem("guess-it.sound")==="off"}catch{}
+function soundButton(){
+ put("sound",quiet?"🔇":"🔊");
+ el("sound").setAttribute("aria-label",quiet?"Turn sound on":"Turn sound off");
+}
+el("sound").onclick=()=>{
+ quiet=!quiet;
+ try{localStorage.setItem("guess-it.sound",quiet?"off":"on")}catch{}
+ soundButton();
+ if(!quiet)chime(true);
+};
+soundButton();
+function chime(won){
+ if(quiet)return;
+ try{
+  audio??=new (window.AudioContext||window.webkitAudioContext)();
+  audio.resume();
+  (won?[523,659,784,1047]:[392,330]).forEach((hz,i)=>{
+   const at=audio.currentTime+.02+i*(won?.1:.17),o=audio.createOscillator(),v=audio.createGain();
+   o.type="triangle";o.frequency.value=hz;
+   v.gain.setValueAtTime(0,at);
+   v.gain.linearRampToValueAtTime(won?.16:.09,at+.015);
+   v.gain.exponentialRampToValueAtTime(.001,at+(won&&i===3?.6:.28));
+   o.connect(v).connect(audio.destination);
+   o.start(at);o.stop(at+.65);
+  });
+ }catch{}
+}
+let partyRun=0;
+function party(){
+ if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+ const c=el("confetti"),x=c.getContext("2d"),k=Math.min(2,devicePixelRatio||1),W=innerWidth,H=innerHeight,run=++partyRun;
+ c.width=W*k;c.height=H*k;c.hidden=false;x.scale(k,k);
+ const colors=["#6144da","#ffce50","#a9f589","#ff785f","#171932"];
+ const bits=Array.from({length:90},(_,i)=>({x:W/2,y:H*.42,vx:(Math.random()-.5)*W*1.9,vy:-H*(.35+Math.random()*.75),w:6+Math.random()*7,turn:Math.random()*6,spin:(Math.random()-.5)*14,color:colors[i%5]}));
+ const start=performance.now();
+ const frame=now=>{
+  const t=(now-start)/1000;
+  if(run!==partyRun)return;
+  if(t>2.2){c.hidden=true;return}
+  x.clearRect(0,0,W,H);
+  x.globalAlpha=Math.min(1,(2.2-t)*2);
+  for(const b of bits){
+   x.save();
+   x.translate(b.x+b.vx*t*Math.exp(-t*.7),b.y+b.vy*t+H*.85*t*t);
+   x.rotate(b.turn+b.spin*t);
+   x.fillStyle=b.color;
+   x.fillRect(-b.w/2,-b.w/4,b.w,b.w/2*(.4+Math.abs(Math.cos(b.spin*t))));
+   x.restore();
+  }
+  requestAnimationFrame(frame);
+ };
+ requestAnimationFrame(frame);
+}
+/* ---- Stats: worked out from the days saved on this device ---- */
+function book(){
+ const days=[];
+ try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(!/^guess-it\.v1\.\d+$/.test(k))continue;const r=JSON.parse(localStorage.getItem(k));if(r&&Number.isFinite(r.score)&&Array.isArray(r.guesses))days.push({...r,d:+k.slice(12)})}}catch{}
+ for(const [d,r] of Object.entries(memory))if(Number.isFinite(r.score)&&!days.some(x=>x.d===+d))days.push({...r,d:+d});
+ const won=days.filter(r=>r.score>=94),n=days.length,top=(f)=>n?Math.max(...days.map(f)):0;
+ el("nums").replaceChildren(...[["Days played",n],["Days won",n?Math.round(won.length/n*100)+"%":"0%"],["Average score",n?Math.round(days.reduce((x,r)=>x+r.score,0)/n):0],["Streak now",solo.streak],["Best streak",Math.max(solo.streak,top(r=>r.streak||0))],["Best Quick Five",best5]].map(([a,b])=>{const x=document.createElement("div"),t=document.createElement("dt"),v=document.createElement("dd");t.textContent=a;v.textContent=b;x.append(v,t);return x}));
+ const rows=[1,2,3,4].map(g=>[g===1?"1 guess":g+" guesses",won.filter(r=>r.guesses.length===g).length]).concat([["Missed",n-won.length]]),most=Math.max(1,...rows.map(r=>r[1]));
+ el("wins").replaceChildren(...rows.map(([a,b])=>{const x=document.createElement("div"),t=document.createElement("span"),v=document.createElement("i");t.textContent=a;v.textContent=b;v.style.width=b/most*70+"%";if(a==="Missed")v.style.background="#ffb59f";x.append(t,v);return x}));
+ const said=[];
+ el("week").replaceChildren(...Array.from({length:10},(_,i)=>{const d=today-9+i,r=days.find(x=>x.d===d),x=document.createElement("div"),v=document.createElement("i"),t=document.createElement("span"),name=new Date(d*86400000).toLocaleDateString("en-US",{weekday:"narrow",timeZone:"UTC"});if(r)x.append(String(r.score));else x.className="none";v.style.height=(r?Math.max(4,r.score*.52):4)+"px";t.textContent=name;x.append(v,t);if(r)said.push(r.score);return x}));
+ el("week").setAttribute("aria-label",said.length?"Scores: "+said.join(", "):"No finished days yet");
+ el("book").showModal();
+}
+el("stats").onclick=book;
+el("shutBook").onclick=()=>el("book").close();
+el("book").onclick=e=>{if(e.target===el("book"))el("book").close()};
+el("quick").onclick=()=>{el("secret").value="";duo=false;drill=null;if(!five)startFive();else show()};
+el("next").onclick=()=>{if(five.i===4)return startFive();five.i++;ask();show();window.scrollTo(0,0);el("question").focus({preventScroll:true})};
+el("daily").onclick=()=>{
+ if(!duo&&!drill&&!five)return;
+ el("secret").value="";
+ duo=false;drill=null;five=null;refresh();
+};
+el("back").onclick=()=>el("daily").onclick();
+el("older").onclick=()=>{
+ const seen=dailies().slice(0,Math.max(0,today-epoch)).filter(q=>q.id!==solo.id);
+ const pool=[...questions.filter(q=>q.practice),...seen].filter(q=>q.id!==lastDrill);
+ const q=pool[Math.floor(Math.random()*pool.length)];
+ lastDrill=q.id;
+ drill={...q,s:dailyScale(today+1000+(++drills),q.answer),g:[],date:"",streak:0};
+ show();
+ window.scrollTo(0,0);
+ el("question").focus();
+};
+el("duo").onclick=()=>{if(!duo){duo=true;five=null;show()}};
+el("setup").onsubmit=e=>{
+ e.preventDefault();
+ const lo=+el("low").value,hi=+el("high").value,answer=+el("secret").value;
+ if(lo>=hi || answer<lo || answer>hi){
+  put("invalid","Set a maximum above the minimum and pick a number inside the range.");return;
+ }
+ put("invalid","");
+ el("secret").value="";
+ match={answer,s:{...scale(lo,hi),start:lo},g:[],unit:""};
+ phase="pass";show();el("question").focus();
+};
+el("ready").onclick=()=>{phase="play";show();el("question").focus()};
+el("rematch").onclick=()=>{
+ setter=3-setter;phase="setup";match=null;show();el("question").focus();
+};
+async function copy(){
+ try{await navigator.clipboard.writeText(shareText);put("feedback","Score copied!")}
+ catch{
+  const box=el("manual");
+  box.hidden=false;box.value=shareText;box.focus();box.select();
+  put("feedback","Use your device’s Copy option.");
+ }
+}
+el("copy").onclick=copy;
+/* ---- Votes: one per question id, saved under guessit_likes as {"233":"up"} ---- */
+let likeMem={},noteTimer=0;
+function readLikes(){
+ let stored={};
+ try{const v=JSON.parse(localStorage.getItem("guessit_likes"));if(v&&typeof v==="object"&&!Array.isArray(v))stored=v}catch{}
+ return {...stored,...likeMem};
+}
+function paintVotes(){
+ const r=active,v=r&&r.id!=null?readLikes()[r.id]:undefined;
+ el("voteUp").setAttribute("aria-pressed",String(v==="up"));
+ el("voteDown").setAttribute("aria-pressed",String(v==="down"));
+ el("votes").querySelector(".votes").classList.toggle("voted",!!v);
+}
+function vote(v){
+ const r=active;
+ if(duo||!r||r.id==null)return;
+ const all=readLikes();
+ all[r.id]=v;
+ try{localStorage.setItem("guessit_likes",JSON.stringify(all))}catch{likeMem=all}
+ paintVotes();
+}
+el("voteUp").onclick=()=>vote("up");
+el("voteDown").onclick=()=>vote("down");
+el("copyVotes").hidden=!!home(); /* on a public page strangers have nobody to send votes to */
+el("copyVotes").onclick=async()=>{
+ const text=Object.entries(readLikes()).map(([k,v])=>k+":"+v).join("\n");
+ clearTimeout(noteTimer);
+ if(!text){put("voteNote","No votes yet.");return}
+ try{
+  await navigator.clipboard.writeText(text);
+  put("voteNote","Copied!");
+  noteTimer=setTimeout(()=>put("voteNote",""),2000);
+ }catch{
+  const box=el("voteBox");
+  box.hidden=false;box.value=text;box.focus();box.select();
+  put("voteNote","Use your device’s Copy option.");
+ }
+};
+el("share").onclick=async()=>{
+ if(navigator.share){
+  try{await navigator.share({text:shareText});return}
+  catch(e){if(e.name==="AbortError")return}
+ }
+ await copy();
+};
+function refresh(now=new Date()){
+ loadDaily(now);
+ if(!duo)show();
+}
+function tick(now=new Date()){
+ if(today!==day(now))refresh(now);
+ const left=remaining(now);
+ put("clock","Next question in "+[Math.floor(left/3600),Math.floor(left/60)%60,left%60].map(n=>String(n).padStart(2,"0")).join(":"));
+}
+async function start(){
+ tick();
+ if(/^https?:$/.test(location.protocol)){
+  try{
+   const data=eligible(await (await fetch("./questions.json")).json());
+   if(data.some(q=>!q.practice)&&data.some(q=>q.practice)){questions=data;refresh()}
+  }catch{}
+ }
+ tick();
+ setInterval(()=>tick(),1000);
+ window.addEventListener("storage",e=>{if(!e.key||e.key===key(today)||e.key===key(today-1))refresh()});
+ document.addEventListener("visibilitychange",()=>{if(!document.hidden)tick()});
+}
+start();
+</script>
+</body>
+</html>
