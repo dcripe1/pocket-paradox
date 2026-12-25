@@ -65,3 +65,5 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 - [x] Check Pixabay footage depth before scripting a sports topic (hockey had none, 12-24).
 - [ ] Buffer caps each channel at 10 scheduled posts (12-24). The queue can't run more than about 10 posts ahead, so check the count before making episodes.
 - [ ] When the CDN rate-limits, the render should use preview clips already in _footage without calling the search API.
+- [x] YouTube length rule (EOD 12-24): 18–20 s, reveal before 10 s.
+- [ ] Add a duration check in make_short.py: warn when a YouTube episode is over 20 s or the reveal starts after 10 s.

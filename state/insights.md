@@ -1,3 +1,7 @@
+## EOD 2026-12-24
+- YouTube views fell off a cliff for the Dec 17-made 25 s Shorts (61 and 146 vs 400–1,000 earlier). Likely causes: length, or YouTube testing us less. Test: shorter videos (18–20 s, reveal before 10 s), plus the project thread's 15 s format.
+- TikTok holds are recovering (New Year 6.7 s, sunlight 5.2 s).
+
 ## EOD 2026-12-22
 - TikTok reach follows watch time: posts held at least 5.8 s broke out (134–718 views); the last 6 held 2.9–4.3 s and all stalled around 100. Fastest fix: movement in the first second, shorter hooks, sports/people topics for TikTok B.
 - 10:00 vs 19:00 TikTok: no clear winner (medians 134 vs 115).

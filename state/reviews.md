@@ -332,3 +332,10 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Critique of #034: weakest (1) the first render used the old shoreline clip because script.json still had the old search terms (the preview had used new ones); (2) the countdown clip (a city construction site) was off-topic; (3) the "23 cm" card sat on an office clip. Keeper: the shovel opener with motion.
 - Fixes: (1) RULE: after changing preview queries, write the same queries into script.json before rendering (missed twice now); (2) hockey was dropped for tennis after the preview found almost no hockey footage (green-screen pucks, a grill), so check footage depth before scripting a sports topic; (3) fact wording: "faster than a blink" → "about one blink" (0.33 s vs a 0.1–0.4 s blink).
 - Scorecard: #035 vs #034: hook 8→9, clarity 9→9, visuals 7→8 (candle metaphor for "burning out"), pacing 8→8, CTA 8→8: 40→42. #037 (sports B): hook 9, clarity 9, visuals 7 (aerial courts), pacing 8, CTA 8 = 41.
+
+## 2026-12-24 · End of day (age 17)
+- YouTube has dropped sharply: trees vs stars (#023) has 61 views in about 36 h and the tunnel (#024) 146 in about 12 h. Earlier Shorts got 400–1,000 (cloud 629, trillion 1,026). Both were made Dec 17 in the older 25-second style. #025 (people ever lived) posted at 11:25 today, no data yet.
+- TikTok is picking up a little: New Year 141 views / 6.7 s (best hold since the NFL video), sunlight 105 / 5.2 s with a comment, Christmas lights 96 / 4.8 s, deepest hole 87 / 3.3 s. Tennis and Sun: no data yet.
+- Hold rule check: the last 3 measured TikToks averaged 4.4 s (hole 3.3, sunlight 5.2, lights 4.8), right at the line. The tennis sports B was already made under the rule.
+- The project thread's new 15 s format starts Dec 25 on YouTube and Dec 26 on TikTok. Its watch time is tracked separately (12-24 note).
+- Improvement: a YouTube length rule (DAILY.md). Our videos run 20–25 s and older ones are falling off. New YouTube episodes aim for 18–20 s, and the reveal must come before the 10 s mark.

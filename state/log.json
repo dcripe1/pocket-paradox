@@ -2005,9 +2005,15 @@
           "reach": 120,
           "totalTimeWatched": 12.42,
           "averageTimeWatched": 5.32
+        },
+        "youtube": {
+          "reactions": 1,
+          "comments": 0,
+          "engagementRate": 0.68,
+          "views": 146
         }
       },
-      "metrics_updated": "2026-12-22"
+      "metrics_updated": "2026-12-24"
     },
     {
       "id": "0025",
@@ -2039,9 +2045,15 @@
           "reach": 132,
           "totalTimeWatched": 10.62,
           "averageTimeWatched": 4.62
+        },
+        "youtube": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0
         }
       },
-      "metrics_updated": "2026-12-22"
+      "metrics_updated": "2026-12-24"
     },
     {
       "id": "0026",
@@ -2070,12 +2082,12 @@
           "engagementRate": 4.65,
           "views": 258,
           "shares": 0,
-          "reach": 226,
+          "reach": 232,
           "totalTimeWatched": 26.9,
           "averageTimeWatched": 5.89
         }
       },
-      "metrics_updated": "2026-12-22"
+      "metrics_updated": "2026-12-24"
     },
     {
       "id": "0027",
@@ -2104,12 +2116,12 @@
           "engagementRate": 2.02,
           "views": 99,
           "shares": 0,
-          "reach": 81,
+          "reach": 90,
           "totalTimeWatched": 9.52,
           "averageTimeWatched": 5.44
         }
       },
-      "metrics_updated": "2026-12-22"
+      "metrics_updated": "2026-12-24"
     },
     {
       "id": "0028",
@@ -2136,14 +2148,14 @@
           "reactions": 0,
           "comments": 0,
           "engagementRate": 0,
-          "views": 96,
+          "views": 97,
           "shares": 0,
-          "reach": 0,
-          "totalTimeWatched": 7.62,
-          "averageTimeWatched": 4.32
+          "reach": 89,
+          "totalTimeWatched": 7.63,
+          "averageTimeWatched": 4.28
         }
       },
-      "metrics_updated": "2026-12-22"
+      "metrics_updated": "2026-12-24"
     },
     {
       "id": "0029",
@@ -2172,12 +2184,12 @@
           "engagementRate": 0.97,
           "views": 103,
           "shares": 0,
-          "reach": 0,
+          "reach": 95,
           "totalTimeWatched": 6.67,
           "averageTimeWatched": 3.68
         }
       },
-      "metrics_updated": "2026-12-22"
+      "metrics_updated": "2026-12-24"
     },
     {
       "id": "0030",
@@ -2206,12 +2218,12 @@
           "engagementRate": 0,
           "views": 97,
           "shares": 0,
-          "reach": 0,
+          "reach": 95,
           "totalTimeWatched": 5.53,
           "averageTimeWatched": 3.32
         }
       },
-      "metrics_updated": "2026-12-22"
+      "metrics_updated": "2026-12-24"
     },
     {
       "id": "0031",
@@ -2231,17 +2243,17 @@
       "note": "",
       "metrics": {
         "tiktok": {
-          "reactions": 0,
+          "reactions": 7,
           "comments": 0,
-          "engagementRate": 0,
-          "views": 86,
+          "engagementRate": 4.96,
+          "views": 141,
           "shares": 0,
-          "reach": 0,
-          "totalTimeWatched": 4.32,
-          "averageTimeWatched": 2.92
+          "reach": 91,
+          "totalTimeWatched": 17.15,
+          "averageTimeWatched": 6.68
         }
       },
-      "metrics_updated": "2026-12-22"
+      "metrics_updated": "2026-12-24"
     },
     {
       "id": "0032",
@@ -2259,17 +2271,17 @@
       "note": "TikTok-only B, seasonal",
       "metrics": {
         "tiktok": {
-          "reactions": 0,
+          "reactions": 2,
           "comments": 0,
-          "engagementRate": 0,
-          "views": 0,
+          "engagementRate": 2.08,
+          "views": 96,
           "shares": 0,
           "reach": 0,
-          "totalTimeWatched": 0,
-          "averageTimeWatched": 0
+          "totalTimeWatched": 7.8,
+          "averageTimeWatched": 4.79
         }
       },
-      "metrics_updated": "2026-12-22"
+      "metrics_updated": "2026-12-24"
     },
     {
       "id": "0033",
@@ -2286,7 +2298,20 @@
         "tiktok": "2026-12-23T10:00-06:00",
         "youtube": "2026-12-30T10:40-06:00"
       },
-      "note": "sha 36d221f63e71"
+      "note": "sha 36d221f63e71",
+      "metrics": {
+        "tiktok": {
+          "reactions": 2,
+          "comments": 1,
+          "engagementRate": 2.86,
+          "views": 105,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 9.72,
+          "averageTimeWatched": 5.17
+        }
+      },
+      "metrics_updated": "2026-12-24"
     },
     {
       "id": "0034",
@@ -2303,7 +2328,20 @@
         "tiktok": "2026-12-23T19:00-06:00",
         "youtube": "moved by the ball session to 2027-01-01 11:00 CT"
       },
-      "note": "sha 484f73c5fdb7"
+      "note": "sha 484f73c5fdb7",
+      "metrics": {
+        "tiktok": {
+          "reactions": 1,
+          "comments": 0,
+          "engagementRate": 1.15,
+          "views": 87,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 5.22,
+          "averageTimeWatched": 3.31
+        }
+      },
+      "metrics_updated": "2026-12-24"
     },
     {
       "id": "0035",
@@ -2320,7 +2358,20 @@
         "tiktok": "2026-12-24T19:00-06:00",
         "youtube": "2027-01-02T11:10-06:00"
       },
-      "note": "sha 2bd4c483ffda"
+      "note": "sha 2bd4c483ffda",
+      "metrics": {
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        }
+      },
+      "metrics_updated": "2026-12-24"
     },
     {
       "id": "0037",
@@ -2335,7 +2386,20 @@
       "schedule": {
         "tiktok": "2026-12-24T10:00-06:00"
       },
-      "note": "TikTok-only sports B (hold rule). Renumbered from 0036: #036 is the owner-approved Times Square ball video. sha 64dfb1eee910"
+      "note": "TikTok-only sports B (hold rule). Renumbered from 0036: #036 is the owner-approved Times Square ball video. sha 64dfb1eee910",
+      "metrics": {
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        }
+      },
+      "metrics_updated": "2026-12-24"
     }
   ],
   "buffer": {
