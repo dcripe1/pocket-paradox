@@ -33,3 +33,8 @@ Each run MUST make this topic next (it was teased on screen), then replace it wi
 - YouTube Jan 5–7 and Jan 9–15 are posted through Relay, not Buffer, so they may not appear in Buffer, but those days are TAKEN. Our Jan 3 and Jan 8 YouTube posts still go through Buffer. TikTok stays in Buffer.
 - Keep branch claude/new-style-media until Jan 16.
 - Dec 25: #039 Christmas TikTok missed its 10:00 slot (the create waited on an unanswered approval). If it's still Dec 25 when you read this, post it at once (shareNow); after Dec 25, drop it (seasonal).
+
+## Project thread 4th batch (owner-approved 12-25 10:28 AM CT)
+- TikTok 10:00 CT: Jan 10 billion minutes, Jan 11 one inch of rain on a football field, Jan 12 Earth's history in one year, Jan 13 neutron-star sugar cube, Jan 14 walking to the Moon. YouTube 11:00 CT Jan 17–21 (same order; may go through Relay).
+- Topics above are USED (incl. walk to the Moon). Our YouTube days: Jan 3, Jan 8, Jan 16 (only if the thread doesn't use it by Jan 3), then Jan 22 on. Keep branch claude/new-style-media until Jan 22.
+- TikTok: our 10:00 slots are taken Dec 26 – Jan 14 (except where noted). Use 19:00 slots.
