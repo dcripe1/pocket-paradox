@@ -24,3 +24,6 @@ Each run MUST make this topic next (it was teased on screen), then replace it wi
 - YouTube 11:00 CT: Jan 9, 10, 11, 12, 13 (same topics, same order).
 - Ours on YouTube: Jan 3 (#038), Jan 8 (#040), then Jan 14. Topics above are USED. Keep branch claude/new-style-media until Jan 14.
 - TikTok: our 10:00 slot is taken Dec 26–Jan 9 except Dec 30 10:00 (ball) — use the 19:00 slots on those days (Dec 30 19:00 is also taken).
+
+## Project thread update 12-24 7:15 PM CT (owner-approved)
+- YouTube Jan 5 11:00 CT: a long 16:9 video ("Guess the Speed: 20 Questions"). The T. rex Short moves to YouTube Jan 14. Our free YouTube days: Jan 3 (#038), Jan 8 (#040), then Jan 15. TikTok unchanged. The thread schedules these itself.
