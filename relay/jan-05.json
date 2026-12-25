@@ -1,0 +1,15 @@
+{
+ "title": "Guess the Speed: 20 Questions, From a Snail to Light",
+ "kind": "long",
+ "platforms": [
+  "youtube"
+ ],
+ "due_at": "2027-01-05T11:00:00-06:00",
+ "video": "jan-05.mp4",
+ "thumbnail": "jan-05.jpg",
+ "overrides": {
+  "youtube": {
+   "caption": "20 speeds, slowest to fastest. You get 5 seconds for each one. Keep score and put it in the comments!\n\n0 to 6: Snail\n7 to 12: Racehorse\n13 to 17: Bullet train\n18 to 20: Rocket\n\n#quiz #trivia #guessthespeed\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel, with Noto Emoji by Google (Apache 2.0)."
+  }
+ }
+}
