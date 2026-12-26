@@ -67,3 +67,5 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 - [ ] When the CDN rate-limits, the render should use preview clips already in _footage without calling the search API.
 - [x] YouTube length rule (EOD 12-24): 18–20 s, reveal before 10 s.
 - [ ] Add a duration check in make_short.py: warn when a YouTube episode is over 20 s or the reveal starts after 10 s.
+- [x] TikTok sports-first for Dec 26–Jan 14 19:00 slots; no still openers (EOD 12-25).
+- [ ] Seasonal episodes must be scheduled at least a day early. #039 Christmas was made the day before and never posted.

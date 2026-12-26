@@ -1,3 +1,7 @@
+## EOD 2026-12-25
+- Sports keeps winning on TikTok (tennis 179 / 4.8 s, best of the last 8). Still-image openers lose (Sun 2.8 s).
+- YouTube: people ever lived 193, recovering a bit from 66/146.
+
 ## EOD 2026-12-24
 - YouTube views fell off a cliff for the Dec 17-made 25 s Shorts (61 and 146 vs 400–1,000 earlier). Likely causes: length, or YouTube testing us less. Test: shorter videos (18–20 s, reveal before 10 s), plus the project thread's 15 s format.
 - TikTok holds are recovering (New Year 6.7 s, sunlight 5.2 s).

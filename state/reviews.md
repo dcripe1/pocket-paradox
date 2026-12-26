@@ -339,3 +339,9 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Hold rule check: the last 3 measured TikToks averaged 4.4 s (hole 3.3, sunlight 5.2, lights 4.8), right at the line. The tennis sports B was already made under the rule.
 - The project thread's new 15 s format starts Dec 25 on YouTube and Dec 26 on TikTok. Its watch time is tracked separately (12-24 note).
 - Improvement: a YouTube length rule (DAILY.md). Our videos run 20–25 s and older ones are falling off. New YouTube episodes aim for 18–20 s, and the reveal must come before the 10 s mark.
+
+## 2026-12-25 · End of day (age 18)
+- TikTok: tennis serve (sports B) 179 views, 8 likes, 4.8 s: best of the last 8 and the hold rule worked. Sun burn out 95 / 2.8 s (a still windmill opener, weakest hold). Sports topics are 3 of our top 5 TikToks (NFL 718, soccer 258, tennis 179).
+- YouTube: people ever lived 193 (better than trees 66 and tunnel 146, still far below the 400–1,000 of week 1). The project thread's million-hours Short failed (Buffer's rolling 24 h limit); it moves to Jan 16.
+- Missed: #039 Christmas wrap-presents never posted (every create stopped at an unanswered approval). It's seasonal, so it's DROPPED. #038 oldest tree missed TikTok Dec 25 19:00.
+- Improvement: TikTok 19:00 slots on Dec 26–Jan 14 go sports first (2 of every 3 B episodes), and every opener must move in the first second (the Sun video's still windmill opener held 2.8 s).
