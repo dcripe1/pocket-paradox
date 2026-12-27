@@ -1,7 +1,7 @@
 # Next up (the topic the previous episode's end card already promised)
 Each run MUST make this topic next (it was teased on screen), then replace it with the topic for the episode after, chosen now from the BROAD & UNIQUE bank in ideas.md (CHANNEL.md "Topic bar"), and put that in the new episode's end card `next`.
 
-- **PENDING (updated EOD 12-25):** #039 is DROPPED (Christmas passed). #038 oldest tree: TikTok Sat Dec 26 19:00 CT (missed Dec 25), YouTube Sun Jan 3 11:20 CT. Older note: Buffer allows only 10 scheduled posts per channel. (1) #039 Christmas wrap-presents: TikTok-only, Fri Dec 25 10:00 CT. RE-RENDER it first: the 12-24 render lost scenes 3–6 to a Pixabay 429. Its preview clips are cached in episodes/0039-wrap-presents/_footage. (2) #038 oldest tree (rendered and hosted: media/pocket-paradox-0038.mp4, sha 5011d5522f46): TikTok Fri Dec 25 19:00 CT; YouTube Sun Jan 3 11:20 CT (the project thread kept Jan 3 for us, so no compilation that day). TikTok accepts new posts only after tonight's 19:00 post goes out; YouTube only after the Dec 25 11:00 post.
+- **PENDING (updated EOD 12-26):** #038 TikTok POSTED Dec 26 19:00 (6b30101708ffecf39e97a27f). #038 YouTube Sun Jan 3 11:20 CT still needs creating (check list_posts first). #039 dropped. Older note: Buffer allows only 10 scheduled posts per channel. (1) #039 Christmas wrap-presents: TikTok-only, Fri Dec 25 10:00 CT. RE-RENDER it first: the 12-24 render lost scenes 3–6 to a Pixabay 429. Its preview clips are cached in episodes/0039-wrap-presents/_footage. (2) #038 oldest tree (rendered and hosted: media/pocket-paradox-0038.mp4, sha 5011d5522f46): TikTok Fri Dec 25 19:00 CT; YouTube Sun Jan 3 11:20 CT (the project thread kept Jan 3 for us, so no compilation that day). TikTok accepts new posts only after tonight's 19:00 post goes out; YouTube only after the Dec 25 11:00 post.
 - **#038 (made): How old is the oldest tree alive?** Teased at the end of #035 and #037. Great Basin bristlecone pine "Methuselah", about 4,850 years old (older than the Great Pyramid, about 4,500 years; check in Python). ANSWER RULE: 38 % 3 == 2 → correct at A. Even id → hook B (setup line, then the question). Opener must move in the first second (DAILY.md hold rule). YouTube next free day: Sun Jan 3 11:20 CT (note: this is Sunday; if a compilation takes it, use Mon Jan 4). The next ids after it are #039+ (0036 is taken by the ball).
 
 ## Scheduled from outside this chat (2026-12-23, approved by dc)
@@ -17,7 +17,7 @@ Each run MUST make this topic next (it was teased on screen), then replace it wi
 - YouTube 11:00 CT: Dec 25 million hours, Jan 4 $1 billion at $1,000/day, Jan 5 T. rex, Jan 6 space station speed, Jan 7 tallest volcano on Mars.
 - TikTok 10:00 CT: Dec 31 million hours, Jan 1 $1 billion, Jan 2 T. rex, Jan 3 space station, Jan 4 Mars volcano.
 - Keep those days and topics free. Our next free YouTube day after #038 (Jan 3) is Jan 8. Keep branch claude/new-style-media until Jan 8.
-- The next YouTube episode after #038 is #040 "Babies born every minute?" (teased in #038), for Jan 8.
+- The next YouTube episode after #038 is #040 "Babies born every minute?" (teased in #038), for Jan 8. Make it in the NEW 15 s format (DAILY.md).
 
 ## Reserved by the project thread, 3rd batch (owner-approved 12-24 5:40 PM CT)
 - TikTok 10:00 CT: Jan 5 drive to the Sun, Jan 6 biggest gold coin, Jan 7 Greenland shark age, Jan 8 fastest roller coaster, Jan 9 biggest wave surfed.

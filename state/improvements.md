@@ -69,3 +69,5 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 - [ ] Add a duration check in make_short.py: warn when a YouTube episode is over 20 s or the reveal starts after 10 s.
 - [x] TikTok sports-first for Dec 26–Jan 14 19:00 slots; no still openers (EOD 12-25).
 - [ ] Seasonal episodes must be scheduled at least a day early. #039 Christmas was made the day before and never posted.
+- [x] 15-second format adopted for all new episodes (End of week 3).
+- [ ] make_short.py: add a `--max 16.5` check that fails the render and names the scene to cut.

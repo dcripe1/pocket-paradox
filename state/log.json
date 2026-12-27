@@ -2013,7 +2013,7 @@
           "views": 146
         }
       },
-      "metrics_updated": "2026-12-24"
+      "metrics_updated": "2026-12-26"
     },
     {
       "id": "0025",
@@ -2050,10 +2050,10 @@
           "reactions": 0,
           "comments": 0,
           "engagementRate": 0,
-          "views": 0
+          "views": 226
         }
       },
-      "metrics_updated": "2026-12-24"
+      "metrics_updated": "2026-12-26"
     },
     {
       "id": "0026",
@@ -2087,7 +2087,7 @@
           "averageTimeWatched": 5.89
         }
       },
-      "metrics_updated": "2026-12-24"
+      "metrics_updated": "2026-12-26"
     },
     {
       "id": "0027",
@@ -2119,9 +2119,15 @@
           "reach": 90,
           "totalTimeWatched": 9.52,
           "averageTimeWatched": 5.44
+        },
+        "youtube": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 12
         }
       },
-      "metrics_updated": "2026-12-24"
+      "metrics_updated": "2026-12-26"
     },
     {
       "id": "0028",
@@ -2155,7 +2161,7 @@
           "averageTimeWatched": 4.28
         }
       },
-      "metrics_updated": "2026-12-24"
+      "metrics_updated": "2026-12-26"
     },
     {
       "id": "0029",
@@ -2189,7 +2195,7 @@
           "averageTimeWatched": 3.68
         }
       },
-      "metrics_updated": "2026-12-24"
+      "metrics_updated": "2026-12-26"
     },
     {
       "id": "0030",
@@ -2223,7 +2229,7 @@
           "averageTimeWatched": 3.32
         }
       },
-      "metrics_updated": "2026-12-24"
+      "metrics_updated": "2026-12-26"
     },
     {
       "id": "0031",
@@ -2248,12 +2254,12 @@
           "engagementRate": 4.96,
           "views": 141,
           "shares": 0,
-          "reach": 91,
+          "reach": 129,
           "totalTimeWatched": 17.15,
           "averageTimeWatched": 6.68
         }
       },
-      "metrics_updated": "2026-12-24"
+      "metrics_updated": "2026-12-26"
     },
     {
       "id": "0032",
@@ -2276,12 +2282,12 @@
           "engagementRate": 2.08,
           "views": 96,
           "shares": 0,
-          "reach": 0,
+          "reach": 82,
           "totalTimeWatched": 7.8,
           "averageTimeWatched": 4.79
         }
       },
-      "metrics_updated": "2026-12-24"
+      "metrics_updated": "2026-12-26"
     },
     {
       "id": "0033",
@@ -2303,15 +2309,15 @@
         "tiktok": {
           "reactions": 2,
           "comments": 1,
-          "engagementRate": 2.86,
-          "views": 105,
+          "engagementRate": 2.78,
+          "views": 108,
           "shares": 0,
-          "reach": 0,
-          "totalTimeWatched": 9.72,
-          "averageTimeWatched": 5.17
+          "reach": 99,
+          "totalTimeWatched": 10.13,
+          "averageTimeWatched": 5.2
         }
       },
-      "metrics_updated": "2026-12-24"
+      "metrics_updated": "2026-12-26"
     },
     {
       "id": "0034",
@@ -2333,15 +2339,15 @@
         "tiktok": {
           "reactions": 1,
           "comments": 0,
-          "engagementRate": 1.15,
-          "views": 87,
+          "engagementRate": 1.12,
+          "views": 89,
           "shares": 0,
-          "reach": 0,
-          "totalTimeWatched": 5.22,
-          "averageTimeWatched": 3.31
+          "reach": 85,
+          "totalTimeWatched": 5.37,
+          "averageTimeWatched": 3.33
         }
       },
-      "metrics_updated": "2026-12-24"
+      "metrics_updated": "2026-12-26"
     },
     {
       "id": "0035",
@@ -2361,17 +2367,17 @@
       "note": "sha 2bd4c483ffda",
       "metrics": {
         "tiktok": {
-          "reactions": 0,
+          "reactions": 8,
           "comments": 0,
-          "engagementRate": 0,
-          "views": 0,
+          "engagementRate": 4.35,
+          "views": 184,
           "shares": 0,
           "reach": 0,
-          "totalTimeWatched": 0,
-          "averageTimeWatched": 0
+          "totalTimeWatched": 13.02,
+          "averageTimeWatched": 3.89
         }
       },
-      "metrics_updated": "2026-12-24"
+      "metrics_updated": "2026-12-26"
     },
     {
       "id": "0037",
@@ -2389,17 +2395,43 @@
       "note": "TikTok-only sports B (hold rule). Renumbered from 0036: #036 is the owner-approved Times Square ball video. sha 64dfb1eee910",
       "metrics": {
         "tiktok": {
-          "reactions": 0,
+          "reactions": 8,
           "comments": 0,
-          "engagementRate": 0,
-          "views": 0,
+          "engagementRate": 4.28,
+          "views": 187,
           "shares": 0,
-          "reach": 0,
-          "totalTimeWatched": 0,
-          "averageTimeWatched": 0
+          "reach": 141,
+          "totalTimeWatched": 15.45,
+          "averageTimeWatched": 4.73
         }
       },
-      "metrics_updated": "2026-12-24"
+      "metrics_updated": "2026-12-26"
+    },
+    {
+      "id": "0038",
+      "slug": "oldest-tree",
+      "title": "How Old Is the Oldest Tree Alive?",
+      "answer_pos": "A",
+      "hook_style": "B",
+      "duration_s": 22.2,
+      "buffer_post_ids": {
+        "tiktok": "6b30101708ffecf39e97a27f"
+      },
+      "schedule": {
+        "tiktok": "2026-12-26T19:00-06:00",
+        "youtube": "PENDING 2027-01-03T11:20-06:00"
+      },
+      "note": "sha 5011d5522f46"
+    },
+    {
+      "id": "0039",
+      "slug": "wrap-presents",
+      "title": "How Long to Wrap a Gift for Everyone?",
+      "answer_pos": "B",
+      "hook_style": "A",
+      "duration_s": 19.7,
+      "buffer_post_ids": {},
+      "note": "DROPPED: never posted (approval prompts unanswered), seasonal"
     }
   ],
   "buffer": {

@@ -345,3 +345,10 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - YouTube: people ever lived 193 (better than trees 66 and tunnel 146, still far below the 400–1,000 of week 1). The project thread's million-hours Short failed (Buffer's rolling 24 h limit); it moves to Jan 16.
 - Missed: #039 Christmas wrap-presents never posted (every create stopped at an unanswered approval). It's seasonal, so it's DROPPED. #038 oldest tree missed TikTok Dec 25 19:00.
 - Improvement: TikTok 19:00 slots on Dec 26–Jan 14 go sports first (2 of every 3 B episodes), and every opener must move in the first second (the Sun video's still windmill opener held 2.8 s).
+
+## 2026-12-26 · End of day + End of week 3 (Dec 20–26, age 20)
+- The project thread's first 15 s new-style TikTok (fastest human, 10:07 CT Dec 26) has 790 views, 47 likes and a 9.7 s average watch in about 13 h. That is our best TikTok since the NFL video (718) and the best hold ever. Tracked separately, as asked.
+- Our 20–25 s format this week on TikTok: tennis 187 / 4.7 s, Sun 184 / 3.9 s, New Year 141 / 6.7 s, sunlight 108 / 5.2 s, lights 96, hole 89 / 3.3 s. Median about 120.
+- YouTube: people ever lived 226, tunnel 146, trees 68, Earth spin 12 views in about 13 h (worst ever). Our 25 s Shorts made Dec 17–19 are dying on YouTube.
+- Missed: #039 Christmas (dropped); #038 YouTube Jan 3 still needs creating (the create stopped at an approval prompt on 12-26).
+- WEEK-3 DECISION: move our episodes to the 15 s structure. Hook ≤ 2 s, options by 3 s, answer revealed at 7–9 s, one twist line, end card, total 14–16 s. No 3-second countdown (replace with a 1 s "lock it in" flash). This beats the 18–20 s rule set on 12-24.

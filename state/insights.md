@@ -1,3 +1,8 @@
+## END OF WEEK 3 (12-26)
+- Format beats topic: the 15 s test (answer at 7–9 s) got 790 views / 9.7 s on TikTok; our 20–25 s videos sit around 100–190 views / 3–5 s. Next week: every episode in the 15 s structure (DAILY.md).
+- YouTube for our older 25 s Shorts has collapsed (Earth spin 12 views). Watch whether the thread's 15 s Shorts recover it.
+- Sports is still our best TikTok topic lane (tennis 187, soccer 258, NFL 718).
+
 ## EOD 2026-12-25
 - Sports keeps winning on TikTok (tennis 179 / 4.8 s, best of the last 8). Still-image openers lose (Sun 2.8 s).
 - YouTube: people ever lived 193, recovering a bit from 66/146.
