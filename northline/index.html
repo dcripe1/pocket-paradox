@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Northline Web Studio | Websites for small local businesses</title>
+<meta name="description" content="Northline designs and builds websites for small local businesses. See a free sample first, and pay only after you approve the finished site.">
+<meta name="theme-color" content="#0b0d10">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:IT;src:url(inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:IS;src:url(serif.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;background:#0b0d10}
+body{font:400 17px/1.6 IT,system-ui,sans-serif;color:#efede7;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid #d9a441;outline-offset:3px}
+.w{width:min(1120px,100% - 44px);margin:auto}
+header{position:fixed;inset:0 0 auto;z-index:9;background:#0b0d10e8;border-bottom:1px solid #ffffff14}
+header .w{display:flex;align-items:center;gap:26px;height:62px}
+.logo{font-weight:600;font-size:18px;text-decoration:none;letter-spacing:-.01em;margin-right:auto}
+nav{display:flex;gap:26px}nav a{font-size:15px;text-decoration:none;color:#c3c2bd}nav a:hover{color:#fff}
+.b{display:inline-block;background:#d9a441;color:#14100a;font-weight:600;font-size:16px;text-decoration:none;padding:13px 22px;border-radius:999px;white-space:nowrap}
+.b:hover{background:#e8b75a}header .b{padding:9px 16px;font-size:14.5px}
+.hero{height:230vh;position:relative}
+.pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+.pin:after{content:"";position:absolute;inset:0;background:linear-gradient(#0b0d10d9 0,#0b0d1066 34%,transparent 52%,transparent 66%,#0b0d10f2 100%)}
+.t{position:absolute;z-index:2;left:0;right:0;top:max(94px,12vh);text-align:center}
+h1,h2{font-family:IS,serif;font-weight:400;line-height:1.02;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(46px,7.4vw,98px)}
+.foot{position:absolute;z-index:2;left:0;right:0;bottom:34px}
+.foot .w{display:flex;justify-content:space-between;align-items:end;gap:24px}
+.foot p{max-width:44ch;color:#dedcd5}
+section{padding:104px 0}
+h2{font-size:clamp(38px,5vw,64px);margin-bottom:44px}
+h3{font-size:20px;font-weight:600;letter-spacing:-.01em;margin-bottom:6px}
+.lt{background:#f1eee7;color:#17191c}.lt p{color:#494b4e}
+ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:34px}
+ol li{border-top:1px solid #17191c;padding-top:18px}
+.g{display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:auto auto;gap:14px}
+.g figure{position:relative;overflow:hidden;border-radius:6px;min-height:250px}.g figure:first-child{grid-row:span 2}
+.g img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.g figcaption{position:absolute;left:18px;bottom:14px;right:18px;font-size:15px;text-shadow:0 1px 10px #000,0 0 3px #000}
+.n{color:#a9a8a3;margin-top:18px;font-size:15px}
+.two{display:grid;grid-template-columns:1fr 1.5fr;gap:60px}
+.r{border-top:1px solid #17191c33;padding:22px 0;display:grid;grid-template-columns:180px 1fr;gap:24px}
+.c{text-align:center}.c p{max-width:46ch;margin:0 auto 28px;color:#c3c2bd}
+footer{border-top:1px solid #ffffff1c;padding:28px 0;color:#a9a8a3;font-size:14.5px}footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:800px){nav{display:none}.foot .w{flex-direction:column;align-items:stretch;gap:16px}.foot .b{text-align:center}
+section{padding:72px 0}ol{grid-template-columns:1fr;gap:26px}.g{grid-template-columns:1fr}.g figure:first-child{grid-row:auto}.two{grid-template-columns:1fr;gap:0}.r{grid-template-columns:1fr;gap:4px}h2{margin-bottom:30px}}
+@media(prefers-reduced-motion:reduce){.hero{height:100svh}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="logo" href="#top">Northline</a><nav><a href="#how">How it works</a><a href="#work">Design work</a><a href="#terms">Prices and policies</a></nav><a class="b" href="mailto:reachnorthline@gmail.com?subject=A%20website%20for%20my%20business">Email us</a></div></header>
+<main id="top">
+<div class="hero"><div class="pin"><canvas aria-hidden="true"></canvas>
+<div class="t w"><h1>Websites that open doors.</h1></div>
+<div class="foot"><div class="w"><p>We design and build websites for small local businesses. You see a free sample first and pay only after you approve the finished site.</p><a class="b" href="mailto:reachnorthline@gmail.com?subject=Free%20sample%20for%20my%20business">Ask for a free sample</a></div></div>
+</div></div>
+<section class="lt" id="how"><div class="w"><h2>See it before you pay for it.</h2><ol>
+<li><h3>Free sample</h3><p>We design a front page for your business and send you pictures of it. No charge.</p></li>
+<li><h3>Your details</h3><p>If you like it, you send the right hours, services and photos, and we agree on a price in writing.</p></li>
+<li><h3>Your approval</h3><p>We finish the site and you check it. We change what you want changed.</p></li>
+<li><h3>Payment, then live</h3><p>You pay once by card. Then your site goes live on your own web address.</p></li></ol></div></section>
+<section id="work"><div class="w"><h2>Built around what you do.</h2><div class="g">
+<figure><img src="car.webp" alt="3D render of a yellow car with a dented door" loading="lazy"><figcaption>Auto body: drag to pull the dent out</figcaption></figure>
+<figure><img src="yard.webp" alt="3D render of a backyard with a fire pit" loading="lazy"><figcaption>Landscaping: clear the snow to find the yard</figcaption></figure>
+<figure><img src="fence.webp" alt="3D render of a wooden fence at dusk" loading="lazy"><figcaption>Fencing: try each style along the same yard</figcaption></figure></div>
+<p class="n">These scenes are our own design samples, not client projects.</p></div></section>
+<section class="lt" id="terms"><div class="w two"><h2>Prices and policies</h2><div>
+<div class="r"><h3>What you get</h3><p>A custom website that works on phones and computers, with your services, hours, contact buttons and a contact form.</p></div>
+<div class="r"><h3>Price</h3><p>One payment in US dollars (USD). You get the exact amount in writing before you agree to anything. Monthly care is optional.</p></div>
+<div class="r"><h3>Delivery</h3><p>Everything is delivered online. Your site goes live within 14 days after payment.</p></div>
+<div class="r"><h3>Refunds</h3><p>If we don’t put your approved site live within 14 days after payment, you get a full refund. Once it’s live, the payment isn’t refundable, but we fix anything that doesn’t work as approved.</p></div>
+<div class="r"><h3>Canceling</h3><p>You can cancel monthly care any time by email. It stops before the next month’s charge.</p></div>
+<div class="r"><h3>Payment security</h3><p>Card payments are handled by Stripe. We never see or keep your card number.</p></div>
+<div class="r"><h3>Privacy</h3><p>We use what you send us only to answer you and build your site. We don’t sell it. This page has no trackers. Email us if you want your information deleted.</p></div>
+</div></div></section>
+<section class="c"><div class="w"><h2>What would yours look like?</h2><p>Tell us your business name and town. Questions about an order go to the same address.</p><a class="b" href="mailto:reachnorthline@gmail.com?subject=Free%20sample%20for%20my%20business">reachnorthline@gmail.com</a></div></section>
+</main>
+<footer><div class="w"><span>© 2026 Northline Web Studio</span><span>Illinois, USA</span></div></footer>
+<script>
+const c=document.querySelector('canvas'),x=c.getContext('2d'),h=document.querySelector('.hero'),N=36,im=[],still=matchMedia('(prefers-reduced-motion:reduce)').matches;let last=-1;
+function draw(){const r=h.getBoundingClientRect(),p=still?1:Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)*1.12));let i=Math.round(p*(N-1));while(i>0&&!(im[i]&&im[i].naturalWidth&&im[i].complete))i--;const m=im[i];if(!m||!m.naturalWidth)return;
+const k=Math.max(c.width/m.width,c.height/m.height*(c.width<c.height?.72:1)),w=m.width*k,g=m.height*k;x.fillStyle='#0b0d10';x.fillRect(0,0,c.width,c.height);x.drawImage(m,(c.width-w)/2,c.width<c.height?(c.height-g)/2:(c.height-g)*.6,w,g)}
+function size(){const d=Math.min(2,devicePixelRatio||1);c.width=c.clientWidth*d;c.height=c.clientHeight*d;draw()}
+for(let i=0;i<N;i++){im[i]=new Image;im[i].onload=draw;im[i].src='f/'+String(i).padStart(2,'0')+'.webp'}
+addEventListener('scroll',()=>requestAnimationFrame(draw),{passive:true});addEventListener('resize',size);size();
+</script>
+</body></html>
