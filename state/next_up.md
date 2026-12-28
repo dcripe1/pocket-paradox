@@ -1,7 +1,7 @@
 # Next up (the topic the previous episode's end card already promised)
 Each run MUST make this topic next (it was teased on screen), then replace it with the topic for the episode after, chosen now from the BROAD & UNIQUE bank in ideas.md (CHANNEL.md "Topic bar"), and put that in the new episode's end card `next`.
 
-- **#040 babies per minute: RENDERED + HOSTED (15 s, sha see log; media/pocket-paradox-0040.mp4). Needs Buffer: TikTok next free 19:00 slot (Dec 28 19:00 CT), YouTube Fri Jan 8 11:30 CT. Next YouTube topic #041: how many people are flying right now (roughly 500,000–1 million; use a range).**
+- **#040 babies per minute: RENDERED + HOSTED (15 s, sha see log; media/pocket-paradox-0040.mp4). Needs Buffer: TikTok next free 19:00 slot (Dec 28 19:00 CT), YouTube Fri Jan 8 12:10 CT or LATER (the thread's Jan 7 post is at 12:00). Next YouTube topic #041: how many people are flying right now (roughly 500,000–1 million; use a range).**
 - **PENDING (updated EOD 12-26):** #038 TikTok POSTED Dec 26 19:00 (6b30101708ffecf39e97a27f). #038 YouTube Sun Jan 3 11:20 CT still needs creating (check list_posts first). #039 dropped. Older note: Buffer allows only 10 scheduled posts per channel. (1) #039 Christmas wrap-presents: TikTok-only, Fri Dec 25 10:00 CT. RE-RENDER it first: the 12-24 render lost scenes 3–6 to a Pixabay 429. Its preview clips are cached in episodes/0039-wrap-presents/_footage. (2) #038 oldest tree (rendered and hosted: media/pocket-paradox-0038.mp4, sha 5011d5522f46): TikTok Fri Dec 25 19:00 CT; YouTube Sun Jan 3 11:20 CT (the project thread kept Jan 3 for us, so no compilation that day). TikTok accepts new posts only after tonight's 19:00 post goes out; YouTube only after the Dec 25 11:00 post.
 - **#038 (made): How old is the oldest tree alive?** Teased at the end of #035 and #037. Great Basin bristlecone pine "Methuselah", about 4,850 years old (older than the Great Pyramid, about 4,500 years; check in Python). ANSWER RULE: 38 % 3 == 2 → correct at A. Even id → hook B (setup line, then the question). Opener must move in the first second (DAILY.md hold rule). YouTube next free day: Sun Jan 3 11:20 CT (note: this is Sunday; if a compilation takes it, use Mon Jan 4). The next ids after it are #039+ (0036 is taken by the ball).
 
@@ -44,3 +44,7 @@ Each run MUST make this topic next (it was teased on screen), then replace it wi
 - Jan 16 YouTube is now TAKEN (million hours, moved after Buffer refused it Dec 25). Our YouTube days: Jan 3 (#038 at 11:20 CT, keep that exact time), Jan 8, then Jan 22 on (the thread may ask dc about #017 for Jan 22).
 - Do NOT retry the failed Dec 25 YouTube post in Buffer (it would double-post).
 - Reminder: Buffer's free plan allows 1 YouTube Short per ROLLING 24 h, so every YouTube slot must be more than 24 h after the previous one.
+
+## Project thread 12-28 1 PM CT
+- In Buffer now: YouTube Jan 5 11:40 (long), Jan 6 11:50, Jan 7 12:00. TikTok Jan 3 and 4 at 10:00.
+- Our Jan 8 YouTube must be at 12:10 PM CT or later. #038 Jan 3 11:20 still needs creating; YouTube has 9 of 10 scheduled, so it takes the LAST free place. Create #040's YouTube only after a post goes out.
