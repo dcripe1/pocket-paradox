@@ -352,3 +352,10 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - YouTube: people ever lived 226, tunnel 146, trees 68, Earth spin 12 views in about 13 h (worst ever). Our 25 s Shorts made Dec 17–19 are dying on YouTube.
 - Missed: #039 Christmas (dropped); #038 YouTube Jan 3 still needs creating (the create stopped at an approval prompt on 12-26).
 - WEEK-3 DECISION: move our episodes to the 15 s structure. Hook ≤ 2 s, options by 3 s, answer revealed at 7–9 s, one twist line, end card, total 14–16 s. No 3-second countdown (replace with a 1 s "lock it in" flash). This beats the 18–20 s rule set on 12-24.
+
+## 2026-12-27 · End of day (age 20)
+- TikTok: oldest tree (#038, our 22 s format) 52 views / 3.2 s, our weakest in a week. New-style 15 s: fastest human 792 / 9.7 s; biggest pumpkin (Dec 27 10:07) no data yet.
+- YouTube: lightning (#028, made Dec 20, 24 s) 82 in 13 h; Earth spin 38; people ever lived 229. Our long-queued 24–25 s Shorts keep falling.
+- Our queued YouTube Shorts left (old format): Cleopatra Dec 28, New Year Dec 29, sunlight Dec 31, hole Jan 1, Sun Jan 2. All 20–25 s.
+- #038 YouTube Jan 3 is still not created: the create stopped at an approval prompt on 12-26 and again twice on 12-27.
+- Improvement: no more of our old-format videos get queued. From now on every new episode is 15 s (week-3 decision). Plus a rule: our next video run makes #040 in the 15 s format FIRST, before any other queue work, so a run that stalls on an approval prompt still leaves a finished 15 s video.

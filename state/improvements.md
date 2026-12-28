@@ -71,3 +71,4 @@ Each run ships ONE improvement (see DAILY.md step 4b), tested on that day's epis
 - [ ] Seasonal episodes must be scheduled at least a day early. #039 Christmas was made the day before and never posted.
 - [x] 15-second format adopted for all new episodes (End of week 3).
 - [ ] make_short.py: add a `--max 16.5` check that fails the render and names the scene to cut.
+- [x] Run order: render and host first, then do Buffer creates one at a time and save state after each (EOD 12-27).

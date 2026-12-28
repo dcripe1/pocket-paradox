@@ -1,3 +1,6 @@
+## EOD 2026-12-27
+- 15 s vs ours on TikTok: 792 / 9.7 s vs 52–187 / 3–5 s. The old format's YouTube views keep dropping (38–82). Change format now.
+
 ## END OF WEEK 3 (12-26)
 - Format beats topic: the 15 s test (answer at 7–9 s) got 790 views / 9.7 s on TikTok; our 20–25 s videos sit around 100–190 views / 3–5 s. Next week: every episode in the 15 s structure (DAILY.md).
 - YouTube for our older 25 s Shorts has collapsed (Earth spin 12 views). Watch whether the thread's 15 s Shorts recover it.
