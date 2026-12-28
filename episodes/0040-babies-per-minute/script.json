@@ -1,0 +1,82 @@
+{
+ "id": "0040",
+ "slug": "babies-per-minute",
+ "category": "broad",
+ "lane": "A (right-now)",
+ "hook_type": "how-many question",
+ "hook_style": "B",
+ "pop_score": 9,
+ "format": "15s",
+ "title": "How Many Babies Are Born Every Minute?",
+ "tiktok_caption": "Every minute, babies are born all over the world. How many? 👶👇 #babies #world #mindblown #funfacts",
+ "description": "How many babies are born every minute? About 250.\n\nThe UN estimates roughly 132 million babies are born each year. Divide by the 525,960 minutes in a year and you get about 250 a minute, or about 4 every second. By the time this video ends, around 60 new people have been born.\n\nGot it right? Comment yes or no. Next up: how many people are flying in the sky right now? Subscribe so you don't miss it.\n\n#Shorts #babies #world #mindblown #funfacts\n\nNarration voice: Kokoro TTS (Apache-2.0). Visuals and music made for this channel.",
+ "tags": [
+  "babies",
+  "births",
+  "world population",
+  "facts",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "say": "Every minute, babies are born. How many?",
+   "visual": {
+    "type": "title",
+    "text": "Babies born every *minute*?"
+   },
+   "footage": [
+    "newborn baby hand"
+   ]
+  },
+  {
+   "say": "Twenty-five? Twenty-five hundred? Two-fifty?",
+   "visual": {
+    "type": "options",
+    "question": "Worldwide, every minute...",
+    "options": [
+     "About 25",
+     "About 2,500",
+     "About 250"
+    ],
+    "correct": 2
+   },
+   "footage": [
+    "baby sleeping"
+   ]
+  },
+  {
+   "say": "Lock it in.",
+   "visual": {
+    "type": "countdown",
+    "seconds": 1
+   },
+   "pause_after": 0.05,
+   "footage": [
+    "mother baby"
+   ]
+  },
+  {
+   "say": "About two hundred fifty. Four every second.",
+   "reveal": true,
+   "visual": {
+    "type": "big",
+    "above": "every minute",
+    "value": "250 babies",
+    "below": "*4 every second*"
+   },
+   "footage": [
+    "baby smiling"
+   ]
+  },
+  {
+   "say": "Comment yes or no. Next: how many people are flying right now?",
+   "visual": {
+    "type": "comment",
+    "next": "People flying *right now*?"
+   },
+   "footage": [
+    "airplane sky"
+   ]
+  }
+ ]
+}
