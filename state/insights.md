@@ -1,3 +1,6 @@
+## EOD 2026-12-28
+- The 15 s format wins again on TikTok (pumpkin 290 / 6.2 s, fastest human 792 / 9.7 s vs ours 52–187 / 3–5 s).
+
 ## EOD 2026-12-27
 - 15 s vs ours on TikTok: 792 / 9.7 s vs 52–187 / 3–5 s. The old format's YouTube views keep dropping (38–82). Change format now.
 

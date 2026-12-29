@@ -359,3 +359,9 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Our queued YouTube Shorts left (old format): Cleopatra Dec 28, New Year Dec 29, sunlight Dec 31, hole Jan 1, Sun Jan 2. All 20–25 s.
 - #038 YouTube Jan 3 is still not created: the create stopped at an approval prompt on 12-26 and again twice on 12-27.
 - Improvement: no more of our old-format videos get queued. From now on every new episode is 15 s (week-3 decision). Plus a rule: our next video run makes #040 in the 15 s format FIRST, before any other queue work, so a run that stalls on an approval prompt still leaves a finished 15 s video.
+
+## 2026-12-28 · End of day (age 21)
+- New-style 15 s TikToks: pumpkin 290 views / 19 likes / 1 share / 6.2 s; fastest human 792 / 9.7 s; mammoth (today) no data yet. Both beat every one of our 20–25 s TikToks this week (52–187).
+- YouTube: lightning 82, Cleopatra (today) no data yet. Our old-format Shorts still queued: New Year Dec 29, sunlight Dec 31, hole Jan 1, Sun Jan 2.
+- Not created yet (approval prompts unanswered on every try since 12-26): #038 oldest tree YouTube Jan 3 11:20, and #040 babies (15 s, rendered and hosted): TikTok, YouTube Jan 8 12:10.
+- Improvement: the next run tries the YouTube #038 create FIRST (the only free YouTube place in Buffer), then #040 TikTok (next free 19:00 slot). No new episodes until these are in Buffer, so finished videos stop piling up.
