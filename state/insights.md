@@ -1,3 +1,6 @@
+## End of December
+- 15 s format: 5–8x the views of 20–25 s on TikTok. YouTube via the Buffer Free plan stopped working Dec 29.
+
 ## EOD 2026-12-28
 - The 15 s format wins again on TikTok (pumpkin 290 / 6.2 s, fastest human 792 / 9.7 s vs ours 52–187 / 3–5 s).
 

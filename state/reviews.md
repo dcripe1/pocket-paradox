@@ -365,3 +365,10 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - YouTube: lightning 82, Cleopatra (today) no data yet. Our old-format Shorts still queued: New Year Dec 29, sunlight Dec 31, hole Jan 1, Sun Jan 2.
 - Not created yet (approval prompts unanswered on every try since 12-26): #038 oldest tree YouTube Jan 3 11:20, and #040 babies (15 s, rendered and hosted): TikTok, YouTube Jan 8 12:10.
 - Improvement: the next run tries the YouTube #038 create FIRST (the only free YouTube place in Buffer), then #040 TikTok (next free 19:00 slot). No new episodes until these are in Buffer, so finished videos stop piling up.
+
+## 2026-12-29 to 2027-01-01 · catch-up (EOD x3, End of month)
+- TikTok (new-style 15 s from the grow thread): tallest tree 768 views / 72 likes / 7.7 s; Times Square ball 714 / 78 likes / 6.3 s; dinosaur 164 / 7.0 s; million hours 144 / 9.5 s.
+- YouTube: New Year (Dec 29), ball (Dec 30) and sunlight (Dec 31) all FAILED in Buffer with the daily-limit error. YouTube auto-publishing through Buffer looks blocked on the Free plan. Hole (Jan 1) and Sun (Jan 2) are expected to fail too; not retried.
+- Our backlog: #038 YouTube and #040 TikTok/YouTube are still not created. Every create stopped at an unanswered approval prompt, even after Auto mode showed up on 12-29.
+- **End of month (December) headline:** 25 days live. On TikTok the 15 s format proved out (700–800 views on the best, vs about 100–190 for our 20–25 s ones). Best YouTube Shorts: trillion 1,026, cloud 629, people ever lived 229. YouTube posting is now stuck on Buffer's side.
+- Improvements: (1) YouTube creates stop until Relay is set up (DAILY.md); (2) game link line added to the YouTube description template; (3) the next TikTok slots for #040 are the 19:00 ones (10:00 belongs to the grow thread through Jan 14).
