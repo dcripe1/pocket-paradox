@@ -372,3 +372,9 @@ Numbers (Buffer, YT refreshed 23:25Z, TT 22:43Z):
 - Our backlog: #038 YouTube and #040 TikTok/YouTube are still not created. Every create stopped at an unanswered approval prompt, even after Auto mode showed up on 12-29.
 - **End of month (December) headline:** 25 days live. On TikTok the 15 s format proved out (700–800 views on the best, vs about 100–190 for our 20–25 s ones). Best YouTube Shorts: trillion 1,026, cloud 629, people ever lived 229. YouTube posting is now stuck on Buffer's side.
 - Improvements: (1) YouTube creates stop until Relay is set up (DAILY.md); (2) game link line added to the YouTube description template; (3) the next TikTok slots for #040 are the 19:00 ones (10:00 belongs to the grow thread through Jan 14).
+
+## 2027-01-01 · End of day
+- TikTok: $1 billion (15 s, grow thread) 247 views / 11 likes / 8.9 s. The 15 s format holds 6–10 s across every post so far.
+- YouTube: #034 deepest hole FAILED (daily-limit error), as expected; 4 YouTube failures in a row. Not retried. #035 Sun (Jan 2) will likely fail too.
+- #040 TikTok still not created: the create stopped at an unanswered approval prompt again on Jan 1.
+- Improvement: no new episodes until #040 is posted (backlog rule). The next video run tries the #040 TikTok create first and nothing else in Buffer.

@@ -1,3 +1,6 @@
+## EOD 2027-01-01
+- 15 s TikToks average 6–10 s watched, vs 3–5 s for 20–25 s ones. Keep 15 s.
+
 ## End of December
 - 15 s format: 5–8x the views of 20–25 s on TikTok. YouTube via the Buffer Free plan stopped working Dec 29.
 
